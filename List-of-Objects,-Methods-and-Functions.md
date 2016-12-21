@@ -14,5 +14,24 @@
   1. **doBaseline**
   1. **doCentroid**
   1. **doFilter**
+  1. _**Dataset**_
 
-2. 
+1. _**Dataset**_
+  1. **Dataset**
+    1. **findCloser**
+  1. **getProfile**
+    1. **xpend**
+    1. **decodeLog**
+    1. _**Trace**_
+  1. **getSpectra**
+    1. **findCloser**
+    1. **xpend**
+    1. _**Trace**__
+  1. **xpend**
+
+    
+
+
+
+  
+  1.   
