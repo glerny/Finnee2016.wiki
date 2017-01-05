@@ -18,4 +18,6 @@
 
 [**4. Repository of mzML files**](https://github.com/glerny/Finnee2016/wiki/4.-Repository-of-mzML-files)  
 
-[**5. Tutorials**](https://github.com/glerny/Finnee2016/wiki/5.-Tutorials)
+[**5. Tutorials**](https://github.com/glerny/Finnee2016/wiki/5.-Tutorials)  
+
+[**6. Project Collaborators and Acknowledgments**](https://github.com/glerny/Finnee2016/wiki/6.-Project-Collaborators-and-Acknowledgments)  
