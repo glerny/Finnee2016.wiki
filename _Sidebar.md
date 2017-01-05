@@ -12,7 +12,9 @@
 [2.5. Trace (class)](https://github.com/glerny/Finnee2016/wiki/2.5.-Trace-(class))  
 [2.6. Axe (class)](https://github.com/glerny/Finnee2016/wiki/2.6.-Axe-(class))  
 [2.7. AnalyzeThis (class)](https://github.com/glerny/Finnee2016/wiki/2.7.-AnalyzeThis-(class))  
-[2.8. Options4bslCor (class)](https://github.com/glerny/Finnee2016/wiki/2.8.-Options4bslCor-(class))    
+[2.8. Options4bslCor (class)](https://github.com/glerny/Finnee2016/wiki/2.8.-Options4bslCor-(class))   
+
+[**3.-Releases: The Programmer LabBook**](https://github.com/glerny/Finnee2016/wiki/3.-Releases)  
 
 [**4. Repository of mzML files**](https://github.com/glerny/Finnee2016/wiki/4.-Repository-of-mzML-files)  
 
