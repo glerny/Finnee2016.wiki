@@ -14,6 +14,6 @@
 [2.7. AnalyzeThis (class)](https://github.com/glerny/Finnee2016/wiki/2.7.-AnalyzeThis-(class))  
 [2.8. Options4bslCor (class)](https://github.com/glerny/Finnee2016/wiki/2.8.-Options4bslCor-(class))    
 
-[**3. Repository of mzML files**](https://github.com/glerny/Finnee2016/wiki/3.-Repository-of-mzML-files)  
+[**4. Repository of mzML files**](https://github.com/glerny/Finnee2016/wiki/4.-Repository-of-mzML-files)  
 
-[**4. Tutorials**](https://github.com/glerny/Finnee2016/wiki/4.-Tutorials)
+[**5. Tutorials**](https://github.com/glerny/Finnee2016/wiki/5.-Tutorials)
