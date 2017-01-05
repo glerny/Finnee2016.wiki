@@ -1,7 +1,8 @@
 [**1. Finnee: The User's manual**](https://github.com/glerny/Finnee2016/wiki/1.-Finnee:-The-User's-manual)  
 [1.1. Where to start](https://github.com/glerny/Finnee2016/wiki/1.1.-Where-to-start)  
 [1.2. Traces: plotting and extracting](https://github.com/glerny/Finnee2016/wiki/1.2.-Traces:-plotting-and-extracting)  
-[1.3. Finnee: The User's manual](https://github.com/glerny/Finnee2016/wiki/1.-Finnee:-The-User's-manual)  
+[1.3. Datasets: Basic transformation](https://github.com/glerny/Finnee2016/wiki/1.3.-Datasets:-Basic-transformation)  
+
 
 [**2. Finnee: The Programmer LabBook**](https://github.com/glerny/Finnee2016/wiki/2.-Finnee:-The-Programmer-LabBook)  
 [2.1. Aim and structure of this Wiki](https://github.com/glerny/Finnee2016/wiki/2.1.-Aim-and-structure-of-this-Wiki)  
