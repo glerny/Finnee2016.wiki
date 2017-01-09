@@ -9,7 +9,7 @@ ___
 &nbsp;&nbsp;&nbsp;&nbsp;[1.1.1.2. Using GitHub](https://github.com/glerny/Finnee2016/wiki/Using-GitHub)  
 &nbsp;&nbsp;&nbsp;&nbsp;[1.1.1.3. Add to Matlab path](https://github.com/glerny/Finnee2016/wiki/Add-to-Matlab-path)  
 
-&nbsp;&nbsp;[**1.1.2. mzML files**](https://github.com/glerny/Finnee2016/wiki/Using-mzML-files)  
+&nbsp;&nbsp;[**1.1.2. mzML files**](https://github.com/glerny/Finnee2016/wiki/mzML-files)  
 &nbsp;&nbsp;&nbsp;&nbsp;[1.1.2.1. What are mzML files?](https://github.com/glerny/Finnee2016/wiki/What-are-mzML-files%3F)  
 &nbsp;&nbsp;&nbsp;&nbsp;[1.1.2.2. How to convert proprietary files to mzML?](https://github.com/glerny/Finnee2016/wiki/How-to-convert-propietary-files-to-mzML%3F)  
 &nbsp;&nbsp;&nbsp;&nbsp;[1.1.2.3. Repositories of files](https://github.com/glerny/Finnee2016/wiki/Repositories-of-files)  
