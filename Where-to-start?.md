@@ -2,7 +2,7 @@ ___
 # Content
 ___
 
-[***1.1. WHare to start***](https://github.com/glerny/Finnee2016/wiki/Where-to-start%3F)
+[***1.1. Where to start***](https://github.com/glerny/Finnee2016/wiki/Where-to-start%3F)
 
 [**1.1.1. How to install Finnee2016**](https://github.com/glerny/Finnee2016/wiki/How-to-install-Finnee2016)  
 [1.1.1.1. From releases](https://github.com/glerny/Finnee2016/wiki/From-releases)  
@@ -11,8 +11,8 @@ ___
 
 
 [**1.1.2. mzML files**](https://github.com/glerny/Finnee2016/wiki/Using-mzML-files)  
-[1.1.2.1. What are mzML files?](https://github.com/glerny/Finnee2016/wiki/What-are-mzML-files?)  
-[1.1.2.2. How to convert proprietary files to mzML](https://github.com/glerny/Finnee2016/wiki/How-to-convert-propietary-files-to-mzML)  
+[1.1.2.1. What are mzML files?](https://github.com/glerny/Finnee2016/wiki/What-are-mzML-files%3F)  
+[1.1.2.2. How to convert proprietary files to mzML?](https://github.com/glerny/Finnee2016/wiki/How-to-convert-propietary-files-to-mzML%3F)  
 [1.1.2.3. Repositories of files](https://github.com/glerny/Finnee2016/wiki/Repositories-of-files)  
 
 
