@@ -21,5 +21,10 @@ ___
 &nbsp;&nbsp;&nbsp;&nbsp;[1.1.3.4. List of properties and method](https://github.com/glerny/Finnee2016/wiki/List-of properties-and-methods)  
 
 
-
+***
+**Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Home](https://github.com/glerny/Finnee2016/wiki)  
+**Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [1.1. Where to start?](https://github.com/glerny/Finnee2016/wiki/Where-to-Start%3F)  
+**Previous&nbsp;&nbsp;:**  
+***
+**Related to:**
   
