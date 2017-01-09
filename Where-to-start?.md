@@ -4,7 +4,7 @@ ___
 
 [***1.1. Where to start***](https://github.com/glerny/Finnee2016/wiki/Where-to-start%3F)
 
-[**1.1.1. How to install Finnee2016**](https://github.com/glerny/Finnee2016/wiki/How-to-install-Finnee2016)  
+&nbsp;&nbsp;[**1.1.1. How to install Finnee2016**](https://github.com/glerny/Finnee2016/wiki/How-to-install-Finnee2016)  
 [1.1.1.1. From releases](https://github.com/glerny/Finnee2016/wiki/From-releases)  
 [1.1.1.2. Using GitHub](https://github.com/glerny/Finnee2016/wiki/Using-GitHub)  
 [1.1.1.3. Add to Matlab path](https://github.com/glerny/Finnee2016/wiki/Add-to-Matlab-path)  
