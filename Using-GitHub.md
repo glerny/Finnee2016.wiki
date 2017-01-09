@@ -13,6 +13,7 @@ If the path is invalid, check it against your source control repository browser.
 8. In the Manage Files Using Source Control dialogue box, select the sandbox folder where you want to put the retrieved files, and click Retrieve."
 
 It is also possible to download all the files from git [here] (https://github.com/glerny/Finnee2016/)  
+
 1. Select Clone or download  
 2. Select Download Zip  
 3. Extract all in the folder of destination  
