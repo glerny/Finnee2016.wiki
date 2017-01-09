@@ -1,4 +1,12 @@
-Releases are made usually upon publication of a manuscript
+Releases are made usually upon publication of a manuscript. They are a snapshot of the toolbox at a specific date. We assign a DOI to each release using [Zenodo] (https://zenodo.org/features) to facilitate citations. 
+
+The following releases have been made:
+
+# Finnee
+- [v3.1] (https://github.com/glerny/finnee/releases/tag/3.1): Final version of the Finnee toolbox.
+- Linked to the following manuscript(s):  
+&nbsp;&nbsp;&nbsp;- Erny, G.L, Acunha, T., Simó, C., Cifuentes, A., Alves, A. Finnee—A Matlab toolbox for separation techniques hyphenated high-resolution mass spectrometry dataset, Chemometrics and Intelligent Laboratory Systems 155 (2016) 138-144; [doi: 10.1016/j.chemolab.2016.04.013] (http://www.sciencedirect.com/science/article/pii/S0169743916300971).  
+&nbsp;&nbsp;&nbsp;- Erny, G.L, Acunha, T., Simó, C., Cifuentes, A., Alves, A. Algorithm for comprehensive analysis of datasets from hyphenated high-resolution mass spectrometric techniques using single ion profiles and cluster analysis, Journal of Chromatography A,1429 (2016) 134-141; [doi: 10.1016/j.chroma.2015.12.005] (http://www.sciencedirect.com/science/article/pii/S0021967315017550)
 
 
 ***
