@@ -16,7 +16,7 @@ ___
 
 &nbsp;&nbsp;[**1.1.3. The Finnee class**](https://github.com/glerny/Finnee2016/wiki/The_Finnee_class)  
 &nbsp;&nbsp;&nbsp;&nbsp;[1.1.3.1. Constructor method](https://github.com/glerny/Finnee2016/wiki/Constructor_method)  
-&nbsp;&nbsp;&nbsp;&nbsp;[1.1.3.2. Options to the constructor](https://github.com/glerny/Finnee2016/wiki/Options-to-the-constructor) 
+&nbsp;&nbsp;&nbsp;&nbsp;[1.1.3.2. Options to the constructor](https://github.com/glerny/Finnee2016/wiki/Options-to-the-constructor)  
 &nbsp;&nbsp;&nbsp;&nbsp;[1.1.3.3. Loading and saving a Finnee object](https://github.com/glerny/Finnee2016/wiki/Loading-and-saving-a-Finnee-object)  
 &nbsp;&nbsp;&nbsp;&nbsp;[1.1.3.4. List of properties and method](https://github.com/glerny/Finnee2016/wiki/List-of properties-and-methods)  
 
