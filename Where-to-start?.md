@@ -21,10 +21,10 @@ ___
 &nbsp;&nbsp;&nbsp;&nbsp;[1.1.3.4. List of properties and method](https://github.com/glerny/Finnee2016/wiki/List-of properties-and-methods)  
 
 
+  
 ***
 **Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Finnee: The-User's Manual](https://github.com/glerny/Finnee2016/wiki/Finnee:-The-User's-Manual)  
 **Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [How to install Finnee2016](https://github.com/glerny/Finnee2016/wiki/How-to-install-Finnee2016)   
 **Previous&nbsp;&nbsp;:**  
 ***
 **Related to:**
-  
