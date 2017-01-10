@@ -11,3 +11,11 @@ Matlab is a numerical computing environment and computing language particularly 
 This is a second version of the Finnee toolbox; the original version can be found <a href="https://github.com/glerny/finnee"  target="blank">here</a>. In comparison to the original Finnee, Finnee2016 used object-oriented programming (OOP) allowing higher flexibility to program and add new functionalities when needed. The toolbox consists of three main objects (<b><i>Finnee</b></i>, <b><i>Dataset</b></i> and <b><i>Trace</b></i>) as well as a series of secondary objects and functions. More information about object-oriented programming with Matlab can be found in the <a href="https://www.mathworks.com/help/pdf_doc/matlab/matlab_oop.pdf"  target="blank">Matlab web site</a> Matlab website.
 
 <b><i>Finnee</b></i> is the main object that contains all information about the run. <b><i>Finnee</b></i> can also contain multiple <b><i>Dataset</b></i> objects. A <b><i>Dataset</b></i> contains all information from a given run. At creation, a <b><i>Finnee</b></i> object will only contain the original <b><i>Dataset</b></i> that is the succession of MS scan recorded during the separation. However, additional <b><i>Dataset</b></i> can be created for example after filtration, centroidisation or reconstructed via extracted ions profiles. Such approach allows keeping all information and thus check the different transformation. It should be noted that data are recorded in separated binary files. <b><i>Dataset</b></i> contains a series of <b><i>Trace</b></i> objects. A <b><i>Trace</b></i> is a two-dimensional representation such as MS scan or profiles.  <b><i>Trace</b></i> will contain information (e.g. axe label) as well the name and indexation in the binary file where the information is stored.  
+
+
+***
+**Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** 
+**Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Where to start?](https://github.com/glerny/Finnee2016/wiki/Where-to-Start%3F)  
+**Previous&nbsp;&nbsp;:** 
+***
+**Related to:**
