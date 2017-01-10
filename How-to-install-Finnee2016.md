@@ -6,7 +6,7 @@ When you have Matlab install and ready to run you will have to copy the function
 ***
 **Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Where-to-Start](https://github.com/glerny/Finnee2016/wiki/Where-to-Start%3F)  
 **Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [From releases](https://github.com/glerny/Finnee2016/wiki/From-releases)   
-**Previous&nbsp;&nbsp;:**  
+**Previous&nbsp;&nbsp;:** [Where to start?](https://github.com/glerny/Finnee2016/wiki/Where-to-start%3F)
 ***
 **Related to:**
   
