@@ -23,6 +23,6 @@ This wiki is because there is no point of making a good software without clear e
 ***
 **Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Home](https://github.com/glerny/Finnee2016/wiki)  
 **Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Where to start?](https://github.com/glerny/Finnee2016/wiki/Where-to-Start%3F)  
-**Previous&nbsp;&nbsp;:**  
+**Previous&nbsp;&nbsp;:**  [Home](https://github.com/glerny/Finnee2016/wiki)  
 ***
 **Related to:**
