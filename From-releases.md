@@ -19,4 +19,4 @@ The original Finnee to obtain the clusters plot.
 **Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Using GitHub](https://github.com/glerny/Finnee2016/wiki/Using-GitHub)   
 **Previous&nbsp;&nbsp;:**  
 ***
-**Related to:**
+**Related to:** [How to install Finnee2016] (https://github.com/glerny/Finnee2016/wiki/How-to-install-Finnee2016)
