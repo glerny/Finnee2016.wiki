@@ -20,7 +20,11 @@ myFinne is a Finnee object. If you double left click on this variable you should
 
 # The Dataset object
 
+![Properties of Dataset](https://github.com/glerny/img4wiki/blob/master/propertiesDataset.gif)   
+
 # The Trace object
+
+![Properties of Trace](https://github.com/glerny/img4wiki/blob/master/propertiesTrace.gif)   
 
 
 
