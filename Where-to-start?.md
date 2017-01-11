@@ -14,10 +14,9 @@ ___
 &nbsp;&nbsp;&nbsp;&nbsp;[1.1.2.2. How to convert proprietary files to mzML](https://github.com/glerny/Finnee2016/wiki/How-to-convert-proprietary-files-to-mzML)  
 &nbsp;&nbsp;&nbsp;&nbsp;[1.1.2.3. Repositories of files](https://github.com/glerny/Finnee2016/wiki/Repositories-of-files)  
 
-&nbsp;&nbsp;[**1.1.3. Converting an mzML file to a Matlab object**](https://github.com/glerny/Finnee2016/wiki/Converting an mzML file to a Matlab object)  
-&nbsp;&nbsp;&nbsp;&nbsp;[1.1.3.1. Constructor method](https://github.com/glerny/Finnee2016/wiki/Constructor_method)  
-&nbsp;&nbsp;&nbsp;&nbsp;[1.1.3.2. Options to the constructor](https://github.com/glerny/Finnee2016/wiki/Options-to-the-constructor)  
-&nbsp;&nbsp;&nbsp;&nbsp;[1.1.3.3. Loading and saving a Finnee object](https://github.com/glerny/Finnee2016/wiki/Loading-and-saving-a-Finnee-object)  
+&nbsp;&nbsp;[**1.1.3. Converting an mzML file to a Matlab object**](https://github.com/glerny/Finnee2016/wiki/Converting an mzML file to a Matlab object)  d)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.1.3.1. Options to the constructor](https://github.com/glerny/Finnee2016/wiki/Options-to-the-constructor)  
+&nbsp;&nbsp;&nbsp;&nbsp;[1.1.323. Loading and saving a Finnee object](https://github.com/glerny/Finnee2016/wiki/Loading-and-saving-a-Finnee-object)  
 &nbsp;&nbsp;&nbsp;&nbsp;[1.1.3.4. List of properties and method](https://github.com/glerny/Finnee2016/wiki/List-of properties-and-methods)  
 
 
