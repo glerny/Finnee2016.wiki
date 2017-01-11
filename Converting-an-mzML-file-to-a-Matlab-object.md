@@ -8,7 +8,7 @@ If entered without any option (as it is on top), the user will be asked to
 2. Select a folder of destination
 3. Enter a generic name
 The creation of the Finnee object can take few minutes (use Ctrl-c if you want to abort). Upon completion, a new folder will be created with the name entered in 3 and with a .fin extension. This folder will contain a file named myFinnee.mat and one or more large files with a random name. The variable myFinnee should also be in your workspace. This variable can be freely renamed. If you double left click on this variable you should see 5 properties associated with this variable.
-
+![Properties of Finnee](https://github.com/glerny/img4wiki/blob/master/propertiesFinnee.gif)
 
 
 ***
