@@ -1,7 +1,7 @@
 Once a mzML file has been obtained, this file needs to be deciphered and stored in Matlab objects. The [Finnee] (https://github.com/glerny/Finnee2016/wiki/Finnee(class)) class is the entry object and will contain all information about the run. The command to create a Finnee object is you double-left click on myFinnee you should see a list of properties.
 
 
-> myFinnee = finnee;
+> myFinnee = Finnee;
 
 If entered without any option (as it is on top), the user will be asked to
 1. Select the mzML file 
