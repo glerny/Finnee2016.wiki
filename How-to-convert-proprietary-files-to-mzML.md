@@ -61,6 +61,7 @@ compassXport is the freeware from Bruker that allows converting Bruker proprieta
 Some modern software allows exporting data in mzML format. Check in your manual for this option.
 
 
+
 ***
 **Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [mzML files](https://github.com/glerny/Finnee2016/wiki/mzML-files)  
 **Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Repositories of files] (https://github.com/glerny/Finnee2016/wiki/Repositories-of-files)   
