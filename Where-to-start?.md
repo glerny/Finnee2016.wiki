@@ -5,9 +5,6 @@ ___
 [***1.1. Where to start***](https://github.com/glerny/Finnee2016/wiki/Where-to-start%3F)
 
 &nbsp;&nbsp;[**1.1.1. How to install Finnee2016**](https://github.com/glerny/Finnee2016/wiki/How-to-install-Finnee2016)  
-&nbsp;&nbsp;&nbsp;&nbsp;[1.1.1.1. From releases](https://github.com/glerny/Finnee2016/wiki/From-releases)  
-&nbsp;&nbsp;&nbsp;&nbsp;[1.1.1.2. Using GitHub](https://github.com/glerny/Finnee2016/wiki/Using-GitHub)  
-&nbsp;&nbsp;&nbsp;&nbsp;[1.1.1.3. Add to Matlab path](https://github.com/glerny/Finnee2016/wiki/Add-to-Matlab-path)  
 
 &nbsp;&nbsp;[**1.1.2. mzML files**](https://github.com/glerny/Finnee2016/wiki/mzML-files)  
 &nbsp;&nbsp;&nbsp;&nbsp;[1.1.2.1. What are mzML files?](https://github.com/glerny/Finnee2016/wiki/What-are-mzML-files%3F)  
@@ -15,9 +12,7 @@ ___
 &nbsp;&nbsp;&nbsp;&nbsp;[1.1.2.3. Repositories of files](https://github.com/glerny/Finnee2016/wiki/Repositories-of-files)  
 
 &nbsp;&nbsp;[**1.1.3. Converting an mzML file to a Matlab object**](https://github.com/glerny/Finnee2016/wiki/Converting an mzML file to a Matlab object)  
-&nbsp;&nbsp;&nbsp;&nbsp;[1.1.3.1. Options to the constructor](https://github.com/glerny/Finnee2016/wiki/Options-to-the-constructor)  
-&nbsp;&nbsp;&nbsp;&nbsp;[1.1.3.2. Loading and saving a Finnee object](https://github.com/glerny/Finnee2016/wiki/Loading-and-saving-a-Finnee-object)  
-&nbsp;&nbsp;&nbsp;&nbsp;[1.1.3.3. List of properties and method](https://github.com/glerny/Finnee2016/wiki/List-of properties-and-methods)  
+
 
 
   
