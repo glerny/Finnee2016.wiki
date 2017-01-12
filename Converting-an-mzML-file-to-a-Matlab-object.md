@@ -2,7 +2,7 @@ The built-in Matlab function [xmlread] (https://www.mathworks.com/help/matlab/re
 
 # The Finnee object
 
-The [Finnee class] (https://github.com/glerny/Finnee2016/wiki/Finnee(class)) is the entry object for Finnee2016 and contains all recorded information about a single [X-HRMS] (https://github.com/glerny/Finnee2016/wiki/definition_of_terms/## X-HRMS) run. A new Finnee object should be created for each run entering the following line in the command window
+The Finnee class is the entry object for Finnee2016 and contains all recorded information about a single [X-HRMS] (https://github.com/glerny/Finnee2016/wiki/definition_of_terms/## X-HRMS) run. A new Finnee object should be created for each run entering the following line in the command window
 
 > myFinnee = Finnee;
 
@@ -19,7 +19,7 @@ The creation of the Finnee object can take few minutes (use Ctrl-c if you want t
 + Path2Fin is the location and name of the Finnee directory 
 + FileID is the generic name
 + options is the [Options4Finnee object] (https://github.com/glerny/Finnee2016/wiki/Options4Finnee(class)) that summarises the options related to the Finnee object
-+ Datasets is an array of object [Dataset] (https://github.com/glerny/Finnee2016/wiki/Dataset(class)).
++ Datasets is an array of object [Dataset] (https://github.com/glerny/Finnee2016/wiki/Dataset(class)).   
 For more information about the different properties as well as the methods associated with this object you can check the detailed description of [Finnee] (https://github.com/glerny/Finnee2016/wiki/Finnee(class))
 
 # The Dataset object
