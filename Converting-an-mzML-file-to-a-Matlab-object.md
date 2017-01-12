@@ -68,7 +68,15 @@ Different options can be used when creating a Finnee object, those can be input 
 + 'fileID', name of the folder (without the .fin extension)
 + 'overwrite', delete 'folderout'/'fileID'.fin if it exists
 
+example
+---
 
+> myFinnee = finnee('tLim', [2 10], 'fileID', 'myExperiment', 'overwrite')
+
+
+
+# Loading and saving
+Finnee objects are saved automatically at creation or when a new dataset is added. However, it is possible to add new traces or modified the 
 
 
 ***
