@@ -56,6 +56,20 @@ The Trace object will contain all information about a two-dimensional data serie
 
 For more information about the different properties and methods associated with this object you can check the detailed description of [Trace] (https://github.com/glerny/Finnee2016/wiki/Trace(class))
 
+# Option to Finnee
+
+Different options can be used when creating a Finnee object, those can be input either using [Options4Finnee] (https://github.com/glerny/Finnee2016/wiki/Trace(class)) or using the Finnee function. Available options are:  
++ 'tLim', should be followed by a 2x1 array allow; set the time interval of interest
++ 'mzMlim', should be followed by a 2x1 array; set the m/z interval of interest
++ 'rounding', **To be explained**
++ 'remSpikes', **To be done**
++ 'fileIn', followed by the full path to the mzML file
++ 'folderOut', path to the output folder
++ 'fileID', name of the folder (without the .fin extension)
++ 'overwrite', delete 'folderout'/'fileID'.fin if it exists
+
+
+
 
 ***
 **Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Repositories of files](https://github.com/glerny/Finnee2016/wiki/Repositories-of-files)  
