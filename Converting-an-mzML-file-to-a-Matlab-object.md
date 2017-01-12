@@ -76,8 +76,17 @@ example
 
 
 # Loading and saving
-Finnee objects are saved automatically at creation or when a new dataset is added. However, it is possible to add new traces or modified the 
+Finnee objects are saved automatically at creation or when a new dataset is added. However, it is possible to add or delete traces, delete datasets or edit some properties. To save your modification, use 
 
+> myFinnee.save
+
+To load a Finnee object you can either use
+
+> load('(the full path)\myFinnee.mat')
+
+or you can load the .fin folder using browse for folder, and double clic on myFinnee.mat
+
+![Properties of Finnee](https://github.com/glerny/img4wiki/blob/master/propertiesFinnee.gif)  
 
 ***
 **Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Repositories of files](https://github.com/glerny/Finnee2016/wiki/Repositories-of-files)  
