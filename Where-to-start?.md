@@ -10,9 +10,6 @@ ___
 
 &nbsp;&nbsp;[**1.1.3. Converting an mzML file to a Matlab object**](https://github.com/glerny/Finnee2016/wiki/Converting an mzML file to a Matlab object)  
 
-&nbsp;&nbsp;[**1.1.4. Working with traces**](https://github.com/glerny/Finnee2016/wiki/Working-with-traces)  
-
-
 
 
   
