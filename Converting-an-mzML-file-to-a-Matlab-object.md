@@ -86,7 +86,7 @@ To load a Finnee object you can either use
 
 or you can load the .fin folder using browse for folder, and double clic on myFinnee.mat
 
-![Properties of Finnee](https://github.com/glerny/img4wiki/blob/master/propertiesFinnee.gif)  
+![loading Finnee](https://github.com/glerny/img4wiki/blob/master/loadFinnee.gif)  
 
 ***
 **Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Repositories of files](https://github.com/glerny/Finnee2016/wiki/Repositories-of-files)  
