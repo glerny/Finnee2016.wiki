@@ -6,7 +6,7 @@ ___
 
 &nbsp;&nbsp;[1.1 How to install Finnee2016](https://github.com/glerny/Finnee2016/wiki/How-to-install-Finnee2016)  
 &nbsp;&nbsp;[1.2. mzML files](https://github.com/glerny/Finnee2016/wiki/mzML-files)  
-&nbsp;&nbsp;[1.3. Converting an mzML file to a Matlab objec](https://github.com/glerny/Finnee2016/wiki/Converting an mzML file to a Matlab object)  
+&nbsp;&nbsp;[1.3. Converting an mzML file to a Matlab object](https://github.com/glerny/Finnee2016/wiki/Converting-an-mzML-file-to-a-Matlab-object)  
 
 [***2. Profile and spectrum***](https://github.com/glerny/Finnee2016/wiki/Profile_and_spectrum)
 
