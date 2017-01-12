@@ -7,11 +7,11 @@ ___
 &nbsp;&nbsp;[**1.1.1. How to install Finnee2016**](https://github.com/glerny/Finnee2016/wiki/How-to-install-Finnee2016)  
 
 &nbsp;&nbsp;[**1.1.2. mzML files**](https://github.com/glerny/Finnee2016/wiki/mzML-files)  
-&nbsp;&nbsp;&nbsp;&nbsp;[1.1.2.1. What are mzML files?](https://github.com/glerny/Finnee2016/wiki/What-are-mzML-files%3F)  
-&nbsp;&nbsp;&nbsp;&nbsp;[1.1.2.2. How to convert proprietary files to mzML](https://github.com/glerny/Finnee2016/wiki/How-to-convert-proprietary-files-to-mzML)  
-&nbsp;&nbsp;&nbsp;&nbsp;[1.1.2.3. Repositories of files](https://github.com/glerny/Finnee2016/wiki/Repositories-of-files)  
 
 &nbsp;&nbsp;[**1.1.3. Converting an mzML file to a Matlab object**](https://github.com/glerny/Finnee2016/wiki/Converting an mzML file to a Matlab object)  
+
+&nbsp;&nbsp;[**1.1.4. Working with traces**](https://github.com/glerny/Finnee2016/wiki/Working-with-traces)  
+
 
 
 
