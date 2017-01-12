@@ -2,7 +2,7 @@ The built-in Matlab function [xmlread] (https://www.mathworks.com/help/matlab/re
 
 # The Finnee object
 
-The [Finnee class] (https://github.com/glerny/Finnee2016/wiki/Finnee(class)) is the entry object for Finnee2016 and contains all recorded information about a single [X-HRMS] (https://github.com/glerny/Finnee2016/wiki/definition_of_terms) run. A new Finnee object should be created for each run entering the following line in the command window
+The [Finnee class] (https://github.com/glerny/Finnee2016/wiki/Finnee(class)) is the entry object for Finnee2016 and contains all recorded information about a single [X-HRMS] (https://github.com/glerny/Finnee2016/wiki/Definition-of-terms) run. A new Finnee object should be created for each run entering the following line in the command window
 
 > myFinnee = Finnee;
 
@@ -24,7 +24,7 @@ For more information about the different properties and methods associated with 
 
 # The Dataset object
 
-Dataset objects contain the collection of [traces]  (https://github.com/glerny/Finnee2016/wiki/definition_of_terms) (trace can be MS spectrum, chromatogram, electropherogram or any 2D data representation) that were recorded during a single experiment. At the creation of the Finnee object only the original dataset exists, however, additional datasets can be created for example after filtering, baseline correction or centroidisation. As with Finnee, double left-click on the dataset allows listing all associated properties with a given dataset.
+Dataset objects contain the collection of traces (trace can be MS spectrum, chromatogram, electropherogram or any 2D data representation) that were recorded during a single experiment. At the creation of the Finnee object only the original dataset exists, however, additional datasets can be created for example after filtering, baseline correction or centroidisation. As with Finnee, double left-click on the dataset allows listing all associated properties with a given dataset.
 
 ![Properties of Dataset](https://github.com/glerny/img4wiki/blob/master/propertiesDataset.gif)   
 
@@ -35,7 +35,7 @@ Dataset objects contain the collection of [traces]  (https://github.com/glerny/F
 + TimeAxe contains the value for the time axis 
 + YLabel, Yunit and PrecInY are information about the Y axis
 + Zlabel, Xunit are information about the Z axis
-+ BPP, TIP, TIS, FIS, BIS are trace objects that contain the [base peak profile] (https://github.com/glerny/Finnee2016/wiki/definition_of_terms), the [total ion profile] (https://github.com/glerny/Finnee2016/wiki/definition_of_terms), the [total ion spectrum] (https://github.com/glerny/Finnee2016/wiki/definition_of_terms), the [frequence ion spectrum] (https://github.com/glerny/Finnee2016/wiki/definition_of_terms) and the [base ion spectrum] (https://github.com/glerny/Finnee2016/wiki/definition_of_terms) respectively. 
++ BPP, TIP, TIS, FIS, BIS are trace objects that contain the [base peak profile] (https://github.com/glerny/Finnee2016/wiki/Definition-of-terms), the [total ion profile] (https://github.com/glerny/Finnee2016/wiki/Definition-of-terms), the [total ion spectrum] (https://github.com/glerny/Finnee2016/wiki/Definition-of-terms), the [frequence ion spectrum] (https://github.com/glerny/Finnee2016/wiki/Definition-of-terms) and the [base ion spectrum] (https://github.com/glerny/Finnee2016/wiki/Definition-of-terms) respectively. 
 + ListOfScans is an array of trace that contains the experimental data. If the format is ‘MS profile’, ListOfScans will contain all the [profile spectra] (https://github.com/glerny/Finnee2016/wiki/definition_of_terms) recorded by the instrument along the time; if the format is ‘MS centroid’, ListOfScans will contain all the [centroid  spectra] (https://github.com/glerny/Finnee2016/wiki/definition_of_terms) calculated from the previous profile spectra; if the format is ‘ion profile’, listOfScans will contain [extracted ion profiles] (https://github.com/glerny/Finnee2016/wiki/definition_of_terms) or [pure ion profiles] (https://github.com/glerny/Finnee2016/wiki/definition_of_terms).
 
 For more information about the different properties and methods associated with this object you can check the detailed description of [Dataset] (https://github.com/glerny/Finnee2016/wiki/Dataset(class))
