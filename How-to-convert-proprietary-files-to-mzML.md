@@ -11,6 +11,7 @@ Various software, most freely available, allow converting proprietary files to m
 # Converting to mzML using compassXport
 compassXport is the freeware from Bruker that allows converting Bruker proprietary .baf files to various open formats including mzML. While registration in the Bruker site is required, the software is free and can be downloaded [here] (https://www.bruker.com/service/support-upgrades/software-downloads/mass-spectrometry.html). IonSource made a detailed [tutorial] (http://www.ionsource.com/functional_reviews/CompassXport/CompassXport.htm). CompassXport can also be run from Matlab using the script below (you can copy/paste but don't forget to change the path).  
 
+~~~
     function status = runCompassXport(type)  
     %% DESCRIPTION  
     % 1. DESCRIPTION RUNCOMPASSXPORT is used to run the software  
@@ -55,7 +56,7 @@ compassXport is the freeware from Bruker that allows converting Bruker proprieta
 
     status = system(command);
     end
-
+~~~
 
 # With the acquisition software
 Some modern software allows exporting data in mzML format. Check in your manual for this option.
