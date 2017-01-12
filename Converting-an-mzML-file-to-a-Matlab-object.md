@@ -1,22 +1,26 @@
-Once a mzML file has been obtained, this file needs to be deciphered and stored in Matlab objects. The [Finnee] (https://github.com/glerny/Finnee2016/wiki/Finnee(class)) class is the entry object and will contain all information about the run. The command to create a Finnee object is you double-left click on myFinnee you should see a list of properties.
+The built-in Matlab function [xmlread] (https://www.mathworks.com/help/matlab/ref/xmlread.html) allows to load XML documents (such as mzML files). However, this function is problematic with very large files; the information is not easily accessible in the resulting object. Finnee2016 used three different objects to organise the information. Moreover, MS data are not stored in the object, but in additional binary files, this allows working efficiently with large files as spectra only loaded when needed.  
 
+# The Finnee object
+
+The [Finnee class] (https://github.com/glerny/Finnee2016/wiki/Finnee(class)) is the entry object for Finnee2016 and contains all recorded information about a single [X-HRMS] (https://github.com/glerny/Finnee2016/wiki/definition_of_terms) run. A new Finnee object should be created for each run entering the following line in the command window
 
 > myFinnee = Finnee;
 
-If entered without any option (as it is on top), the user will be asked to  
+If entered without any option (as it is on top), you will be asked to:  
 1. Select the mzML file  
 2. Select a folder of destination  
 3. Enter a generic name  
 
-The creation of the Finnee object can take few minutes (use Ctrl-c if you want to abort). Upon completion, a new folder will be created with the name entered in 3 and with a .fin extension. This folder will contain a file named myFinnee.mat and one or more large files with a random name. The variable myFinnee should also be in your workspace. This variable can be freely renamed. 
-
-# The Finnee object
-
-myFinne is a Finnee object. If you double left click on this variable you should see 5 properties associated with this variable.
+The creation of the Finnee object can take few minutes (use Ctrl-c if you want to abort). All information are stored in a new folder with name is the one given in 3, with a ´.fin´extension. This folder contains the Matlab file ‘myFinnee.mat’ and one or more large files with a random name. Those are the binary data files. The variable myFinnee should also be in your workspace with as value *‘1x1Finnee’*. In Matlab, you can easily interact with the variables. For example, right-clicking on *myFinnee* allows you to rename it. If you double left-click on this variable, you should see the five properties associated with this variable.
 
 ![Properties of Finnee](https://github.com/glerny/img4wiki/blob/master/propertiesFinnee.gif)  
 
-[mzMLDump] (https://github.com/glerny/Finnee2016/wiki/Finnee(class)) is a structure where all information that were present in the mzML file have been copied, Path2Fin is the location of the directory, FileID is the generic name, [options] (https://github.com/glerny/Finnee2016/wiki/Options4Finnee(class)) is an object that contain all options that have been used to create Finnee and Datasets is an array of object [Dataset] (https://github.com/glerny/Finnee2016/wiki/Dataset(class)).
++ mzMLDump  is a structure that contains information initially presents in the mzML file
++ Path2Fin is the location and name of the Finnee directory 
++ FileID is the generic name
++ options is the [Options4Finnee object] (https://github.com/glerny/Finnee2016/wiki/Options4Finnee(class)) that summarises the options related to the Finnee object
++ Datasets is an array of object [Dataset] (https://github.com/glerny/Finnee2016/wiki/Dataset(class)).
+For more information about the different properties as well as the methods associated with this object you can check the detailed description of [Finnee] (https://github.com/glerny/Finnee2016/wiki/Finnee(class))
 
 # The Dataset object
 
@@ -34,3 +38,4 @@ myFinne is a Finnee object. If you double left click on this variable you should
 **Previous&nbsp;&nbsp;:**  [How to convert proprietary files to mzML](https://github.com/glerny/Finnee2016/wiki/How-to-convert-proprietary-files-to-mzML)  
 ***
 **Related to:**  
+
