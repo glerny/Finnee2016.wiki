@@ -88,9 +88,11 @@ or you can load the .fin folder using browse for folder, and double clic on myFi
 
 ![loading Finnee](https://github.com/glerny/img4wiki/blob/master/loadFinnee.gif)  
 
+ 
 ***
-**Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Repositories of files](https://github.com/glerny/Finnee2016/wiki/Repositories-of-files)  
-**Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Converting an mzML file to a Matlab object] (https://github.com/glerny/Finnee2016/wiki/Converting an mzML file to a Matlab object)   
-**Previous&nbsp;&nbsp;:**  [Repositories-of-files](https://github.com/glerny/Finnee2016/wiki/Repositories of files)  
+**Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Where to start?](https://github.com/glerny/Finnee2016/wiki/Where-to-start%3F)  
+**Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Profile and spectrum] (https://github.com/glerny/Finnee2016/wiki/Profile-and-spectrum)  
+**Previous&nbsp;&nbsp;:** [mzML files](https://github.com/glerny/Finnee2016/wiki/mzML-files)  
 ***
 **Related to:**  
+
