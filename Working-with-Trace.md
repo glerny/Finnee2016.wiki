@@ -47,4 +47,14 @@ gives
 
 ![plot of BPP](https://github.com/glerny/img4wiki/blob/master/BPPwithPlot.gif)
 
-As you can see, axes are now labelled. The trace can also be exported to Matlab workspace by right-clicking in the grey-zone and selecting ExportObj. In this case, a new variable called currentTrace will be created (NOTE: this will only work with no icons are selected in the menu bar of the figure).
+As you can see, axes are now labelled. The trace can also be exported to Matlab workspace by right-clicking in the grey-zone and selecting ExportObj. In this case, a new variable called currentTrace will be created (NOTE: this will only work with no icons are selected in the menu bar of the figure).  
+
+
+
+
+***
+**Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Finnee: The User's Manual](https://github.com/glerny/Finnee2016/wiki/Finnee:-The-User's-Manual)  
+**Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Working with Trace](https://github.com/glerny/Finnee2016/wiki/Working-with-Trace)   
+**Previous&nbsp;&nbsp;:**  [Converting an mzML file to a Matlab object](https://github.com/glerny/Finnee2016/wiki/Converting-an-mzML-file-to-a-Matlab-object)    
+***
+**Related to:**
