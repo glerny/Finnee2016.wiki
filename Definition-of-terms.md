@@ -5,12 +5,14 @@
 + Base peak spectrum (BPS): spectrum obtained by recording the highest intensity at each m/z during a separation. 
         Note: Only relevant for profile spectrum
 + Centroid mode or centroid scan or centroid spectrum (from [1]): Procedure of recording mass spectra (profile mode) in which an automated computer-based system detects peaks, cal-culates the centroid based on the average m/zvalue weighted by the intensity, and assigns m/z values based on a calibration file. Only the centroid m/z value and the peak magnitude are stored.
++ Extracted ion profile (EIP) (from [1])
 + Frequency ion spectrum (FIS): number of non-nulls values at each m/z during a separation. 
         Note: Only relevant for profile spectrum
 + Mass spectrum (from [1]): Plot of the relative abundances of ions forming a beam or other collection as a function of their m/z values. 
         Note: The term is a misnomer because it is m/z rather than mass that is the independent variable in a mass spectrum 
 + Profile: Chromatogram, electropherogram, or other two-dimensional traces obtained by a detector of a separation techniques
 + Profile mode or profile scan or profile spectrum (from [1]): Method for acquiring a mass spectrum where each peak is displayed as a curve, with the data points defining the curve corresponding to the signal intensities at each particular *m*/*z* value.
++ Pure ion profile (PIP)
 + Total ion profile (TIP) (adapted from [1]): Profile (Chromatogram, electropherogram or other) obtained by summing the intensity of all ions in each of a series of mass spectra recorded as a function of retention or migration time.
 + Total ion spectrum (TIS): summation of all MS spectra obtained during a separation 
         Note: Only relevant for profile spectrum
