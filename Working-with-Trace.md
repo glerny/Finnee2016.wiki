@@ -53,7 +53,7 @@ As you can see, axes are now labelled. The trace can also be exported to Matlab 
 
 
 ***
-**Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Finnee: The User's Manual](https://github.com/glerny/Finnee2016/wiki/Finnee:-The-User's-Manual)  
+**Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Profile and spectrum](https://github.com/glerny/Finnee2016/wiki/Profile-and-spectrum)  
 **Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Working with Trace](https://github.com/glerny/Finnee2016/wiki/Working-with-Trace)   
 **Previous&nbsp;&nbsp;:**  [Converting an mzML file to a Matlab object](https://github.com/glerny/Finnee2016/wiki/Converting-an-mzML-file-to-a-Matlab-object)    
 ***
