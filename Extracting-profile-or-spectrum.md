@@ -53,7 +53,7 @@ prf1 = prf1 = myFinnee.Datasets{1}.getProfile([243.0577 243.0612])
 prf1.plot
 ~~~
 
-
+! [EIP, dataset in ctrMode(https://github.com/glerny/img4wiki/blob/master/EIPCtrDts.gif)
 
 ## Important notes (18/01/2017)
 
