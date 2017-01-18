@@ -28,8 +28,26 @@ The [getSpectra] (https://github.com/glerny/Finnee2016/wiki/getSpectra(Dataset))
 spra1 = myFinnee.Datasets{1}.getSpectra(8.537);         % Spectrum at 8.537 min
 spra2 = myFinnee.Datasets{1}.getSpectra([8.403 8.788]); % averaged spectrum between 8.403 and 8.788
 ~~~~
+   
+spra1 and spra2 are [Trace](https://github.com/glerny/Finnee2016/wiki/Trace(class)) objects will all associated properties and methods. For example,
 
-spra1 and spra2 are [trace] object will all
+>  spra2.plot
+
+![averaged Spectrum](https://github.com/glerny/img4wiki/blob/master/exampleSpectrum.gif)  
+can be used to plot the spectrum or 
+
+> MS = spra2.Data;
+
+to copy the data to the variable MS. The averaged spectrum is particularly attractive when using a centroid spectrum mode. While with profile mode, the spectrum is a continuous profile, with centroid mode Finnee2016 do not bucket the data allowing to keep the accurate masses of each spectrum. Those can be easily measured zooming around the peak of interest
+
+![averaged spectrum in centroid mode] (https://github.com/glerny/img4wiki/blob/master/SpectrumCentroid.gif)   
+
+thus allowing to defined an extremely narrow _m_/_z_ range for EIP in centroid mode.
+
+## getProfile
+
+## Important notes (18/01/2017)
+
 
 
 
