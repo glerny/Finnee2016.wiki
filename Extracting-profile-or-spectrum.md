@@ -46,6 +46,15 @@ thus allowing to defined an extremely narrow _m_/_z_ range for EIP in centroid m
 
 ## getProfile
 
+getProfile is similar to getSpectra and allows to obtain a profile at a single _m_/_z_ value or between an _m_/_z_ interval. It is evident that in the case of a centroid mode dataset a single value does not present a lot of interest.
+
+~~~
+prf1 = prf1 = myFinnee.Datasets{1}.getProfile([243.0577 243.0612])
+prf1.plot
+~~~
+
+
+
 ## Important notes (18/01/2017)
 
 
