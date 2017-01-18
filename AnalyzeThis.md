@@ -1,4 +1,8 @@
+Peak picking and figure of merits are key methods in separation sciences. The scientific literature is very rich in diverse and original algorithms that aim to detect peaks or calculate key figure of merits. Finnee2016 uses the AnalyzeThis class to allow to implement numerous approach. 
 
+# Properties
+## DataIn 
+DataInis a 2x_n_ array that contains the trace of interest (first column the axe, second column the dependent variable)
 
 
 ***
