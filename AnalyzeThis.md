@@ -2,7 +2,7 @@ Peak picking and figure of merits are key methods in separation sciences. The sc
 
 # Properties
 ## DataIn 
-DataIn is a 2*_n_ array that contains the trace of interest (first column the axe, second column the dependent variable)
+DataIn is a 2*_n_ array that contains the trace of interest (first column the axe, second column the dependent values)
 
 
 ***
