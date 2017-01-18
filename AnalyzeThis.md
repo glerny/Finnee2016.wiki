@@ -2,8 +2,8 @@
 
 
 ***
-**Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Finnee: The User's Manual](https://github.com/glerny/Finnee2016/wiki/Finnee:-The-User's-Manual)  
+**Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Peak picking and figures of merit](https://github.com/glerny/Finnee2016/wiki/Peak-picking-and-figures-of-merit)  
 **Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [AnalyzeThis](https://github.com/glerny/Finnee2016/wiki/AnalyzeThis)  
-**Previous&nbsp;&nbsp;:**  [Working with the GUI](https://github.com/glerny/Finnee2016/wiki/Working-with-the-GUI)  
+**Previous&nbsp;&nbsp;:**  [Peak picking and figures of merit](https://github.com/glerny/Finnee2016/wiki/Peak-picking-and-figures-of-merit)   
 ***
 **Related to:**
