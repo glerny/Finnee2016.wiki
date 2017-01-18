@@ -53,11 +53,11 @@ prf1 = prf1 = myFinnee.Datasets{1}.getProfile([243.0577 243.0612])
 prf1.plot
 ~~~
 
-! [EIP, dataset in ctrMode(https://github.com/glerny/img4wiki/blob/master/EIPCtrDts.gif)
+![EIP, dataset in ctrMode] (https://github.com/glerny/img4wiki/blob/master/EIPCtrDts.gif)
 
 ## Important notes (18/01/2017)
 
-
+At this time, it is not possible to save individual traces obtained using getProfile or getSpectra. The reason is that Finnee2916 uses a temporary file to store the data. This can be modified if there is a demand for it.
 
 
 ***
