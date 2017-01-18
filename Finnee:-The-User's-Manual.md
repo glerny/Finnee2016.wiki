@@ -38,6 +38,13 @@ ___
 
 [***3. Peak picking and figures of merit***] (https://github.com/glerny/Finnee2016/wiki/Peak-picking-and-figures-of-merit)
 
+&nbsp;&nbsp;[3.1. AnalyzeThis](https://github.com/glerny/Finnee2016/wiki/AnalyzeThis)  
+&nbsp;&nbsp;[3.2. Baseline methods](https://github.com/glerny/Finnee2016/wiki/Baseline_methods)  
+&nbsp;&nbsp;[3.3. Smoothing methods](https://github.com/glerny/Finnee2016/wiki/Smoothing_method)
+&nbsp;&nbsp;[3.4. Peak picking methods](https://github.com/glerny/Finnee2016/wiki/Peak_picking_methods)
+&nbsp;&nbsp;[3.5. Deconvolution methods](https://github.com/glerny/Finnee2016/wiki/Deconvolution_methods)
+  
+
 [***4. Basic operation with Dataset***](https://github.com/glerny/Finnee2016/wiki/Basic-operation-with-Dataset)
 
 &nbsp;&nbsp;[4.1. Filtering](https://github.com/glerny/Finnee2016/wiki/Filtering)  
