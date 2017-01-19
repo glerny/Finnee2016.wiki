@@ -6,7 +6,7 @@ The method doBaselinePrf in the Finnee class is used to correct a full dataset f
 
 where dts is the index to the dataset of interest (usually 1) and par4bas is a structure that contains all the necessary information. Various step are necessary to fill the par4bas structure.
 
-## Selection of the -m-/-z- of interest
+## Selection of the m/z of interest
 
 
 ***
