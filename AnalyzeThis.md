@@ -17,10 +17,21 @@ Is used to implement a peak picking method. The format should be: 'Name:paramete
 Not implemented yet
 
 ## Baseline
-It is a dependent property and will provide the baseline depending on the selected method. Baseline is a structure with   
-.bckgPts: a vector of boolean of the same size as the y values. 'true' indicates that a particular point was considered partaking to the background signal.   
-.noise: an estimated of the noise   
-.vals: the baseline vector
+It is a dependent property and will provide the baseline depending on the selected method. Baseline is a structure 
+> .bckgPts % a vector of boolean of the same size as the y values. 'true' indicates that a particular point was considered partaking to the background signal.   
+> .noise   % an estimated of the noise   
+> .vals    % values for the baseline   
+
+## PeakList
+It is a dependent property where results of the peak picking are recorded. It is a structure with:
+> .headings % headings of the columns in the table where the results are recorded
+> .data % the results  
+
+## Deconvolution
+Not implemented yet
+
+# Methods
+
 
 ***
 **Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Peak picking and figures of merit](https://github.com/glerny/Finnee2016/wiki/Peak-picking-and-figures-of-merit)  
