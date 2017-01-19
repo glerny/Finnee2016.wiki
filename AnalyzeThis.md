@@ -31,7 +31,10 @@ It is a dependent property where results of the peak picking are recorded. It is
 Not implemented yet
 
 # Methods
+## AnalyzeThis (constructor method)
+This method is used to create an AnalyzeThis object, for example:
 
+> myAT = AnalyzeThis(myProfile.Data);
 
 ***
 **Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Peak picking and figures of merit](https://github.com/glerny/Finnee2016/wiki/Peak-picking-and-figures-of-merit)  
