@@ -14,7 +14,7 @@ Unpublished
 ## Encoding
 'PF:p1'
 
-# asymmetrically reweighted penalised least squares (ArPLS)
+# Asymmetrically reweighted penalised least squares (ArPLS)
 ## Parameters
 + p1: lambda(10E2-10E9)
 + p2: alpha
