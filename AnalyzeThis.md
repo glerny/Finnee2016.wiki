@@ -32,9 +32,12 @@ Not implemented yet
 
 # Methods
 ## AnalyzeThis (constructor method)
-This method is used to create an AnalyzeThis object, for example:
+This method is used to create an AnalyzeThis object. The data should be pass as an entry variable  for example:
 
-> myAT = AnalyzeThis(myProfile.Data);
+> myAT = AnalyzeThis(myTrace.Data);
+
+## plotAnalysis
+plotAnalysis allows visualising the results of the different algorithms.
 
 ***
 **Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Peak picking and figures of merit](https://github.com/glerny/Finnee2016/wiki/Peak-picking-and-figures-of-merit)  
