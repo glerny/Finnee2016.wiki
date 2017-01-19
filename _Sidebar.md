@@ -7,5 +7,4 @@
 [3. Peak picking and figures of merit](https://github.com/glerny/Finnee2016/wiki/Peak-picking-and-figures-of-merit)  
 [4. Basic operation with Dataset](https://github.com/glerny/Finnee2016/wiki/Basic-operation-with-Dataset)  
  
-[Finnee: The Programmer LabBook](https://github.com/glerny/Finnee2016/wiki/Finnee:-The-Programmer-LabBook)  
 ---
