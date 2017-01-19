@@ -29,7 +29,7 @@ S.-J. Baek, A. Park, Y.-J. Ahn, J. Choo, Baseline correction using asymmetricall
 
 ***
 **Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Peak picking and figures of merit](https://github.com/glerny/Finnee2016/wiki/Peak-picking-and-figures-of-merit)  
-**Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [AnalyzeThis](https://github.com/glerny/Finnee2016/wiki/AnalyzeThis)  
+**Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Smoothing method](https://github.com/glerny/Finnee2016/wiki/Smoothing_method)  
 **Previous&nbsp;&nbsp;:**  [AnalyzeThis](https://github.com/glerny/Finnee2016/wiki/AnalyzeThis)  
 ***
 **Related to:**
