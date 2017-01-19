@@ -1,5 +1,5 @@
 # Introduction  
-# Finnee2016, what is the point   
+# Finnee2016, what is the point?   
 # Current stage of development
 # Declarations
 
