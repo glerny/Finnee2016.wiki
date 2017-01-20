@@ -19,10 +19,12 @@ where dtsIn is a dataset, for example
 > O4B = Options4bslCorPrf(myFinnee.Datasets{1})
 
 will launch the object with the first dataset from the object myFInnee. After hitting enter the frequency profile will be display.
+
 ![frequency profile] (https://github.com/glerny/img4wiki/blob/master/profilePlot.gif)   
 
+This figure is build using the frequency ion spectrum [FIS] (https://github.com/glerny/Finnee2016/wiki/Definition-of-terms) that is the number of nonnull values during the whole separation at each -m-/-z- value. The previous figure is an histogram representation of the FIS that allows selecting (_i_) selecting profiles at _m_/_z_ with very few nonnull values that are assumed to be noise and (_ii_) selecting profiles at _m_/_z_ with very few null values that are assumed to be, or contain, background ions. After choosing (_i_) and (_ii_), a new figure will be made that allows verifying the pertinence of your choice.
 
-
+![Selcting profiles] (https://github.com/glerny/img4wiki/blob/master/selectingprofile.gif)
 ***
 **Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Basic operation with Dataset](https://github.com/glerny/Finnee2016/wiki/Basic-operation-with-Dataset)  
 **Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Centroid algorithms](https://github.com/glerny/Finnee2016/wiki/Centroid_algorithms)   
