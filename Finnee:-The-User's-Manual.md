@@ -14,11 +14,11 @@ This wiki is because there is no point of making a good software without clear e
 * **An Open project:**  This also mean that detail explanations and tutorials are needed. I will try to give clear information in this wiki as well as in the Matlab. Video tutorials can also be made if needed.
 
 ## What Finnee2016 is not:
-* **A software:**  Finnee2016 is a Matlab toolbox and can be used without Matlab. It has been programmed with Matlab 2016a, but it may be compatible with other versions. Trial versions of Matlab can be requested from MathWorks. Standalone applications made be done in the future (GUI) if there is a demand for it.
+* **A software:**  Finnee2016 is a Matlab toolbox and can not be used without a working version of Matlab. It has been programmed with Matlab 2016a, but it may be compatible with older versions. Trial versions of Matlab can be requested from MathWorks. Standalone applications made be done in the future (GUI) if there is a demand for it.
 
 * **A finished product:**  Every classes or function are likely to change.
 
-* **Made by computer geniuses:**  I am a self-taught Matlab programmer, I am aware that the code may not be the most efficient and I know nothing about “do's and don'ts” of coding. I am alway open to constructive criticism. 
+* **Made by computer geniuses:**  I am a self-taught Matlab programmer, I am aware that the code may not be the most efficient and I know nothing about “do's and don'ts” of coding. I am alway open to constructive criticisms. 
 
 ___
 # Content
