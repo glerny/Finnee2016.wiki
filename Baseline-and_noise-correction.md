@@ -28,7 +28,7 @@ This figure is build using the frequency ion spectrum [FIS] (https://github.com/
 
 The top panel in this figure is the noise as estimated using the _m_/_z_ channels below the threshold defined in (_i_), the middle panel is the BPP calculated using only the _m_/_z_ channel over the threshold defined in (_ii_) and the bottom panel is the BPP calculated using the remaining channels. If the thresholds were well chosen, the baseline in the bottom panel should more or less be in equal to the background level. The number of profiles that will have to be corrected is indicated on in the second panel. 
 
-# Baseline and background correction parameters
+## Baseline and background correction parameters
 
 The baseline function, its parameters and the parameters for background noise removal can be optimised using the setBslParameters method. Entering
 
@@ -38,7 +38,10 @@ will launch a graphic user interface (GUI) to select the baseline correction met
 
 ![setBslParameters] (https://github.com/glerny/img4wiki/blob/master/select%20baseline.gif) 
 
-The top panel is dedicated to the baseline function and associated paramters, the bottom panel to the noise removal parameters. Function are optimised  
+The top panel is dedicated to the baseline function and associated parameters, the bottom panel to the noise removal parameters. Profiles are randomly selected, it is remanded to verify that the selected parameters allow correcting, at least ten differents profiles. When closing the windows, the structure par4bas will be created in the workspace. This structure summarised all parameters.
+
+## Baseline correction, example with the 
+
 ***
 **Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Basic operation with Dataset](https://github.com/glerny/Finnee2016/wiki/Basic-operation-with-Dataset)  
 **Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Centroid algorithms](https://github.com/glerny/Finnee2016/wiki/Centroid_algorithms)   
