@@ -43,14 +43,17 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ## Acknowledgement
 
-This work was the result of the projects:   
-1.	POCI-01-0145-FEDER-006939 (Laboratory for Process Engineering, Environment, Biotechnology and Energy – UID/EQU/00511/2013) funded by the European Regional Development Fund (ERDF), through COMPETE2020 - Programa Operacional Competitividade e Internacionalização (POCI) and by national funds, through FCT - Fundação para a Ciência e a Tecnologia.   
-2.	NORTE‐01‐0145‐FEDER‐000005 – LEPABE-2-ECO-INNOVATION, supported by North Portugal Regional Operational Programme (NORTE 2020), under the Portugal 2020 Partnership Agreement, through the European Regional Development Fund (ERDF).   
-3.	IF/00528/2013, supported by FEDER funds through the Operational Programme for Human Potential and by National Funds through FCT - Foundation for Science and Technology.    
+**This work was the result of the projects:**      
++ POCI-01-0145-FEDER-006939 (Laboratory for Process Engineering, Environment, Biotechnology and Energy – UID/EQU/00511/2013) funded by the European Regional Development Fund (ERDF), through COMPETE2020 - Programa Operacional Competitividade e Internacionalização (POCI) and by national funds, through FCT - Fundação para a Ciência e a Tecnologia. 
+  
++ NORTE‐01‐0145‐FEDER‐000005 – LEPABE-2-ECO-INNOVATION, supported by North Portugal Regional Operational Programme (NORTE 2020), under the Portugal 2020 Partnership Agreement, through the European Regional Development Fund (ERDF).   
 
-This work would not have been possible without the support of:   
-1.	The Laboratory for process Engineering, Environment, Biotechnology and Energy ([LEPABE] (https://paginas.fe.up.pt/~lepabe/) ), my host institution.   
-2.	[The Laboratory of foodomics] (http://www.cial.uam-csic.es/pagperso/foodomics/) from Madrid, especially Professor Alejandro Cifuentes, Dr Carolina Simó and Tanize dos Santos Acunha.   
++ IF/00528/2013, supported by FEDER funds through the Operational Programme for Human Potential and by National Funds through FCT - Foundation for Science and Technology.    
+
+**This work would not have been possible without the support of:**    
++ The Laboratory for process Engineering, Environment, Biotechnology and Energy ([LEPABE] (https://paginas.fe.up.pt/~lepabe/) ), my host institution.   
+
++ [The Laboratory of foodomics] (http://www.cial.uam-csic.es/pagperso/foodomics/) from Madrid, especially Professor Alejandro Cifuentes, Dr Carolina Simó and Tanize dos Santos Acunha.   
 
 
 
