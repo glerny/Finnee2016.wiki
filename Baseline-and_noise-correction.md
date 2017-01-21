@@ -64,7 +64,26 @@ It is possible to repeat the process with different baseline parameters, if this
      .noise    = 10
      .wdz      = 3
 ~~~~
-The full correction took 1.5 min. 
+
+The full correction took 1.5 min. While the original profile data file was 217 MB, the corrected file is 10 MB. Finnee2016 allows to easily compare the results.
+
+> myFinnee.Datasets{1}.BPP.plot
+
+![BPP1] (https://github.com/glerny/img4wiki/blob/master/BPP1.gif)
+
+
+> myFinnee.Datasets{2}.BPP.plot
+
+![BPP2] (https://github.com/glerny/img4wiki/blob/master/BPP2.gif)
+
+> myFinnee.Datasets{1}.getSpectra([13.77 14.03]).plot
+
+![sptrum1] (https://github.com/glerny/img4wiki/blob/master/spectr1.gif)
+
+> myFinnee.Datasets{2}.getSpectra([13.77 14.03]).plot
+
+![sptrum2] (https://github.com/glerny/img4wiki/blob/master/spectr2.gif)
+
 
 ***
 **Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Basic operation with Dataset](https://github.com/glerny/Finnee2016/wiki/Basic-operation-with-Dataset)  
