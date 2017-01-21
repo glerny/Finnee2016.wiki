@@ -38,9 +38,33 @@ will launch a graphic user interface (GUI) to select the baseline correction met
 
 ![setBslParameters] (https://github.com/glerny/img4wiki/blob/master/select%20baseline.gif) 
 
-The top panel is dedicated to the baseline function and associated parameters, the bottom panel to the noise removal parameters. Profiles are randomly selected, it is remanded to verify that the selected parameters allow correcting, at least ten differents profiles. When closing the windows, the par4bas structure will be created in the workspace; this structure summarised all parameters.
+The top panel is dedicated to the baseline function and associated parameters, the bottom panel to the noise removal parameters. Profiles are randomly selected, it is remanded to verify that the selected parameters allow correcting, at least ten differents profiles. Different baselines functions can be tested (None, PF (polynomial fitting), arPLS, arPLS2 (modified arPlS)...). Noise removal is performed using a moving window. The size of the window is determined by the   _WDZ_ parameter. For each point, in all intensities within a square of sides equal to 2*WDZ + 1 and centred around the data of interest are lower than 3 times the noise threshold, then the intensity of the data of interest is arbitrary set to zero. The initial value of the noise threshold is estimated using the _m_/_z_ channels below threshold (_i_) but can be modified. When hitting this figure, the par4bas structure will be created in the workspace; par4bas  summarised all needed parameters.
 
-## Baseline correction, example with the 
+## Baseline correction, example with the Urine CE-TOFMS dataset
+
+To the following command should be used to do the baseline correction (dependent on the size of the file, the baseline function and a number of profiles to correct this can take time):
+
+>  myFinnee = myFinnee.doBaselinePrf(1, par4bas);
+
+(or 2 if dataset 2, or ...). Upon completion, a new dataset will be created within the Finnee object. 
+
+> length(myFinnee.Datasets)
+> ans =
+>      2
+
+It is possible to repeat the process with different baseline parameters, if this case for each trial a new dataset will be created. As example using [Urine CE-TOFMS dataset] (https://data.mendeley.com/datasets/cb4hv9cp2c/2) in profile mode and , with the following parameters for par4bas
+~~~~
+    .type      = 'arPLS2'
+    .parameter = 1000000
+    .obj
+       ...
+       .Fmin   = 10
+       .Fmax   = 70
+       ...
+     .noise    = 10
+     .wdz      = 3
+~~~~
+The full correction took 1.5 min. 
 
 ***
 **Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Basic operation with Dataset](https://github.com/glerny/Finnee2016/wiki/Basic-operation-with-Dataset)  
