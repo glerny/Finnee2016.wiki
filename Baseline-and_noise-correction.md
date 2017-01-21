@@ -38,7 +38,7 @@ will launch a graphic user interface (GUI) to select the baseline correction met
 
 ![setBslParameters] (https://github.com/glerny/img4wiki/blob/master/select%20baseline.gif) 
 
-The top panel is dedicated to the baseline function and associated parameters, the bottom panel to the noise removal parameters. Profiles are randomly selected, it is remanded to verify that the selected parameters allow correcting, at least ten differents profiles. When closing the windows, the structure par4bas will be created in the workspace. This structure summarised all parameters.
+The top panel is dedicated to the baseline function and associated parameters, the bottom panel to the noise removal parameters. Profiles are randomly selected, it is remanded to verify that the selected parameters allow correcting, at least ten differents profiles. When closing the windows, the par4bas structure will be created in the workspace; this structure summarised all parameters.
 
 ## Baseline correction, example with the 
 
