@@ -16,7 +16,7 @@ with this variable, it is easy to plot or transform the data. For example
 
     will plot the BPP with scan number as x-axis
 
-Matlab integrates various tools with their graphics. In particular Zoom In, Zoom Out and Data Cursor allow to graphically explore the data.
+Matlab integrates various tools with their graphics. In particular Zoom In, Zoom Out and Data Cursor allow to explore the data graphically.
 
 ![plot of BPP](https://github.com/glerny/img4wiki/blob/master/BPPwithTrace.gif)
 
@@ -39,7 +39,7 @@ end
 
 # Class methods: plot
 
-To facilitate further analysis, some methods have been programmed in the trace class. The plot method allows displaying the data with axis and title. 
+To facilitate the data exploration and analysis, some methods have been programmed in the trace class. The plot method allows displaying the data with axis and title. 
 
 > myFinnee.Datasets{1}.BPP.plot;
 
