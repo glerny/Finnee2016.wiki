@@ -36,7 +36,7 @@ Dataset objects contain the collection of traces (trace can be MS spectrum, chro
 + YLabel, Yunit and PrecInY are information about the Y axis
 + Zlabel, Xunit are information about the Z axis
 + BPP, TIP, TIS, FIS, BIS are trace objects that contain the [base peak profile] (https://github.com/glerny/Finnee2016/wiki/Definition-of-terms), the [total ion profile] (https://github.com/glerny/Finnee2016/wiki/Definition-of-terms), the [total ion spectrum] (https://github.com/glerny/Finnee2016/wiki/Definition-of-terms), the [frequence ion spectrum] (https://github.com/glerny/Finnee2016/wiki/Definition-of-terms) and the [base ion spectrum] (https://github.com/glerny/Finnee2016/wiki/Definition-of-terms) respectively. 
-+ ListOfScans is an array of trace that contains the experimental data. If the format is ‘MS profile’, ListOfScans will contain all the [profile spectra] (https://github.com/glerny/Finnee2016/wiki/definition_of_terms) recorded by the instrument along the time; if the format is ‘MS centroid’, ListOfScans will contain all the [centroid  spectra] (https://github.com/glerny/Finnee2016/wiki/definition_of_terms) calculated from the previous profile spectra; if the format is ‘ion profile’, listOfScans will contain [extracted ion profiles] (https://github.com/glerny/Finnee2016/wiki/definition_of_terms) or [pure ion profiles] (https://github.com/glerny/Finnee2016/wiki/definition_of_terms).
++ ListOfScans is an array of trace that contains the experimental data. If the format is ‘MS profile’; ListOfScans will contain all the [profile spectra] (https://github.com/glerny/Finnee2016/wiki/definition_of_terms) recorded by the instrument along the time. If the format is ‘MS centroid’; ListOfScans will contain all the [centroid  spectra] (https://github.com/glerny/Finnee2016/wiki/definition_of_terms) calculated from the previous profile spectra. If the format is ‘ion profile’; listOfScans will contain [extracted ion profiles] (https://github.com/glerny/Finnee2016/wiki/definition_of_terms) or [pure ion profiles] (https://github.com/glerny/Finnee2016/wiki/definition_of_terms).
 
 For more information about the different properties and methods associated with this object you can check the detailed description of [Dataset] (https://github.com/glerny/Finnee2016/wiki/Dataset(class))
 
@@ -84,7 +84,7 @@ To load a Finnee object you can either use
 
 > load('(the full path)\myFinnee.mat')
 
-or you can load the .fin folder using browse for folder, and double clic on myFinnee.mat
+or you can load the .fin folder using browse for folder, and double click on myFinnee.mat
 
 ![loading Finnee](https://github.com/glerny/img4wiki/blob/master/loadFinnee.gif)  
 
