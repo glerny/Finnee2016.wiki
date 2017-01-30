@@ -1,4 +1,4 @@
-In [x-HRMS] () analysis extracted ion profiles [EIP] () is one of the most interesting tools. By filtrating the dataset around a well defined _m_/_z_ interval, it allows extracting a signal that is specific to one ionized species (molecular ions, adducts...) of a separated compounds. The principle is simple and can readily be done using the Traces objects. For example
+In [x-HRMS] () analysis, extracted ion profiles [EIP] () is one of the most interesting tools. By filtrating the dataset around a well defined _m_/_z_ interval, it allows extracting a signal that is specific to one ionized species (molecular ions, adducts...) of a separated compounds. The principle is simple and can readily be done using the Traces objects. For example
 
 ~~~~
 TimeAxe  =  myFinnee.Datasets{1}.TimeAxe.Data;       % Get the time axe from dataset 1
