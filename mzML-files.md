@@ -1,14 +1,14 @@
-Finnee2016 only works with mzML file format. This format has been developed by the Human Proteome Organization ([ HUPO] (https://hupo.org/)) and allows converting proprietary MS files to an XML likes format that can be easily processed.
+Finnee2016 only works with X-HRMS file in the mzML format. This format has been developed by the Human Proteome Organization ([ HUPO] (https://hupo.org/)) and allows converting proprietary MS files to an XML likes format that can be easily processed.
 
 # How to convert proprietary files to mzML
 
-Various software, most freely available, allow converting proprietary files to mzML. The HUPO keeps a list of available [software and freeware] (http://psidev.info/mzml_1_0_0%20). In most cases, msConvert from ProteoWizard will do the job perfectly.  
+Various software, most freely available, allow converting proprietary data to mzML. The HUPO keeps a list of available [software and freeware] (http://psidev.info/mzml_1_0_0%20). In most cases, msConvert from ProteoWizard will do the job perfectly.  
 
 
 ## Converting to mzML using msConvert  
-1. download and install ProtopWizard from [here] (http://proteowizard.sourceforge.net/downloads.shtml) carefully following every steps.  
+1. download and install ProtopWizard from [here] (http://proteowizard.sourceforge.net/downloads.shtml) carefully following every step.  
 2. start msConvert.  
-3. After loading your file and having selected the output directory, run msConvert using all basic options and either without any filters selected ([profile spectrum format] ( https://github.com/glerny/Finnee2016/wiki/Profile vs centroid spectrum)) or only Peak Picking ([centroid spectrum format] ( https://github.com/glerny/Finnee2016/wiki/Profile vs centroid spectrum)). Finnee2016 is not aimed at MSn applications.  
+3. After loading your file and having selected the output directory, run msConvert using all basic options and either without any filters selected ([profile spectrum format] ( https://github.com/glerny/Finnee2016/wiki/Profile vs centroid spectrum)) or only Peak Picking ([centroid spectrum format] ( https://github.com/glerny/Finnee2016/wiki/Profile vs centroid spectrum)). Finnee2016 is not aimed at MS<sup>n</sup> applications.  
 
 
 [[https://github.com/glerny/img4wiki/blob/master/msConvert.gif|alt=msConvert]]  
@@ -65,7 +65,7 @@ compassXport is the freeware from Bruker that allows converting Bruker proprieta
 ~~~
 
 ## With the acquisition software
-Some modern software allows exporting data in mzML format. Check in your manual for this option.
+Some modern software allows exporting data in mzML format. Check your manual for this option.
 
 # Repositories of files
 
