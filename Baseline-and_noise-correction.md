@@ -1,6 +1,6 @@
 # Baseline and background correction of a dataset recorded in profile mode
 
-The method doBaselinePrf in the Finnee class is used to correct a full dataset, recorded in profile mode, from baseline drift and background noise. Using the dataset recorded in profile mode allows avoiding potential errors induced by the centroid algorithms as well as having to reconstruct profiles using either extracted ion profile or single ion profiles. The corrected is 10 to 100 times smaller.   
+The method doBaselinePrf in the Finnee class is used to correct a full dataset, recorded in profile mode, from baseline drift and background noise. Using the dataset recorded in profile mode allows avoiding potential errors induced by the centroid algorithms as well as having to reconstruct profiles using either extracted ion profiles or single ion profiles. The corrected data are 10 to 100 times smaller.   
 Supposing a Finnee object called myFinnee, this method should be called by
 
 > myFinnee = myFinnee.doBaselinePrf(dts, par4bas)
@@ -42,17 +42,17 @@ The top panel is dedicated to the baseline function and associated parameters, t
 
 ## Baseline correction, example with the Urine CE-TOFMS dataset
 
-To the following command should be used to do the baseline correction (dependent on the size of the file, the baseline function and a number of profiles to correct this can take time):
+To the following command should be used to do the baseline correction (dependent on the size of the file, the baseline function and the number of profiles to correct, this can take time):
 
 >  myFinnee = myFinnee.doBaselinePrf(1, par4bas);
 
-(or 2 if dataset 2, or ...). Upon completion, a new dataset will be created within the Finnee object. 
+(or 2 if dataset 2...). Upon completion, a new dataset will be created within the Finnee object. 
 
 > length(myFinnee.Datasets)
 > ans =
 >      2
 
-It is possible to repeat the process with different baseline parameters, if this case for each trial a new dataset will be created. As example using [Urine CE-TOFMS dataset] (https://data.mendeley.com/datasets/cb4hv9cp2c/2) in profile mode and , with the following parameters for par4bas
+It is possible to repeat the process with different baseline parameters if this case for each trial a new dataset will be created. As example using [Urine CE-TOFMS dataset] (https://data.mendeley.com/datasets/cb4hv9cp2c/2) in profile mode and, with the following parameters for par4bas
 ~~~~
     .type      = 'arPLS2'
     .parameter = 1000000
