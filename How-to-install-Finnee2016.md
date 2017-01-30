@@ -1,10 +1,10 @@
-Finnee and Finnee2016 are not standalone softwarea they are Matlab toolboxes. To run them Matlab2016a or higher is needed. However, the toolbox allows processing large files without programming skills. If you don’t have a version of Matlab, you can always try to contact [MathWork] (https://www.mathworks.com/programs/trials/) for a product trial. They easily authorise software trials that should be sufficient for you to test Finnee and decide whenever this product is of interest for your work.
+Finnee and Finnee2016 are not standalone software; they are Matlab toolboxes, they will only work with an open session of Matlab. However, the toolbox allows processing large files without programming skills. If you do not own Matlab, you can always try to contact [MathWork] (https://www.mathworks.com/programs/trials/) for a product trial. They normally provide software tests that should be sufficient for you to test Finnee and decide whenever this product is of interest for your work.
 
-When you have Matlab install and ready to run you will have to copy the functions and classes that compose Finnee2016 to a specific folder. You can either use a specific release or use the Finnee2016 [GitHub repository](https://github.com/glerny/Finnee2016/wiki/Using-GitHub).
+When you have Matlab installed and running, you will have to copy the functions and classes that compose Finnee2016 to a particular folder. You can either use a particular release or use the Finnee2016 [GitHub repository](https://github.com/glerny/Finnee2016/wiki/Using-GitHub).
 
 # From releases
 
-Releases are made usually upon publication of a manuscript. They are a snapshot of the toolbox at a specific date. We assign a DOI to each release using [Zenodo] (https://zenodo.org/features) to facilitate citations. 
+Releases are usually made upon publication of a manuscript. They are a snapshot of the toolbox at a specific date. We assign a DOI to each release using [Zenodo] (https://zenodo.org/features) to facilitate citations. 
 
 The following releases have been made:
 
@@ -24,7 +24,7 @@ GitHub is a software repository that allows collaborative work as well as source
 1. Right-click in the white space (any blank area) in the Current Folder browser, and select Source Control>Manage Files.
 2. In the Manage Files Using Source Control dialogue box, select Git from the Source control integration list.
 3. Click Change to browse for and validate the repository path. (If you know your repository location, you can paste it into the Repository Path box and proceed to step 7.)
-4. In the Select a Repository dialogue box, specify the repository path by entering the path in the box, using the list of recent repositories, or by using the Browse to a Git repository on disk button. The Path to Finnee2016 is https://github.com/glerny/Finnee2016.git
+4. In the Select a Repository dialogue box, specify the repository path by entering the path in the box, using the list of new repositories, or by using the Browse to a Git repository on disk button. The Path to Finnee2016 is https://github.com/glerny/Finnee2016.git
 [[https://github.com/glerny/img4wiki/blob/master/path2finnee.gif|alt=path2finnee]]
 5. Click Validate to check the repository path.
 If the path is invalid, check it against your source control repository browser.
@@ -42,9 +42,9 @@ It is also possible to download all the files from git [here] (https://github.co
 When using Matlab, specific functions can be called from the command window. This allows using Finnee2016 simply by entering in the command window the right command. However, Matlab will only look for functions that are in its search path, the folder where you download the finnee2016 functions need to be added to this search path. With Matlab running, you can add a folder (and subfolder) on the search path either use  
 
 
-**The Set Path dialog box (permanent until removed)**  
-1.	On the Home tab, in the Environment section, click Set Path. The Set Path dialog box appears.  
-2.	Use the Set Path dialog box to modify the search path.  
+**The Set Path dialogue box (permanent until removed)**  
+1.	On the Home tab, in the Environment section, click Set Path. The Set Path dialogue box appears.  
+2.	Use the Set Path dialogue box to modify the search path.  
 3.	Apply or cancel the search path changes:  
 
 
