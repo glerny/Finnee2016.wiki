@@ -1,4 +1,4 @@
-In [x-HRMS] () analysis, extracted ion profiles [EIP] () is one of the most interesting tools. By filtrating the dataset around a well defined _m_/_z_ interval, it allows extracting a signal that is specific to one ionized species (molecular ions, adducts...) of a separated compounds. The principle is simple and can readily be done using the Traces objects. For example
+In [x-HRMS] (https://github.com/glerny/Finnee2016/wiki/Definition-of-terms) analysis, extracted ion profiles [EIP] (https://github.com/glerny/Finnee2016/wiki/Definition-of-terms) is one of the most interesting tools. Filtrating the dataset around a defined _m_/_z_ interval allows extracting a profile that is specific to one ionic species (molecular ions, adducts...) of a separated compounds. The principle is simple and can easily be done using the Traces objects. For example
 
 ~~~~
 TimeAxe  =  myFinnee.Datasets{1}.TimeAxe.Data;       % Get the time axe from dataset 1
@@ -15,15 +15,15 @@ plot(EIP(:,1), EIP(:,2))                             % plot resulting data
 
 ![Example EIP](https://github.com/glerny/img4wiki/blob/master/exampleEIP.gif)
 
-The small script allows very easily to obtain EIP between any _m_/_z_ interval as setup in the mzLim variable
+The small script allows obtaining EIP between any _m_/_z_ interval as set in the mzLim variable
 
 # Using the getProfile and getSpectra Dataset class methods
 
-One of the main interest of OOP is not a class can contain data in a very formalized way, but also specific methods. Two methods have been programmed, the getProfile and getSpectra, to obtain MS spectrum or extracted ion profiles from datasets
+One of the main interest of OOP is to include within a class a structured data architecture and specific method to interact with those data. Two methods have been programmed in the Dataset object, the getProfile and getSpectra methods. 
 
 ## getSpectra
 
-The [getSpectra] (https://github.com/glerny/Finnee2016/wiki/getSpectra(Dataset)) method allows to obtained either a spectrum a particular time or the average spectrum between a time interval. For example with the previous EIP with a peak maximum at 8.537 min and peak base at ~8.703 min and ~8.788 the average spectrum cab be obtained using
+The [getSpectra] (https://github.com/glerny/Finnee2016/wiki/getSpectra(Dataset)) method allows to obtain either a spectrum a particular time or the average spectrum between a time interval. For example with the previous EIP with a peak maximum at 8.537 min and peak base at ~8.703 min and ~8.788 minthe average spectrum cab be obtained using
 ~~~
 spra1 = myFinnee.Datasets{1}.getSpectra(8.537);         % Spectrum at 8.537 min
 spra2 = myFinnee.Datasets{1}.getSpectra([8.403 8.788]); % averaged spectrum between 8.403 and 8.788
@@ -46,7 +46,7 @@ thus allowing to defined an extremely narrow _m_/_z_ range for EIP in centroid m
 
 ## getProfile
 
-getProfile is similar to getSpectra and allows to obtain a profile at a single _m_/_z_ value or between an _m_/_z_ interval. It is evident that in the case of a centroid mode dataset a single value does not present a lot of interest.
+getProfile is similar to getSpectra and allows to obtain a profile at a single _m_/_z_ value or between a _m_/_z_ interval. It is evident that in the case of a centroid mode dataset a single value does not present a lot of interest.
 
 ~~~
 prf1 = prf1 = myFinnee.Datasets{1}.getProfile([243.0577 243.0612])
