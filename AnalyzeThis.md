@@ -1,4 +1,4 @@
-Peak picking and figure of merits are key methods in separation sciences. The scientific literature is very rich in diverse and original algorithms that aim to detect peaks or calculate key figure of merits. Finnee2016 uses the AnalyzeThis class to allow implementing numerous algorithms. 
+Peak picking and figure of merits are key methods in separation sciences. The scientific literature is riched in diverse and original algorithms that aim to detect peaks or calculate key figures of merits. Finnee2016 uses the AnalyzeThis class to test or implement algorithms. 
 
 # Properties
 ## DataIn 
