@@ -7,7 +7,7 @@ MS scans are recorded as a continuous trace where each ion is visualised as a Ga
 The doCentroid method allows transforming a profile dataset to a centroid dataset. doCentroid takes, as parameters, the dataset to process and a method to detect the peaks and calculate keys figure of merits (FOM). Multiple methods can be implemented. At present the possible method is
 
 ### 'LocalMax:*n*'
-This algorithm will detect every local maximum, where a local maximum is any data point whose intensity is higher or equal to the intensity of its *n* closest neighbours on each side. The accurate masses are obtained by fitting the peak maxima and its two neighbours to a polynomial of degree 2. The peak position and intensity are calculated via the parameters of the polynomial. 
+This algorithm will detect every local maximum, where a local maximum is any data point whose intensity is higher or equal to the intensities of its *n* closest neighbours on each side. The accurate masses are obtained by fitting the peak maxima and its two neighbours to a polynomial of degree 2. The peak position and intensity are calculated via the parameters of the polynomial. 
 
 ## Example with the [CETOFMS urine dataset](https://data.mendeley.com/datasets/cb4hv9cp2c/2)
 For this example, we will use centroid and profile mzML files. Two Finnee objects have been created: myFnnPrf created using the profile mzML file and myFnnCtr created using the centroid mzML file.
