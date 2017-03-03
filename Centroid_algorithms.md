@@ -11,7 +11,8 @@ This algorithm will detect every local maximum, where a local maximum is any dat
 
 ## Example with the [CETOFMS urine dataset](https://data.mendeley.com/datasets/cb4hv9cp2c/2)
 For this example, we will use the centroid and profile mzML files. Two Finnee objects are created: myFnnPrf using the profile mzML file and myFnnCtr using the centroid mzML file.
-1. First, we will compare the BPP from both datasets. We can use `myFnnCtr.Datasets{1}.BPP.plot`, However, this does not allow to compare two set of data. In this case, the best way is to extract the BPP data and plot them on the same graph.
+
++ First, we will compare the BPP from both datasets. We can use `myFnnCtr.Datasets{1}.BPP.plot`, However, this does not allow to compare two set of data. In this case, the best way is to extract the BPP data and plot them on the same graph.
 
 ~~~~
 BPP_ctr = myFnnCtr.Datasets{1}.BPP.Data;
@@ -27,7 +28,7 @@ legend('centroid data', 'profile data')
 
 As it can be seen no differences can be observed between the centroid and profile datasets in the base peak profile. 
 
-2. For a better evaluation, we can compare the scans at a particular time, for example, et 7.2 min,
++ For a better evaluation, we can compare the scans at a particular time, for example, et 7.2 min,
 
 ~~~~
 sptra_ctr7p2 = myFnnCtr.Datasets{1}.getSpectra(7.2).Data;
@@ -51,8 +52,7 @@ As it can bee seen Finnee allows to compare very easily profile and centroid sca
 
 ![https://github.com/glerny/img4wiki/blob/master/compSpr2.gif] (https://github.com/glerny/img4wiki/blob/master/compSpr2.gif)
 
-3. Running the 'LocalMax:*n*' method.
-The centroid algorithm can only be used with centroid dataset. The Value of *n* should be between 1 and 3 and is run by:
++ By running the 'LocalMax:*n*' method we calculate the centroid scansfrom the profile dataset. The Value of *n* should be between 1 and 3 and is run by:
 
 > myFnnPrf = myFnnPrf.doCentroid(1, 'localmax:2');
 
