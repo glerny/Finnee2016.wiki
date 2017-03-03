@@ -10,7 +10,7 @@ The doCentroid method allows transforming a profile dataset to a centroid datase
 This algorithm will detect every local maximum, where a local maximum is any data point whose intensity is higher or equal to the intensities of its *n* closest neighbours on each side. The accurate masses are obtained by fitting the peak maxima and its two neighbours to a polynomial of degree 2. The peak position and intensity are calculated via the parameters of the polynomial. 
 
 ## Example with the [CETOFMS urine dataset](https://data.mendeley.com/datasets/cb4hv9cp2c/2)
-For this example, we will use centroid and profile mzML files. Two Finnee objects have been created: myFnnPrf created using the profile mzML file and myFnnCtr created using the centroid mzML file.
+For this example, we will use the centroid and profile mzML files. Two Finnee objects are created: myFnnPrf using the profile mzML file and myFnnCtr using the centroid mzML file.
 1. First, we will compare the BPP from both datasets. We can use `myFnnCtr.Datasets{1}.BPP.plot`, However, this does not allow to compare two set of data. In this case, the best way is to extract the BPP data and plot them on the same graph.
 
 ~~~~
