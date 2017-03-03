@@ -35,7 +35,7 @@ sptra_ctr7p2 = myFnnCtr.Datasets{1}.getSpectra(7.2).Data;
 sptra_prf7p2 = myFnnPrf.Datasets{1}.getSpectra(7.2).Data;
 ~~~~
 
-While the MS profile scan at 7.2 mins contains 60512x2 values, the MS centroid scan only contains 2312x2 values. While the profile scan is a classical plot, the centroid scan should be a discrete plot. In Matlab, the stem representation is ideal for centroid scan.
+While the MS profile scan at 7.2 mins contains 60512x2 values, the MS centroid scan only contains 2312x2 values. Profile scans are classical continuous plot but the centroid scans should be a discrete representation. In Matlab, the stem representation is ideal for centroid scan.
 
 ~~~
 plot(sptra_prf7p2(:,1), sptra_prf7p2 (:,2), 'k')
