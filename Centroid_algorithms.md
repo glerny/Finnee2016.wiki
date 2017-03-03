@@ -11,7 +11,7 @@ This algorithm will detect every local maximum, where a local maximum is any dat
 
 ## Example with the [CETOFMS urine dataset](https://data.mendeley.com/datasets/cb4hv9cp2c/2)
 For this example, we will use centroid and profile mzML files. Two Finnee objects have been created: myFnnPrf created using the profile mzML file and myFnnCtr created using the centroid mzML file.
-1. First, we will compare the BPP from both dataset. We can use `myFnnCtr.Datasets{1}.BPP.plot`, however this does not allow to compare two set of data. In this case the best way is to extract the BPP data and plot them in the same graph.
+1. First, we will compare the BPP from both datasets. We can use `myFnnCtr.Datasets{1}.BPP.plot`, However, this does not allow to compare two set of data. In this case, the best way is to extract the BPP data and plot them on the same graph.
 
 ~~~~
 BPP_ctr = myFnnCtr.Datasets{1}.BPP.Data;
@@ -23,10 +23,36 @@ hold off
 legend('centroid data', 'profile data')
 ~~~~~
 
+![frequency profile] (https://github.com/glerny/img4wiki/blob/master/compBPP.gif)
 
+As it can be seen no differences can be observed between the centroid and profile datasets in the base peak profile. 
 
- 
- 
+2. For a better evaluation, we can compare the scans at a particular time, for example, et 7.2 min,
+
+~~~~
+sptra_ctr7p2 = myFnnCtr.Datasets{1}.getSpectra(7.2).Data;
+sptra_prf7p2 = myFnnPrf.Datasets{1}.getSpectra(7.2).Data;
+~~~~
+
+While the MS profile scan at 7.2 mins contains 60512x2 values, the MS centroid scan only contains 2312x2 values. While the profile scan is a classical plot, the centroid scan should be a discrete plot. In Matlab the stem representation is ideal   for centroid scan.
+
+~~~
+plot(sptra_prf7p2(:,1), sptra_prf7p2 (:,2), 'k')
+hold on
+plot(BPP_prf(:,1), BPP_prf(:,2), 'r')
+hold off
+legend('centroid data', 'profile data')
+~~~~~
+
+![https://github.com/glerny/img4wiki/blob/master/compSpr1.gif] (https://github.com/glerny/img4wiki/blob/master/compSpr1.gif)
+
+As it can bee seen Finnee allows to compare very easily profile and centroid scans (in this case obtain by Bruker). This is very important because poorly separated MS peaks also occur and some algorithms perform poorly in those cases.
+
+3. Running the 'LocalMax:*n*' method.
+The centroid algorithm can only be used with centroid dataset. The Value of *n* should be between 1 and 3. The command is
+> my
+
+![https://github.com/glerny/img4wiki/blob/master/compSpr2.gif] (https://github.com/glerny/img4wiki/blob/master/compSpr2.gif)
 ***
 **Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Basic operation with Dataset](https://github.com/glerny/Finnee2016/wiki/Basic-operation-with-Dataset)  
 **Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:**    
