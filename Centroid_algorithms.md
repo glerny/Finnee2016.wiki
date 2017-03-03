@@ -13,8 +13,16 @@ This algorithm will detect every local maximum, where a local maximum is any dat
 For this example, we will use centroid and profile mzML files. Two Finnee objects have been created: myFnnPrf created using the profile mzML file and myFnnCtr created using the centroid mzML file.
 1. First, we will compare the BPP from both dataset. We can use `myFnnCtr.Datasets{1}.BPP.plot`, however this does not allow to compare two set of data. In this case the best way is to extract the BPP data and plot them in the same graph.
 
+~~~~
+BPP_ctr = myFnnCtr.Datasets{1}.BPP.Data;
+BPP_prf = myFnnPrf.Datasets{1}.BPP.Data;
+plot(BPP_ctr(:,1), BPP_ctr(:,2), 'k')
+hold on
+plot(BPP_prf(:,1), BPP_prf(:,2), 'r')
+hold off
+legend('centroid data', 'profile data')
+~~~~~
 
- 
 
 
  
