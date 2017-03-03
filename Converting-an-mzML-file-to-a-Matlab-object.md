@@ -36,7 +36,7 @@ Dataset objects contain the collection of traces (trace can be MS spectrum, chro
 + YLabel, Yunit and PrecInY are information about the Y axis
 + Zlabel, Xunit are information about the Z axis
 + BPP, TIP, TIS, FIS, BIS are trace objects that contain the [base peak profile] (https://github.com/glerny/Finnee2016/wiki/Definition-of-terms), the [total ion profile] (https://github.com/glerny/Finnee2016/wiki/Definition-of-terms), the [total ion spectrum] (https://github.com/glerny/Finnee2016/wiki/Definition-of-terms), the [frequence ion spectrum] (https://github.com/glerny/Finnee2016/wiki/Definition-of-terms) and the [base ion spectrum] (https://github.com/glerny/Finnee2016/wiki/Definition-of-terms) respectively. 
-+ ListOfScans is an array of trace that contains the experimental data. If the format is ‘MS profile’; ListOfScans will contain all the [profile spectra] (https://github.com/glerny/Finnee2016/wiki/definition_of_terms) recorded by the instrument along the time. If the format is ‘MS centroid’; ListOfScans will contain all the [centroid  spectra] (https://github.com/glerny/Finnee2016/wiki/definition_of_terms) calculated from the previous profile spectra. If the format is ‘ion profile’; listOfScans will contain [extracted ion profiles] (https://github.com/glerny/Finnee2016/wiki/definition_of_terms) or [pure ion profiles] (https://github.com/glerny/Finnee2016/wiki/definition_of_terms).
++ ListOfScans is an array of trace that contains the experimental data. If the format is ‘MS profile’; ListOfScans will contain all the [profile spectra] (https://github.com/glerny/Finnee2016/wiki/definition_of_terms) recorded by the instrument along the time. If the format is ‘MS centroid’; ListOfScans will contain all the [centroid spectra] (https://github.com/glerny/Finnee2016/wiki/definition_of_terms) calculated from the previous profile spectra. If the format is ‘ion profile’; listOfScans will contain [extracted ion profiles] (https://github.com/glerny/Finnee2016/wiki/definition_of_terms) or [pure ion profiles] (https://github.com/glerny/Finnee2016/wiki/definition_of_terms).
 
 For more information about the different properties and methods associated with this object you can check the detailed description of [Dataset] (https://github.com/glerny/Finnee2016/wiki/Dataset(class))
 
@@ -58,11 +58,11 @@ For more information about the different properties and methods associated with 
 
 # Option to Finnee
 
-Different options can be used when creating a Finnee object, those can be input either using [Options4Finnee] (https://github.com/glerny/Finnee2016/wiki/Trace(class)) or using the Finnee function. Available options are:  
+Different options can be used when creating a Finnee object; those can be input either using [Options4Finnee] (https://github.com/glerny/Finnee2016/wiki/Trace(class)) or using the Finnee function. Available options are:  
 + 'tLim', should be followed by a 2x1 array allow; set the time interval of interest
 + 'mzMlim', should be followed by a 2x1 array; set the m/z interval of interest
 + 'rounding', **To be explained**
-+ 'remSpikes', **To be done**
++ 'spikes', followed by an integer *n* (*n* = 0, 1, 2 or 3). Remove spikes from each MS scans where a spike is an "MS peak" that contain *n* or less non-zeros points. By default peaks with 2 or fewer points will be removed from each scan. ('spikes', 0) is used to don't remove spikes.  
 + 'fileIn', followed by the full path to the mzML file
 + 'folderOut', path to the output folder
 + 'fileID', name of the folder (without the .fin extension)
@@ -72,6 +72,8 @@ example
 ---
 
 > myFinnee = finnee('tLim', [2 10], 'fileID', 'myExperiment', 'overwrite')
+> myFinnee = finnee('spikes', 1, 'overwrite')
+
 
 
 
