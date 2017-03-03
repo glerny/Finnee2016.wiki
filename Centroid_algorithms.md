@@ -39,7 +39,8 @@ While the MS profile scan at 7.2 mins contains 60512x2 values, the MS centroid s
 ~~~
 plot(sptra_prf7p2(:,1), sptra_prf7p2 (:,2), 'k')
 hold on
-plot(BPP_prf(:,1), BPP_prf(:,2), 'r')
+stem(sptra_ctr7p2(:,1), sptra_ctr7p2 (:,2), 'r', 'Marker', 'none')
+legend('profile data', 'centroid data')
 hold off
 legend('centroid data', 'profile data')
 ~~~~~
@@ -48,11 +49,36 @@ legend('centroid data', 'profile data')
 
 As it can bee seen Finnee allows to compare very easily profile and centroid scans (in this case obtain by Bruker). This is very important because poorly separated MS peaks also occur and some algorithms perform poorly in those cases.
 
-3. Running the 'LocalMax:*n*' method.
-The centroid algorithm can only be used with centroid dataset. The Value of *n* should be between 1 and 3. The command is
-> my
-
 ![https://github.com/glerny/img4wiki/blob/master/compSpr2.gif] (https://github.com/glerny/img4wiki/blob/master/compSpr2.gif)
+
+3. Running the 'LocalMax:*n*' method.
+The centroid algorithm can only be used with centroid dataset. The Value of *n* should be between 1 and 3 and is run by:
+
+> myFnnPrf = myFnnPrf.doCentroid(1, 'localmax:2');
+
+And we can now compare the centroid dataset obtained by the 'localmax' algorithm.
+
+~~~~
+sptra_ctr7p2 = myFnnCtr.Datasets{1}.getSpectra(7.2).Data;
+sptra_prf7p2 = myFnnPrf.Datasets{1}.getSpectra(7.2).Data;
+sptra_ctrNew = myFnnPrf.Datasets{2}.getSpectra(7.2).Data;
+~~~~
+
+Note that the new dataset, created by the centroid algorithm is stored in the myFnnPrf object. An unlimited number of datasets can be created within the same object allowing to verify any data transformation.
+
+~~~
+plot(sptra_prf7p2(:,1), sptra_prf7p2 (:,2), 'k')
+hold on
+stem(sptra_ctr7p2(:,1), sptra_ctr7p2 (:,2), 'r', 'Marker', 'none')
+stem(sptra_ctrNew(:,1), sptra_ctrNew (:,2), 'b', 'Marker', 'none')
+hold off
+legend('profile data', 'centroid data', 'centroid from localMax')
+~~~~~
+
+![https://github.com/glerny/img4wiki/blob/master/compSpr3.gif] (https://github.com/glerny/img4wiki/blob/master/compSpr3.gif)
+
+
+
 ***
 **Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Basic operation with Dataset](https://github.com/glerny/Finnee2016/wiki/Basic-operation-with-Dataset)  
 **Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:**    
