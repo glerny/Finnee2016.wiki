@@ -2,7 +2,7 @@ Finnee2016 only works with X-HRMS files in mzML format. This format has been dev
 
 # How to convert proprietary files to mzML
 
-Various software, many freely available, allow converting proprietary data to mzML. The HUPO keeps a list of available [software and freeware](http://psidev.info/mzml_1_0_0%20). While msConvert can usually convert any proprietary formats, we encounter some problems with Bruker baf files. For those CompassXport seems better.  
+Various software, many freely available, allow converting proprietary data to mzML. The HUPO keeps a list of available [software and freeware](http://psidev.info/mzml_1_0_0%20). While msConvert can usually convert any proprietary formats, we encounter some problems with Bruker baf files. For those, CompassXport seems better.  
 
 ## Converting to mzML using msConvert  
 1. download and install ProteoWizard from [here](http://proteowizard.sourceforge.net/downloads.shtml) carefully following every step.  
