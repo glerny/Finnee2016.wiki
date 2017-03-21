@@ -4,7 +4,7 @@ ___
 
 # Forewords
 
-This wiki is because there is no point of making a good software without clear explanations. However, clear and concise writing do not come easily to all of us; if you detect errors, imprecisions or incoherencies let me know. You can also directly correct the wiki and _"push"_ the corrections for me to accept them. 
+This wiki is because there is no point of making a good software without clear explanations. Sadly, clear and correct writing do not come easily to all of us; if you detect errors, imprecisions or incoherencies let me know. You can also rectify the wiki and _"push"_ the corrections for me to accept them. 
 
 ## What Finnee2016 is:
 * **A general toolbox:** Finnee was initially though for the clusters plot when using separation techniques hyphenated high-resolution mass spectrometry. Nevertheless, while Finnee2016 will provide the same functionalities, it is aimed as a general Matlab toolbox dedicate to the postprocessing of hyphenated separation techniques.   
