@@ -2,13 +2,12 @@ Finnee2016 only works with X-HRMS file in the mzML format. This format has been 
 
 # How to convert proprietary files to mzML
 
-Various software, most freely available, allow converting proprietary data to mzML. The HUPO keeps a list of available [software and freeware] (http://psidev.info/mzml_1_0_0%20). In most cases, msConvert from ProteoWizard will do the job perfectly.  
-
+Various software, most freely available, allow converting proprietary data to mzML. The HUPO keeps a list of available [software and freeware](http://psidev.info/mzml_1_0_0%20). In most cases, msConvert from ProteoWizard will do the job.  
 
 ## Converting to mzML using msConvert  
-1. download and install ProtopWizard from [here] (http://proteowizard.sourceforge.net/downloads.shtml) carefully following every step.  
+1. download and install ProtopWizard from [here](http://proteowizard.sourceforge.net/downloads.shtml) carefully following every step.  
 2. start msConvert.  
-3. After loading your file and having selected the output directory, run msConvert using all basic options and either without any filters selected ([profile spectrum format] ( https://github.com/glerny/Finnee2016/wiki/Profile vs centroid spectrum)) or only Peak Picking ([centroid spectrum format] ( https://github.com/glerny/Finnee2016/wiki/Profile vs centroid spectrum)). Finnee2016 is not aimed at MS<sup>n</sup> applications.  
+3. After loading your file and having selected the output directory, run msConvert using all basic options and either without any filters selected ([profile spectrum format]( https://github.com/glerny/Finnee2016/wiki/Profile vs centroid spectrum)) or only Peak Picking ([centroid spectrum format]( https://github.com/glerny/Finnee2016/wiki/Profile vs centroid spectrum)). Finnee2016 is not aimed at MS<sup>n</sup> applications.  
 
 
 [[https://github.com/glerny/img4wiki/blob/master/msConvert.gif|alt=msConvert]]  
