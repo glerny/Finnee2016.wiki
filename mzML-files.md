@@ -1,4 +1,4 @@
-Finnee2016 only works with X-HRMS file in the mzML format. This format has been developed by the Human Proteome Organization ([ HUPO] (https://hupo.org/)) and allows converting proprietary MS files to an XML likes format that can be easily processed.
+Finnee2016 only works with X-HRMS file in the mzML format. This format has been developed by the Human Proteome Organization ([HUPO](https://hupo.org/)) and allows converting proprietary MS files to an XML likes format that can be easily processed.
 
 # How to convert proprietary files to mzML
 
