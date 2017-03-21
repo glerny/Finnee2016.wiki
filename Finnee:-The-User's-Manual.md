@@ -24,7 +24,7 @@ ___
 # Content
 ___
 
-[***1. Where to start?***](https://github.com/glerny/Finnee2016/wiki/Where-to-start%3F)
+[***1. Where to start***](https://github.com/glerny/Finnee2016/wiki/Where-to-start%3F)
 
 &nbsp;&nbsp;[1.1 How to install Finnee2016](https://github.com/glerny/Finnee2016/wiki/How-to-install-Finnee2016)  
 &nbsp;&nbsp;[1.2. mzML files](https://github.com/glerny/Finnee2016/wiki/mzML-files)  
