@@ -42,8 +42,7 @@ It is also possible to download all the files from git [here](https://github.com
 3. Extract all in the folder of destination  
 
 #  Add to Matlab path
-When using Matlab, specific functions can be called from the command window. This allows using Finnee2016 simply by entering in the command window the right command. However, Matlab will only look for functions that are in its search path, the folder where you download the finnee2016 functions need to be added to this search path. With Matlab running, you can add a folder (and subfolder) on the search path either use  
-
+When using Matlab, specific functions can be called from the command window. This allows using Finnee2016 simply by entering in the command window the right command. Matlab will only look for functions that are in its search path, the folder where you download the finnee2016 functions need to be added to this search path. With Matlab running, you can add a folder (and subfolder) on the search path either by  
 
 **The Set Path dialogue box (permanent until removed)**  
 1.	On the Home tab, in the Environment section, click Set Path. The Set Path dialogue box appears.  
