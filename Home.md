@@ -51,7 +51,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 + IF/00528/2013, supported by FEDER funds through the Operational Programme for Human Potential and by National Funds through FCT - Foundation for Science and Technology.    
 
 **This work would not have been possible without the support of:**    
-+ The Laboratory for process Engineering, Environment, Biotechnology and Energy ([LEPABE](https://paginas.fe.up.pt/~lepabe/) ), my host institution.   
++ The Laboratory for process Engineering, Environment, Biotechnology and Energy ([LEPABE](https://paginas.fe.up.pt/~lepabe/)), my host institution.   
 
 + [The Laboratory of foodomics](http://www.cial.uam-csic.es/pagperso/foodomics/) from Madrid, especially Professor Alejandro Cifuentes, Dr Carolina Simó and Tanize dos Santos Acunha.   
 
@@ -60,7 +60,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ***
 **Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:**  
-**Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Finnee: The User's Manual] (https://github.com/glerny/Finnee2016/wiki/Finnee:-The-User's-Manual)  
+**Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Finnee: The User's Manual](https://github.com/glerny/Finnee2016/wiki/Finnee:-The-User's-Manual)  
 **Previous&nbsp;&nbsp;:** 
 ***
 **Related to:**
