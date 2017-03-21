@@ -1,8 +1,8 @@
-The built-in Matlab function [xmlread](https://www.mathworks.com/help/matlab/ref/xmlread.html) allows to load XML documents (such as mzML files). However, this function is problematic with large files. Finnee2016 uses various objects to organise the information. Moreover, data are stored in additional binary files, allowing working efficiently even with very large files.  
+The built-in Matlab function [xmlread](https://www.mathworks.com/help/matlab/ref/xmlread.html) allows to load XML documents (such as mzML files). However, this function is problematic with large files. Finnee2016 uses various objects to organise the information. Data are stored in additional binary files, allowing working efficiently even with very large files.  
 
 # The Finnee object
 
-The [Finnee class] (https://github.com/glerny/Finnee2016/wiki/Finnee(class)) is the entry object for Finnee2016 and contains all recorded information about a single [X-HRMS] (https://github.com/glerny/Finnee2016/wiki/Definition-of-terms) run. A new Finnee object should be created for each run by entering the following line in the command window
+The Finnee class is the entry object for Finnee2016 and contains all recorded information about a single [X-HRMS](https://github.com/glerny/Finnee2016/wiki/Definition-of-terms) run. A new Finnee object is created for each run by entering the following line in the command window
 
 > myFinnee = Finnee;
 
@@ -20,7 +20,7 @@ The creation of the Finnee object can take few minutes (use Ctrl-c if you want t
 + FileID is the generic name
 + options is the [Options4Finnee object] (https://github.com/glerny/Finnee2016/wiki/Options4Finnee(class)) that summarises the options related to the Finnee object
 + Datasets is an array of object [Dataset] (https://github.com/glerny/Finnee2016/wiki/Dataset(class)).
-For more information about the different properties and methods associated with this object you can check the detailed description of [Finnee] (https://github.com/glerny/Finnee2016/wiki/Finnee(class))
+For more information about the different properties and methods associated with this object you can check the detailed description of Finnee in the Matlab file.
 
 # The Dataset object
 
@@ -35,10 +35,9 @@ Dataset objects contain the collection of traces (trace can be MS spectrum, chro
 + TimeAxe contains the value for the time axis 
 + YLabel, Yunit and PrecInY are information about the Y axis
 + Zlabel, Xunit are information about the Z axis
-+ BPP, TIP, TIS, FIS, BIS are trace objects that contain the [base peak profile] (https://github.com/glerny/Finnee2016/wiki/Definition-of-terms), the [total ion profile] (https://github.com/glerny/Finnee2016/wiki/Definition-of-terms), the [total ion spectrum] (https://github.com/glerny/Finnee2016/wiki/Definition-of-terms), the [frequence ion spectrum] (https://github.com/glerny/Finnee2016/wiki/Definition-of-terms) and the [base ion spectrum] (https://github.com/glerny/Finnee2016/wiki/Definition-of-terms) respectively. 
-+ ListOfScans is an array of trace that contains the experimental data. If the format is ‘MS profile’; ListOfScans will contain all the [profile spectra] (https://github.com/glerny/Finnee2016/wiki/definition_of_terms) recorded by the instrument along the time. If the format is ‘MS centroid’; ListOfScans will contain all the [centroid spectra] (https://github.com/glerny/Finnee2016/wiki/definition_of_terms) calculated from the previous profile spectra. If the format is ‘ion profile’; listOfScans will contain [extracted ion profiles] (https://github.com/glerny/Finnee2016/wiki/definition_of_terms) or [pure ion profiles] (https://github.com/glerny/Finnee2016/wiki/definition_of_terms).
-
-For more information about the different properties and methods associated with this object you can check the detailed description of [Dataset] (https://github.com/glerny/Finnee2016/wiki/Dataset(class))
++ BPP, TIP, TIS, FIS, BIS are trace objects that contain the [base peak profile](https://github.com/glerny/Finnee2016/wiki/Definition-of-terms), the [total ion profile](https://github.com/glerny/Finnee2016/wiki/Definition-of-terms), the [total ion spectrum](https://github.com/glerny/Finnee2016/wiki/Definition-of-terms), the [frequence ion spectrum](https://github.com/glerny/Finnee2016/wiki/Definition-of-terms) and the [base ion spectrum](https://github.com/glerny/Finnee2016/wiki/Definition-of-terms) respectively. 
++ ListOfScans is an array of trace that contains the experimental data. If the format is ‘profile’; ListOfScans will contain all the [profile spectra](https://github.com/glerny/Finnee2016/wiki/definition_of_terms) recorded by the instrument along the time. If the format is ‘centroid’; ListOfScans will contain all the [centroid spectra](https://github.com/glerny/Finnee2016/wiki/definition_of_terms) calculated from the previous profile spectra. 
+For more information about the different properties and methods associated with this object you can check the detailed description of Dataset in Matlab
 
 # The Trace object
 
@@ -58,9 +57,7 @@ For more information about the different properties and methods associated with 
 
 # Option to Finnee
 
-Different options can be used when creating a Finnee object; those can be input either using [Options4Finnee] (https://github.com/glerny/Finnee2016/wiki/Trace(class)) or using the Finnee function. Available options are:  
-+ 'tLim', should be followed by a 2x1 array allow; set the time interval of interest
-+ 'mzMlim', should be followed by a 2x1 array; set the m/z interval of interest
+Different options can be used when creating a Finnee object; those are:  
 + 'rounding', **To be explained**
 + 'spikes', followed by an integer *n* (*n* = 0, 1, 2 or 3). Remove spikes from each MS scans where a spike is an "MS peak" that contain *n* or less non-zeros points. By default peaks with 2 or fewer points will be removed from each scan. ('spikes', 0) is used to don't remove spikes.  
 + 'fileIn', followed by the full path to the mzML file
@@ -71,7 +68,7 @@ Different options can be used when creating a Finnee object; those can be input 
 example
 ---
 
-> myFinnee = finnee('tLim', [2 10], 'fileID', 'myExperiment', 'overwrite')
+> myFinnee = finnee('fileID', 'myExperiment', 'overwrite')
 > myFinnee = finnee('spikes', 1, 'overwrite')
 
 
@@ -82,7 +79,7 @@ Finnee objects are saved automatically at creation or when a new dataset is adde
 
 > myFinnee.save
 
-To load a Finnee object you can either use
+To load a Finnee object, you can either use
 
 > load('(the full path)\myFinnee.mat')
 
