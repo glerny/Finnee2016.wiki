@@ -53,8 +53,6 @@ The Trace object will contain all information about a two-dimensional data serie
 + Index is the 3x1 array that allows finding the data in the binary file
 + Precision is the encoding precision
 
-For more information about the different properties and methods associated with this object you can check the detailed description of [Trace] (https://github.com/glerny/Finnee2016/wiki/Trace(class))
-
 # Option to Finnee
 
 Different options can be used when creating a Finnee object; those are:  
