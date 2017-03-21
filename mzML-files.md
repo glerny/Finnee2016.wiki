@@ -1,13 +1,13 @@
-Finnee2016 only works with X-HRMS file in the mzML format. This format has been developed by the Human Proteome Organization ([HUPO](https://hupo.org/)) and allows converting proprietary MS files to an XML likes format that can be easily processed.
+Finnee2016 only works with X-HRMS files in mzML format. This format has been developed by the Human Proteome Organization ([HUPO](https://hupo.org/)) and allows converting proprietary MS files to an XML-likes format that can easily be processed.
 
 # How to convert proprietary files to mzML
 
-Various software, most freely available, allow converting proprietary data to mzML. The HUPO keeps a list of available [software and freeware](http://psidev.info/mzml_1_0_0%20). In most cases, msConvert from ProteoWizard will do the job.  
+Various software, many freely available, allow converting proprietary data to mzML. The HUPO keeps a list of available [software and freeware](http://psidev.info/mzml_1_0_0%20). While msConvert can usually convert any proprietary formats, we encounter some problems with Bruker baf files. For those CompassXport seems better.  
 
 ## Converting to mzML using msConvert  
 1. download and install ProteoWizard from [here](http://proteowizard.sourceforge.net/downloads.shtml) carefully following every step.  
 2. start msConvert.  
-3. After loading your file and having selected the output directory, run msConvert using all basic options and either without any filters selected (profile spectrum format) or only Peak Picking (centroid spectrum format]). Finnee2016 is not aimed at MS<sup>n</sup> applications.  
+3. After loading your file and having selected the output directory, run msConvert using all basic options and either without any filters selected (profile format) or only Peak Picking (centroid format]). Finnee2016 is not aimed at MS<sup>n</sup> applications.  
 
 
 [[https://github.com/glerny/img4wiki/blob/master/msConvert.gif|alt=msConvert]]  
