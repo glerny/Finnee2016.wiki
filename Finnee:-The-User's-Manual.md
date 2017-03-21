@@ -36,7 +36,7 @@ ___
 &nbsp;&nbsp;[2.2. Extracting profile or spectrum](https://github.com/glerny/Finnee2016/wiki/Extracting-profile-or-spectrum)  
 &nbsp;&nbsp;[2.3. Working with the GUI](https://github.com/glerny/Finnee2016/wiki/Working-with-the-GUI)  
 
-[***3. Peak picking and figures of merit***] (https://github.com/glerny/Finnee2016/wiki/Peak-picking-and-figures-of-merit)
+[***3. Peak picking and figures of merit***](https://github.com/glerny/Finnee2016/wiki/Peak-picking-and-figures-of-merit)
 
 &nbsp;&nbsp;[3.1. AnalyzeThis](https://github.com/glerny/Finnee2016/wiki/AnalyzeThis)  
 &nbsp;&nbsp;[3.2. Baseline methods](https://github.com/glerny/Finnee2016/wiki/Baseline_methods)  
