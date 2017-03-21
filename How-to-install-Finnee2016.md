@@ -1,4 +1,4 @@
-Finnee can either be download from a particular release or, by interfacing Matlab with  the Finnee2016 GitHub repository.
+Finnee can either be download from a particular release or, by interfacing Matlab with the Finnee2016 GitHub repository.
 
 # From releases
 
@@ -65,6 +65,6 @@ When using Matlab, specific functions can be called from the command window. Thi
 ***
 **Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Where to start?](https://github.com/glerny/Finnee2016/wiki/Where-to-start%3F)  
 **Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [mzML files](https://github.com/glerny/Finnee2016/wiki/mzML-files)  
-**Previous&nbsp;&nbsp;:** [Where to start?](https://github.com/glerny/Finnee2016/wiki/Where-to-start%3F)  
+**Previous&nbsp;&nbsp;&nbsp;:** [Where to start?](https://github.com/glerny/Finnee2016/wiki/Where-to-start%3F)  
 ***
 
