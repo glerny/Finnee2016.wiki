@@ -32,7 +32,7 @@ If the path is invalid, check it against your source control repository browser.
 7. When you have finished specifying the path you want to retrieve, click OK.
 8. In the Manage Files Using Source Control dialogue box, select the sandbox folder where you want to put the retrieved files, and click Retrieve."
 
-It is also possible to download all the files from git [here] (https://github.com/glerny/Finnee2016/)  
+It is also possible to download all the files from git [here](https://github.com/glerny/Finnee2016/)  
 
 1. Select Clone or download  
 2. Select Download Zip  
@@ -62,7 +62,7 @@ When using Matlab, specific functions can be called from the command window. Thi
 
 ***
 **Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Where to start?](https://github.com/glerny/Finnee2016/wiki/Where-to-start%3F)  
-**Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [mzML files] (https://github.com/glerny/Finnee2016/wiki/mzML-files)  
+**Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [mzML files](https://github.com/glerny/Finnee2016/wiki/mzML-files)  
 **Previous&nbsp;&nbsp;:** [Where to start?](https://github.com/glerny/Finnee2016/wiki/Where-to-start%3F)  
 ***
 
