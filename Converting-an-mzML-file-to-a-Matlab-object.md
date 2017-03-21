@@ -1,4 +1,4 @@
-The built-in Matlab function [xmlread] (https://www.mathworks.com/help/matlab/ref/xmlread.html) allows to load XML documents (such as mzML files). However, this function is problematic with large files; the information is not readily accessible in the resulting object. Finnee2016 used three different objects to organise the information. Moreover, MS data are not stored in the object, but in additional binary files, this allows working efficiently with large files as spectra are only loaded when needed.  
+The built-in Matlab function [xmlread](https://www.mathworks.com/help/matlab/ref/xmlread.html) allows to load XML documents (such as mzML files). However, this function is problematic with large files. Finnee2016 uses various objects to organise the information. Moreover, data are stored in additional binary files, allowing working efficiently even with very large files.  
 
 # The Finnee object
 
