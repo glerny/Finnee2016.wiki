@@ -1,6 +1,4 @@
-Finnee and Finnee2016 are not standalone software; they are Matlab toolboxes, they will only work with an open session of Matlab. However, the toolbox allows processing large files without programming skills. If you do not own Matlab, you can always try to contact [MathWork](https://www.mathworks.com/programs/trials/) for a product trial. They normally provide software tests that should be sufficient for you to test Finnee and decide whenever this product is of interest for your work.
-
-When you have Matlab installed and running, you will have to copy the functions and classes that compose Finnee2016 to a particular folder. You can either use a particular release or use the Finnee2016 GitHub repository.
+Finnee can either be download from a particular release or, by interfacing Matlab with  the Finnee2016 GitHub repository.
 
 # From releases
 
@@ -10,11 +8,16 @@ The following releases have been made:
 
 ## Finnee
 ### [v3.1](https://github.com/glerny/finnee/releases/tag/3.1): Final version of the Finnee toolbox.
-The original Finnee to obtain the clusters plot.  
 
 **Linked to the following manuscript(s):**  
 &nbsp;&nbsp;&nbsp;- Erny, G.L, Acunha, T., Simó, C., Cifuentes, A., Alves, A. Finnee—A Matlab toolbox for separation techniques hyphenated high-resolution mass spectrometry dataset, Chemometrics and Intelligent Laboratory Systems 155 (2016) 138-144; [doi: 10.1016/j.chemolab.2016.04.013](http://www.sciencedirect.com/science/article/pii/S0169743916300971).  
 &nbsp;&nbsp;&nbsp;- Erny, G.L, Acunha, T., Simó, C., Cifuentes, A., Alves, A. Algorithm for comprehensive analysis of datasets from hyphenated high-resolution mass spectrometric techniques using single ion profiles and cluster analysis, Journal of Chromatography A,1429 (2016) 134-141; [doi: 10.1016/j.chroma.2015.12.005](http://www.sciencedirect.com/science/article/pii/S0021967315017550)
+
+##Finnee2016
+###[v0.3/alpha](https://github.com/glerny/Finnee2016/releases)
+
+**Linked to the following manuscript:**
+&nbsp;&nbsp;&nbsp;- Erny, G.L, Acunha, T., Simó, C., Cifuentes, A., Alves, A. Finnee—A Matlab toolbox for separation techniques hyphenated high-resolution mass spectrometry dataset, Chemometrics and Intelligent Laboratory Systems 155 (2016) 138-144; [doi: 10.1016/j.chemolab.2016.04.013](http://www.sciencedirect.com/science/article/pii/S0169743916300971).
 
 # Using GitHub
 GitHub is a software repository that allows collaborative work as well as source control. Since Matlab 2014a GitHub can easily be used. 
