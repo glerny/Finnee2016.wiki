@@ -7,14 +7,14 @@ Various software, most freely available, allow converting proprietary data to mz
 ## Converting to mzML using msConvert  
 1. download and install ProtopWizard from [here](http://proteowizard.sourceforge.net/downloads.shtml) carefully following every step.  
 2. start msConvert.  
-3. After loading your file and having selected the output directory, run msConvert using all basic options and either without any filters selected ([profile spectrum format]( https://github.com/glerny/Finnee2016/wiki/Profile vs centroid spectrum)) or only Peak Picking ([centroid spectrum format]( https://github.com/glerny/Finnee2016/wiki/Profile vs centroid spectrum)). Finnee2016 is not aimed at MS<sup>n</sup> applications.  
+3. After loading your file and having selected the output directory, run msConvert using all basic options and either without any filters selected (profile spectrum format) or only Peak Picking (centroid spectrum format]). Finnee2016 is not aimed at MS<sup>n</sup> applications.  
 
 
 [[https://github.com/glerny/img4wiki/blob/master/msConvert.gif|alt=msConvert]]  
 
 
 ## Converting to mzML using compassXport
-compassXport is the freeware from Bruker that allows converting Bruker proprietary .baf files to various open formats including mzML. While registration in the Bruker site is required, the software is free and can be downloaded [here] (https://www.bruker.com/service/support-upgrades/software-downloads/mass-spectrometry.html). IonSource made a detailed [tutorial] (http://www.ionsource.com/functional_reviews/CompassXport/CompassXport.htm). CompassXport can also be run from Matlab using the script below (you can copy/paste but don't forget to change the path).  
+compassXport is the freeware from Bruker that allows converting Bruker proprietary .baf files to various open formats including mzML. While registration in the Bruker site is required, the software is free and can be downloaded [here](https://www.bruker.com/service/support-upgrades/software-downloads/mass-spectrometry.html). IonSource made a detailed [tutorial](http://www.ionsource.com/functional_reviews/CompassXport/CompassXport.htm). CompassXport can also be run from Matlab using the script below (you can copy/paste but don't forget to change the path).  
 
 ~~~
     function status = runCompassXport(type)  
