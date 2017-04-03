@@ -51,6 +51,13 @@ ___
 &nbsp;&nbsp;[4.2. Baseline and noise correction](https://github.com/glerny/Finnee2016/wiki/Baseline-and_noise-correction)  
 &nbsp;&nbsp;[4.3. Centroid algorithms](https://github.com/glerny/Finnee2016/wiki/Centroid_algorithms)  
 
+
+[***5. Pure ion profiles and peak list***](https://github.com/glerny/Finnee2016/wiki/Pure-ion-profiles-and-peak-list)
+
+&nbsp;&nbsp;[5.1. Filtering](https://github.com/glerny/Finnee2016/wiki/Filtering)  
+&nbsp;&nbsp;[5.2. Baseline and noise correction](https://github.com/glerny/Finnee2016/wiki/Baseline-and_noise-correction)  
+&nbsp;&nbsp;[5.3. Centroid algorithms](https://github.com/glerny/Finnee2016/wiki/Centroid_algorithms)  
+
 ***
 **Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Home](https://github.com/glerny/Finnee2016/wiki)  
 **Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Where to start?](https://github.com/glerny/Finnee2016/wiki/Where-to-start%3F)  
