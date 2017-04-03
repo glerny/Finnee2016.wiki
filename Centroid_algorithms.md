@@ -81,7 +81,7 @@ legend('profile data', 'centroid data', 'centroid from localMax')
 
 ***
 **Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Basic operation with Dataset](https://github.com/glerny/Finnee2016/wiki/Basic-operation-with-Dataset)  
-**Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:**    
+**Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [***Pure ion profiles and peak list***](https://github.com/glerny/Finnee2016/wiki/Pure-ion-profiles-and-peak-list) 
 **Previous&nbsp;&nbsp;:**  [Baseline and noise correction](https://github.com/glerny/Finnee2016/wiki/Baseline-correction)  
 ***
 **Related to:**
