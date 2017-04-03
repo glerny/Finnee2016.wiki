@@ -18,7 +18,7 @@ The creation of the Finnee object can take few minutes (use Ctrl-c if you want t
 + FileID is the generic name selected in 3
 + DateOfCreation is the date when the Finnee object has been created
 + FileIn id the original mzML file
-+ Datasets is an array of objects Dataset. For more information about the different properties and methods associated with this object, you can check the detailed description of Finnee in the Matlab environment by typing help finnee.
++ Datasets is an array of objects Dataset. For more information about the different properties and methods associated with this object, you can check the detailed description of Finnee in the Matlab environment by typing > help finnee.
 
 # The Dataset object
 
