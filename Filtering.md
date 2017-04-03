@@ -34,7 +34,7 @@ By double clicking in myFinnee, it can be verified the Finnee object now have tw
 RemoveNoise can easily decrease the data size by more than 90% by only removing noise and peaks of very low intensities that are normally not processed (here below 100 counts).
 ***
 **Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Basic operation with Dataset](https://github.com/glerny/Finnee2016/wiki/Basic-operation-with-Dataset)  
-**Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Baseline and noise correction](https://github.com/glerny/Finnee2016/wiki/Baseline-and_noise-correction)   
+**Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Baseline correction](https://github.com/glerny/Finnee2016/wiki/Baseline-correction)   
 **Previous&nbsp;&nbsp;:**  [Basic operation with Dataset](https://github.com/glerny/Finnee2016/wiki/Basic-operation-with-Dataset)  
 ***
 **Related to:**
