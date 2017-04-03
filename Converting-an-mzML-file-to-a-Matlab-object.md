@@ -22,38 +22,34 @@ The creation of the Finnee object can take few minutes (use Ctrl-c if you want t
 
 # The Dataset object
 
-Dataset objects contain the collection of traces (trace can be MS spectrum, chromatogram, electropherogram or any 2D data representation) that were recorded during a single experiment. At the creation of the Finnee object only the original dataset exists, however, additional datasets can be created for example after filtering, baseline correction or centroidisation. As with Finnee, double left-click on the dataset allows listing all associated properties with a given dataset.
+Dataset objects contain the collection of traces (trace can be MS spectrum, chromatogram, electropherogram or any 2D data representation) that were recorded during a single experiment. At the creation of the Finnee object only the original dataset exists, however, additional datasets can be created, for example after filtering, baseline correction or centroidisation. As with Finnee, double left-click on the dataset allows listing all associated properties with a given dataset.
 
-![Properties of Dataset](https://github.com/glerny/img4wiki/blob/master/propertiesDataset.gif)   
+![Properties of Dataset](https://github.com/glerny/img4wiki/blob/master/0103/propertiesDataset.gif)   
 
 + Title
-+ Format defined how the dataset is made; it can either be ‘MS profile’, ‘MS centroid’, or ‘Ion profile.'
-+ Created from
-+ XLabel, Xunit and PrecInX are information about the X axis
-+ TimeAxe contains the value for the time axis 
-+ YLabel, Yunit and PrecInY are information about the Y axis
-+ Zlabel, Xunit are information about the Z axis
++ Log allows to keep a record of all transformation that were done. Here, PRF indicates that this a profile type dataset.
++ DateOfCreation
++ Format defined how the dataset is made; it can either be ‘MS profile’ or ‘MS centroid’
 + BPP, TIP, TIS, FIS, BIS are trace objects that contain the [base peak profile](https://github.com/glerny/Finnee2016/wiki/Definition-of-terms), the [total ion profile](https://github.com/glerny/Finnee2016/wiki/Definition-of-terms), the [total ion spectrum](https://github.com/glerny/Finnee2016/wiki/Definition-of-terms), the [frequence ion spectrum](https://github.com/glerny/Finnee2016/wiki/Definition-of-terms) and the [base ion spectrum](https://github.com/glerny/Finnee2016/wiki/Definition-of-terms) respectively. 
-+ ListOfScans is an array of trace that contains the experimental data. If the format is ‘profile’; ListOfScans will contain all the [profile spectra](https://github.com/glerny/Finnee2016/wiki/definition_of_terms) recorded by the instrument along the time. If the format is ‘centroid’; ListOfScans will contain all the [centroid spectra](https://github.com/glerny/Finnee2016/wiki/definition_of_terms) calculated from the previous profile spectra. 
++ ListOfScans is an array of trace that contains the experimental data. If the format is ‘profile’; ListOfScans will contain all the [profile spectra](https://github.com/glerny/Finnee2016/wiki/definition_of_terms) recorded by the instrument. If the format is ‘centroid’; ListOfScans will contain all the [centroid spectra](https://github.com/glerny/Finnee2016/wiki/definition_of_terms) calculated from the previous profile spectra. 
 For more information about the different properties and methods associated with this object you can check the detailed description of Dataset in Matlab
 
 # The Trace object
 
 The Trace object will contain all information about a two-dimensional data series. This can either be a profile (chromatogram, electropherogram…) or an MS spectra. The properties associated with the Trace object are
 
-![Properties of Trace](https://github.com/glerny/img4wiki/blob/master/propertiesTrace.gif)   
+![Properties of Trace](https://github.com/glerny/img4wiki/blob/master/0103/propertiesTrace.gif)   
 
 + Title
-+ Format (‘MS profile’, ‘MS centroid’, or ‘Ion profile’)
-+ XLabel, Xunit and PrecInX are information about the X axis
-+ YLabel, Yunit and PrecInY are information about the Y axis
-+ Path2Dat is the address of the binary file where the data are stored
-+ Index is the 3x1 array that allows finding the data in the binary file
-+ Precision is the encoding precision
++ FigureTitle, usually related to the dataset
++ TraceType: 'PRF' profile MS scan; 'CTR' centroid MS scab; 'SEP' separation profile; 'OTH' other.
++ AxisX information about the X axis (axis object) (time axis for SEP, m/z axis for CTR or PRF)
++ AxisY information about the Y axis (usually intensity)
++ Data a 2xn array with, in first column the X data and in second column the Y data
 
 # Option to Finnee
 
-Different options can be used when creating a Finnee object; those are:  
+A Finnee object can be initialised using different options; those are:  
 + 'rounding', **To be explained**
 + 'spikes', followed by an integer *n* (*n* = 0, 1, 2 or 3). Remove spikes from each MS scans where a spike is an "MS peak" that contain *n* or less non-zeros points. By default peaks with 2 or fewer points will be removed from each scan. ('spikes', 0) is used to don't remove spikes.  
 + 'fileIn', followed by the full path to the mzML file
