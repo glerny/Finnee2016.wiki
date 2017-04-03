@@ -1,8 +1,8 @@
-Finnee can either be download from a particular release or, by interfacing Matlab with the Finnee2016 GitHub repository.
+Finnee can either be download from a particular release or by interfacing Matlab with the Finnee2016 GitHub repository.
 
 # From releases
 
-Releases are usually made upon publication of a manuscript. They are a snapshot of the toolbox at a specific date. We assign a DOI to each release using [Zenodo](https://zenodo.org/features) to facilitate citations. 
+Releases are usually made upon publication of a manuscript. They are a snapshot of the toolbox at a particular date. We assigned a DOI to each version using [Zenodo](https://zenodo.org/features) to facilitate citations. 
 
 The following releases have been made:
 
@@ -20,12 +20,10 @@ The following releases have been made:
 &nbsp;&nbsp;&nbsp;- Erny, G.L, Acunha, T., Simó, C., Cifuentes, A., Alves, A. Background correction in separation techniques hyphenated to high-resolution mass spectrometry – Thorough correction with mass spectrometry scans recorded as profile spectra, Journal of Chromatography A, Volume 1492, 7 April 2017, Pages 98–105; [doi: 10.1016/j.chroma.2017.02.052](http://www.sciencedirect.com/science/article/pii/S0021967317303114).
 
 # Using GitHub
-GitHub is a software repository that allows collaborative work as well as source control. Since Matlab 2014a GitHub can easily be used. 
-
-[How to](http://www.mathworks.com/help/matlab/matlab_prog/retrieve-from-git-repository.html) "Clone a remote Git™ repository to retrieve repository files.
+GitHub is a software repository that allows collaborative work as well as source control. Since Matlab 2014a, GitHub repositories are accessible by the Matlab environment. [How to](http://www.mathworks.com/help/matlab/matlab_prog/retrieve-from-git-repository.html) "Clone a remote Git™ repository to retrieve repository files.
 
 1. Right-click in the white space (any blank area) in the Current Folder browser, and select Source Control>Manage Files.
-2. In the Manage Files Using Source Control dialogue box, select Git from the Source control integration list.
+2. In the Manage Files Using Source Control dialogue box, choose Git from the Source control integration list.
 3. Click Change to browse for and validate the repository path. (If you know your repository location, you can paste it into the Repository Path box and proceed to step 7.)
 4. In the Select a Repository dialogue box, specify the repository path by entering the path in the box, using the list of new repositories, or by using the Browse to a Git repository on disk button. The Path to Finnee2016 is https://github.com/glerny/Finnee2016.git
 [[https://github.com/glerny/img4wiki/blob/master/path2finnee.gif|alt=path2finnee]]
@@ -42,7 +40,7 @@ It is also possible to download all the files from git [here](https://github.com
 3. Extract all in the folder of destination  
 
 #  Add to Matlab path
-When using Matlab, specific functions can be called from the command window. This allows using Finnee2016 simply by entering in the command window the right command. Matlab will only look for functions that are in its search path, the folder where you download the finnee2016 functions need to be added to this search path. With Matlab running, you can add a folder (and subfolder) on the search path either by  
+When using Matlab, specific functions are called from the command window. However Matlab will only look for functions that are in its search path, Folder and functions after downloading Finnee2016 need to be added to this search path. With Matlab running, you can add a folder (and subfolder) on the search path either by  
 
 **The Set Path dialogue box (permanent until removed)**  
 1.	On the Home tab, in the Environment section, click Set Path. The Set Path dialogue box appears.  
