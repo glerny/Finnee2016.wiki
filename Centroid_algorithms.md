@@ -24,7 +24,7 @@ hold off
 legend('centroid data', 'profile data')
 ~~~~~
 
-![frequency profile] (https://github.com/glerny/img4wiki/blob/master/compBPP.gif)
+![frequency profile](https://github.com/glerny/img4wiki/blob/master/compBPP.gif)
 
 As it can be seen no differences can be observed between the centroid and profile datasets in the base peak profile. 
 
@@ -46,11 +46,11 @@ hold off
 legend('centroid data', 'profile data')
 ~~~~~
 
-![https://github.com/glerny/img4wiki/blob/master/compSpr1.gif] (https://github.com/glerny/img4wiki/blob/master/compSpr1.gif)
+![https://github.com/glerny/img4wiki/blob/master/compSpr1.gif](https://github.com/glerny/img4wiki/blob/master/compSpr1.gif)
 
 As it can bee seen Finnee allows to compare very easily profile and centroid scans (in this case obtain by Bruker). This is very important because poorly separated MS peaks also occur and some algorithms perform poorly in those cases.
 
-![https://github.com/glerny/img4wiki/blob/master/compSpr2.gif] (https://github.com/glerny/img4wiki/blob/master/compSpr2.gif)
+![https://github.com/glerny/img4wiki/blob/master/compSpr2.gif](https://github.com/glerny/img4wiki/blob/master/compSpr2.gif)
 
 + By running the 'LocalMax:*n*' method we calculate the centroid scansfrom the profile dataset. The Value of *n* should be between 1 and 3 and is run by:
 
@@ -75,7 +75,7 @@ hold off
 legend('profile data', 'centroid data', 'centroid from localMax')
 ~~~~~
 
-![https://github.com/glerny/img4wiki/blob/master/compSpr3.gif] (https://github.com/glerny/img4wiki/blob/master/compSpr3.gif)
+![https://github.com/glerny/img4wiki/blob/master/compSpr3.gif](https://github.com/glerny/img4wiki/blob/master/compSpr3.gif)
 
 
 
