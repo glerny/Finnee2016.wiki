@@ -10,7 +10,7 @@ Various software, many freely available, allow converting proprietary data to mz
 3. After loading your file and having selected the output directory, run msConvert using all basic options and either without any filters selected (profile format) or only Peak Picking (centroid format). Finnee2016 is not aimed at MS<sup>n</sup> applications.  
 
 
-[[https://github.com/glerny/img4wiki/blob/master/0101/msConvert.gif|alt=msConvert]]  
+[[https://github.com/glerny/img4wiki/blob/master/0102/msConvert.gif|alt=msConvert]]  
 
 
 ## Converting to mzML using compassXport
