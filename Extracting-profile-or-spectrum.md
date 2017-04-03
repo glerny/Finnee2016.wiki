@@ -13,7 +13,7 @@ end
 plot(EIP(:,1), EIP(:,2))                             % plot resulting data
 ~~~~
 
-![Example EIP](https://github.com/glerny/img4wiki/blob/master/exampleEIP.gif)
+![Example EIP](https://github.com/glerny/img4wiki/blob/master/0202/exampleEIP.gif)
 
 The small script allows obtaining EIP between any _m_/_z_ interval as set in the mzLim variable
 
@@ -33,14 +33,14 @@ spra1 and spra2 are Trace objects with all associated properties and methods. Fo
 
 >  spra2.plot
 
-![averaged Spectrum](https://github.com/glerny/img4wiki/blob/master/exampleSpectrum.gif)  
+![averaged Spectrum](https://github.com/glerny/img4wiki/blob/master/0202/exampleSpectrum.gif)  
 can be used to plot the spectrum or 
 
 > MS = spra2.Data;
 
 to copy the data to the variable MS. The averaged spectrum is particularly attractive when using a centroid spectrum mode. While with profile mode, the spectrum is a continuous profile, with centroid mode Finnee2016 do not bucket the data allowing to keep the accurate masses of each spectrum. Those can be easily measured zooming around the peak of interest
 
-![averaged spectrum in centroid mode](https://github.com/glerny/img4wiki/blob/master/SpectrumCentroid.gif)   
+![averaged spectrum in centroid mode](https://github.com/glerny/img4wiki/blob/master/0202/SpectrumCentroid.gif)   
 
 thus allowing to defined an extremely narrow _m_/_z_ range for EIP in centroid mode.
 
@@ -53,7 +53,7 @@ prf1 = prf1 = myFinnee.Datasets{1}.getProfile([243.0577 243.0612])
 prf1.plot
 ~~~
 
-![EIP, dataset in ctrMode](https://github.com/glerny/img4wiki/blob/master/EIPCtrDts.gif)
+![EIP, dataset in ctrMode](https://github.com/glerny/img4wiki/blob/master/0202/EIPCtrDts.gif)
 
 ## Important notes (18/01/2017)
 
