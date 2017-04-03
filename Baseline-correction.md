@@ -10,13 +10,11 @@ where dts is the index to the dataset of interest (usually 2).
 
 The first step in the background correction is the selection of the m/z values corresponding to profiles that should be corrected for baseline drift. This is done graphically using a frequency distribution. This represents for every m/z, the % of non-zeros values. m/z that contains the only contribution for ions that originate from separated species will have a low % of nonzeros values unlikes m/z at which ions present in the mobile phase or BGE are detected. Ideally, the threshold should be between 30 and 50%
 
-![FrequencyDistribution]
-(https://github.com/glerny/img4wiki/blob/master/0402/frequencyDistribution.gif) 
+![FrequencyDistribution](https://github.com/glerny/img4wiki/blob/master/0402/frequencyDistribution.gif) 
 
 The adequacy of the chosen threshold can be verified in the next step where the base peak profile (BPP) constructed using (top) m/z that will be corrected for baseline drift is compared with the BPP (bottom) constructed with uncorrected m/z. Ideally, as shown bellow, the baseline of the bottom profile should be close to zero. 
 
-![Results]
-(https://github.com/glerny/img4wiki/blob/master/0402/selectionmz.gif) 
+![Results](https://github.com/glerny/img4wiki/blob/master/0402/selectionmz.gif) 
 
 
 ## Baseline and background correction parameters
