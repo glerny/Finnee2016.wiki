@@ -77,7 +77,7 @@ To load a Finnee object, you can either use
 
 or you can load the .fin folder using browse for folder, and double click on myFinnee.mat
 
-![loading Finnee](https://github.com/glerny/img4wiki/blob/master/loadFinnee.gif)  
+![loading Finnee](https://github.com/glerny/img4wiki/blob/master/0104/loadFinnee.gif)  
 
  
 ***
