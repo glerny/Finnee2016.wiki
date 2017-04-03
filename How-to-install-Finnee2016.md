@@ -26,7 +26,7 @@ GitHub is a software repository that allows collaborative work as well as source
 2. In the Manage Files Using Source Control dialogue box, choose Git from the Source control integration list.
 3. Click Change to browse for and validate the repository path. (If you know your repository location, you can paste it into the Repository Path box and proceed to step 7.)
 4. In the Select a Repository dialogue box, specify the repository path by entering the path in the box, using the list of new repositories, or by using the Browse to a Git repository on disk button. The Path to Finnee2016 is https://github.com/glerny/Finnee2016.git
-[[https://github.com/glerny/img4wiki/blob/master/path2finnee.gif|alt=path2finnee]]
+[[https://github.com/glerny/img4wiki/blob/master/0101/path2finnee.gif|alt=path2finnee]]
 5. Click Validate to check the repository path.
 If the path is invalid, check it against your source control repository browser.
 6. If you see an authentication dialogue box for your repository, enter login information to continue.
@@ -51,12 +51,12 @@ When using Matlab, specific functions are called from the command window. Howeve
 **Using the Current Folder panel (Only until the next session)**  
 1.	Click on the browse for folder icon to navigate to the parent folder of the folder you want to add
 
-[[https://github.com/glerny/img4wiki/blob/master/add2path1.gif|alt= add2path1]]  
+[[https://github.com/glerny/img4wiki/blob/master/0101/add2path1.gif|alt= add2path1]]  
 
 2.	Right click on the target folder  
 3.	Select add to path|Selected Folders and Subfolders  
 
-[[https://github.com/glerny/img4wiki/blob/master/add2path2.gif|alt= add2path2]]  
+[[https://github.com/glerny/img4wiki/blob/master/0101/add2path2.gif|alt= add2path2]]  
 
 
 
