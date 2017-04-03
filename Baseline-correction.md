@@ -20,11 +20,11 @@ where dtsIn is a dataset, for example
 
 will launch the object with the first dataset from the object myFInnee. After hitting enter, the frequency profile will be display. 
 
-![frequency profile] (https://github.com/glerny/img4wiki/blob/master/profilePlot.gif)   
+![frequency profile](https://github.com/glerny/img4wiki/blob/master/profilePlot.gif)   
 
 This figure is build using the frequency ion spectrum [FIS] (https://github.com/glerny/Finnee2016/wiki/Definition-of-terms) that is the number of nonnull values during the whole separation at each -m-/-z- value. The previous figure is a histogram representation of the FIS that allows selecting (_i_) selecting profiles at _m_/_z_ with very few nonnull values that are assumed to be noise and (_ii_) selecting profiles at _m_/_z_ with very few null values that are assumed to be, or contain background ions. After choosing (_i_) and (_ii_), a new figure will be made that allows verifying the pertinence of your choice.
 
-![Selecting profiles] (https://github.com/glerny/img4wiki/blob/master/selectingprofile.gif)
+![Selecting profiles](https://github.com/glerny/img4wiki/blob/master/selectingprofile.gif)
 
 The top panel in this figure is the noise as estimated using the _m_/_z_ channels below the threshold defined in (_i_), the middle panel is the BPP calculated using only the _m_/_z_ channel over the threshold defined in (_ii_) and the bottom panel is the BPP calculated using the remaining channels. If the thresholds were well chosen, the baseline in the bottom panel should more or less be in equal to the background level. The number of profiles that will have to be corrected is indicated on in the second panel. 
 
@@ -36,7 +36,7 @@ The baseline function, its parameters and the parameters for background noise re
 
 will launch a graphic user interface (GUI) to select the baseline correction method
 
-![setBslParameters] (https://github.com/glerny/img4wiki/blob/master/select%20baseline.gif) 
+![setBslParameters](https://github.com/glerny/img4wiki/blob/master/select%20baseline.gif) 
 
 The top panel is dedicated to the baseline function and associated parameters, the bottom panel to the noise removal parameters. Profiles are randomly selected, it is remanded to verify that the selected parameters allow correcting, at least ten differents profiles. Different baselines functions can be tested (None, PF (polynomial fitting), arPLS, arPLS2 (modified arPlS)...). Noise removal is performed using a moving window. The size of the window is determined by the   _WDZ_ parameter. For each point, in all intensities within a square of sides equal to 2*WDZ + 1 and centred around the data of interest are lower than 3 times the noise threshold, then the intensity of the data of interest is arbitrary set to zero. The initial value of the noise threshold is estimated using the _m_/_z_ channels below threshold (_i_) but can be modified. When hitting this figure, the par4bas structure will be created in the workspace; par4bas  summarised all needed parameters.
 
@@ -69,20 +69,20 @@ The full correction took 1.5 min. While the original profile data file was 217 M
 
 > myFinnee.Datasets{1}.BPP.plot
 
-![BPP1] (https://github.com/glerny/img4wiki/blob/master/BPP1.gif)
+![BPP1](https://github.com/glerny/img4wiki/blob/master/BPP1.gif)
 
 
 > myFinnee.Datasets{2}.BPP.plot
 
-![BPP2] (https://github.com/glerny/img4wiki/blob/master/BPP2.gif)
+![BPP2](https://github.com/glerny/img4wiki/blob/master/BPP2.gif)
 
 > myFinnee.Datasets{1}.getSpectra([13.77 14.03]).plot
 
-![sptrum1] (https://github.com/glerny/img4wiki/blob/master/spectr1.gif)
+![sptrum1](https://github.com/glerny/img4wiki/blob/master/spectr1.gif)
 
 > myFinnee.Datasets{2}.getSpectra([13.77 14.03]).plot
 
-![sptrum2] (https://github.com/glerny/img4wiki/blob/master/spectr2.gif)
+![sptrum2](https://github.com/glerny/img4wiki/blob/master/spectr2.gif)
 
 
 ***
