@@ -13,14 +13,12 @@ If entered without any option (as it is on top), you will be asked to:
 
 The creation of the Finnee object can take few minutes (use Ctrl-c if you want to abort). All information are stored in a new folder whose name is the one given in 3, with a ´.fin´extension. This folder contains the Matlab file ‘myFinnee.mat’ and one or more large files with a random name. Those are the binary data files. The variable myFinnee should also be in your workspace with as value *‘1x1Finnee’*. In Matlab, you can easily interact with the variables. For example, right-clicking on *myFinnee* allows you to rename it. If you double left-click on this variable, you should see the five properties associated with this variable.
 
-![Properties of Finnee](https://github.com/glerny/img4wiki/blob/master/propertiesFinnee.gif)  
+![Properties of Finnee](https://github.com/glerny/img4wiki/blob/master/0103/propertiesFinnee.gif)  
 
-+ mzMLDump  is a structure that contains information initially presents in the mzML file
-+ Path2Fin is the location and name of the Finnee directory 
-+ FileID is the generic name
-+ options is the [Options4Finnee object] (https://github.com/glerny/Finnee2016/wiki/Options4Finnee(class)) that summarises the options related to the Finnee object
-+ Datasets is an array of object [Dataset] (https://github.com/glerny/Finnee2016/wiki/Dataset(class)).
-For more information about the different properties and methods associated with this object you can check the detailed description of Finnee in the Matlab file.
++ FileID is the generic name selected in 3
++ DateOfCreation is the date when the Finnee object has been created
++ FileIn id the original mzML file
++ Datasets is an array of objects Dataset. For more information about the different properties and methods associated with this object, you can check the detailed description of Finnee in the Matlab environment by typing help finnee.
 
 # The Dataset object
 
