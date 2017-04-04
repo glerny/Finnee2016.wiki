@@ -15,7 +15,7 @@ The centergram representation is simply obtained using
 
 
 ***
-**Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Pure ion profiles and peak list](https://github.com/glerny/Finnee2016/wiki/Pure-ion-profiles-and-peak-list)  
+**Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Pure ion profile and peak list](https://github.com/glerny/Finnee2016/wiki/Pure-ion-profile-and-peak-list)  
 **Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Clusters plot](https://github.com/glerny/Finnee2016/wiki/Clusters-plot)  
 **Previous&nbsp;&nbsp;:**  [Pure ion profiles](https://github.com/glerny/Finnee2016/wiki/Pure-ion-profiles)  
 ***
