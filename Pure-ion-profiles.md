@@ -4,9 +4,16 @@ In X-HRMS, each scan is an image of the composition of the mixture leaving the s
 
 In the toolbox, the PeakList object deals with extraction of pure ion profiles, the peak list as well as with various representation associated with it. It is an independent object that will be saved in the .fin folder. To object is initialise using the following command:
 
-> myPeakList = PeakList(dtsIn, deltmz, minPts, thrInt)
+> myPeakList = PeakList(dtsIn, thrInt, deltmz, minPts)
 
-where dtsIn is a centroid Dataset (i.e. myFinnee.Datasets{4}) and deltmz is the m/z threshold that will determine if two points in successive scans belong to the same PIP. Typically deltmz should be bellow 0.1 m/z. Only PIPs with more than minPts and with, at least, one point of intensity higher than thrInt will be recorded. The value for minPts depends on the MS scan rate and profile peak width, but should not be bellow 5. The value for  thrInt should be equal or greater than the threshold used for noise removal. The PIP algorithms developed for PeakList should work for any centroid dataset. However, it was designed for datasets that were corrected for baseline drift and background noise. Best results will be obtained if those steps were performed. 
+where dtsIn is a centroid Dataset (i.e. myFinnee.Datasets{4}) and deltmz is the m/z threshold that will determine if two points in successive scans belong to the same PIP. Typically deltmz should be bellow 0.1 m/z. Only PIPs with more than minPts and with, at least, one point of intensity higher than thrInt will be recorded. The value for minPts depends on the MS scan rate and profile peak width, but should not be bellow 5. The value for  thrInt should be equal or greater than the threshold used for noise removal. The PIP algorithms developed for PeakList should work for any centroid dataset. However, it was designed for datasets that were corrected for baseline drift and background noise. Best results will be obtained if those steps were performed. For example with the CE-TOFMS dataset, we used
+
+> myPeakList = PeakList(myFinnee.Datasets{5}, 100, 0.1, 5);
+
+where Datasets{5} was obtained after 
+1. Noise reduction.  myFinnee = myFinnee.filterDataset(1, 'RemoveNoise:5:5:100');
+1. Baseline correction. myFinnee = myFinnee.BaselineCorrection(2);
+1. 
 PeakList objects contain the list of all PIPS that were constructed from the dataset as well as associated figures of merits (FOM).  
 
 
