@@ -9,7 +9,7 @@ The centergram representation is simply obtained using
 
 > myPeakList.Centergram
 
-
+![Centergram1](https://github.com/glerny/img4wiki/blob/master/0502/centergram1.gif) 
 
 
 
