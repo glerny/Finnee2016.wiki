@@ -2,7 +2,7 @@ In X-HRMS, each scan is an image of the composition of the mixture leaving the s
 
 # the PeakList object  
 
-In the toolbox, the PeakList object deals with extraction of pure ion profiles, the peak list as well as with various representation associated with it. It is an independent object that will be saved in the .fin folder. To object is initialise using the following command:
+In the toolbox, the PeakList object deals with extraction of pure ion profiles, the peak list as well as different representation associated with it. It is an independent object that is saved in the .fin folder. To object is initialise using the following command:
 
 > myPeakList = PeakList(dtsIn, thrInt, deltmz, minPts)
 
@@ -18,7 +18,21 @@ where Datasets{5} was obtained as follow:
 
 PeakList objects contain the list of all PIPS that were constructed from the dataset as well as associated figures of merits (FOM).  
 
+![PropertiesPeakList](https://github.com/glerny/img4wiki/blob/master/0501/propertiesPeakList.gif) 
 
+## BPP and TIP
+
+The base peak profile (BPP) and total ion profile (TIP) in myPeakList are constructed using only the data points that are arranged in PIPs. This allows verifying the performance of the algorithms.
+
+## LstPIP
+
+LstPIP contains all individual PIPs. In this example, 912 PIPs were extracted from the dataset. Each PIP can be easily visualised using
+
+> myPeakList.LstPIP{Id}.plot
+where Id is the index to one of the PIP.
+
+
+![PropertiesPeakList](https://github.com/glerny/img4wiki/blob/master/0501/examplePIP.gif) 
 
 
 
