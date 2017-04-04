@@ -1,5 +1,11 @@
-The centergram representation is a superposition of the base peak profile and a line graph representation of the peak list. The line graph is a Matlab [stem plot](https://www.mathworks.com/help/matlab/ref/stem.html) of the peak centre in the x-axis and peak maximum intensity in the y-axis. The example bellow was obtained using the [CE-TOFMS urine dataset](https://data.mendeley.com/datasets/cb4hv9cp2c/2). The peak list was obtained  using  
-1. MyF
+The centergram representation is a superposition of the base peak profile and a line graph representation of the peak list. The line graph is a Matlab [stem plot](https://www.mathworks.com/help/matlab/ref/stem.html) of the peak centre in the x-axis and peak maximum intensity in the y-axis. The example bellow was obtained using the [CE-TOFMS urine dataset](https://data.mendeley.com/datasets/cb4hv9cp2c/2). The peak list was obtained  after the following transformation
+1. myFinnee = myFinnee.filterDataset(1, 'RemoveNoise:5:5:100');  
+1. myFinnee = myFinnee.BaselineCorrection(2);  
+1. myFinnee = myFinnee.filterDataset(3, 'RemoveNoise:5:5:100');  
+1. myFinnee = myFinnee.doCentroid(4, 'LocalMax:2:0');  
+1. myPeakList = PeakList(myFinnee.Datasets{5}, 100, 0.1, 5);
+
+
 
 
 ***
