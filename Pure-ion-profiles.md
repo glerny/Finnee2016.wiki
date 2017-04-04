@@ -39,19 +39,7 @@ The plot method superposes a profile-like representation with the position in th
 The right panel in the figure summarised key figures of merits. Those are the intensity at PIP apex, the time at PIP apex, the peak area, the peak centre, the peak variance, the average m/z values of all points with the standard deviation between brackets and the accurate mass. Peak area, centre and variance are calculated using [statistical moments](https://www.researchgate.net/publication/244078612_Measurement_of_statistical_moments_of_resolved_and_overlapping_chromatographic_peaks). The accurate mass is the sum of the product of the intensities and m/z values of all points divided by the sum of intensities. 
 
 ## FOM
-FOM is a structure that summarised the figure of merits of all PIPs. myPeakList.FOM possess two fields, Headings and Data, where Data in a 10xn array. FOM.Data could be used to filter the PIPs, compare dataset,... 
-Whithin the frame of this work we used PeakList two develop two new representation facilitating a comprehensive analysis of X-HRMS datasets. Those are the centergram and cluster plots. 
-
-
-
-
-
-
-
-
-
-
-
+FOM is a structure that summarised the figure of merits of all PIPs. myPeakList.FOM possess two fields, Headings and Data, where Data in a 10xn array. FOM.Data could be used to filter the PIPs, compare dataset... Whithin the frame of this work, we used PeakList two develop two new representation facilitating a comprehensive analysis of X-HRMS datasets. Those are the centergram and clusters plot. 
 
 
 
