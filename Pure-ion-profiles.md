@@ -10,13 +10,14 @@ where dtsIn is a centroid Dataset (i.e. myFinnee.Datasets{4}) and deltmz is the 
 
 > myPeakList = PeakList(myFinnee.Datasets{5}, 100, 0.1, 5);
 
-where Datasets{5} was obtained after 
+where Datasets{5} was obtained as follow:
 1. Noise reduction.  myFinnee = myFinnee.filterDataset(1, 'RemoveNoise:5:5:100');
 1. Baseline correction. myFinnee = myFinnee.BaselineCorrection(2);
 1. Noise reduction.  myFinnee = myFinnee.filterDataset(3, 'RemoveNoise:5:5:100');
 1. Centroidisation. myFinnee = myFinnee.doCentroid(4, 'LocalMax:2:0');
 
 PeakList objects contain the list of all PIPS that were constructed from the dataset as well as associated figures of merits (FOM).  
+
 
 
 
