@@ -13,18 +13,27 @@ The centergram representation is simply obtained using
 
 or after zooming in
 
-![Centergram1](https://github.com/glerny/img4wiki/blob/master/0502/centergram2.gif) 
+![Centergram2](https://github.com/glerny/img4wiki/blob/master/0502/centergram2.gif) 
 
 The superposition of the stem plot with the BPP allows to easily notice coeluting species. Using the Data cursor, individual stem line can be selected allowing to attach to the graph a datatip with key FOMs. A new figure will also pop in with the corresponding PIP.  
 
 
-![Centergram1](https://github.com/glerny/img4wiki/blob/master/0502/PIP1.gif) 
+![PIP1](https://github.com/glerny/img4wiki/blob/master/0502/PIP1.gif) 
 
 It should be noted, that while some lines should be aligned with maxima in the BPP, this is not, as here, always the case. As bellow, if two ions do not significantly differs in their m/z and are not baseline separated they may be concatenated in a single PIP.
 
-![Centergram1](https://github.com/glerny/img4wiki/blob/master/0502/PIP2.gif) 
+![PIP2](https://github.com/glerny/img4wiki/blob/master/0502/PIP2.gif) 
 
-In this particular example, this can be corrected using a smallest 
+In this particular example, this can be corrected using a smaller deltmz. However, this is not always the case.
+
+> myPeakList = PeakList(myFinnee.Datasets{5}, 100, 0.01, 5);
+
+
+![Centergram3](https://github.com/glerny/img4wiki/blob/master/0502/centergram3.gif) 
+
+The centergram representation is particularly attractive to detect base peak ions even in very complex mixtures and with an extremely low separation. This is demonstrated bellow with the four lines that are indicated in the previous figure.
+
+![PIPs](https://github.com/glerny/img4wiki/blob/master/0502/PIPs.gif) 
 
 
 
