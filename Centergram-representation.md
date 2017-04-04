@@ -5,6 +5,12 @@ The centergram representation is a superposition of the base peak profile and a 
 1. myFinnee = myFinnee.doCentroid(4, 'LocalMax:2:0');  
 1. myPeakList = PeakList(myFinnee.Datasets{5}, 100, 0.1, 5);
 
+The centergram representation is simply obtained using
+
+> myPeakList.Centergram
+
+
+
 
 
 
