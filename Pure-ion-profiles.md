@@ -36,7 +36,7 @@ where Id is the index to one of the PIP.
 ![PropertiesPeakList](https://github.com/glerny/img4wiki/blob/master/0501/examplePIP.gif) 
 
 The plot method superposes a profile-like representation with the position in the m/z axis of all points that constitute the PIP. While ideally, the PIP algorithms should only select one data points per scan for a given PIP, this is not often the case. Additional points can be present either due to background noise or because ions with very close m/z are not baseline separated. The incidence of such events can be decreased by using smaller deltmz. However, this can also result in incomplete profiles.  
-The right panel in the figure summarised key figures of merits. Those are the intensity at PIP apex, the time at PIP apex, the peak area, the peak centre, the peak variance, the average m/z values of all points with it standard deviation and the accurate mass. Peak area, centre and variance are calculated using [statistical moments](https://www.researchgate.net/publication/244078612_Measurement_of_statistical_moments_of_resolved_and_overlapping_chromatographic_peaks). 
+The right panel in the figure summarised key figures of merits. Those are the intensity at PIP apex, the time at PIP apex, the peak area, the peak centre, the peak variance, the average m/z values of all points with the standard deviation between brackets and the accurate mass. Peak area, centre and variance are calculated using [statistical moments](https://www.researchgate.net/publication/244078612_Measurement_of_statistical_moments_of_resolved_and_overlapping_chromatographic_peaks). The accurate mass is the sum of the product of the intensities and m/z values of all points divided by the sum of intensities. 
 
 
 
