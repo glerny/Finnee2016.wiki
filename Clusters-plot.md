@@ -9,10 +9,9 @@ where CC is the cut correlation coefficient.
 ![clustersplot](https://github.com/glerny/img4wiki/blob/master/0503/clusterspot.gif)
 
 
+Clusters plots provide a comprehensive representation of complex X-HRMS. As with the centergram representation, the data cursor tool can be used to attach to the graph key figure of merits and open a new window with information about the selected cluster. This is demonstrated below with the two clusters selected previously.
 
-
-
-
+![clusters](https://github.com/glerny/img4wiki/blob/master/0503/clusters.gif)
 
 
 ## Reference
