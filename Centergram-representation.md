@@ -15,7 +15,10 @@ or after zooming in
 
 ![Centergram1](https://github.com/glerny/img4wiki/blob/master/0502/centergram2.gif) 
 
-The superposition of the stem plot with the BPP allows to easily notice coeluting species. 
+The superposition of the stem plot with the BPP allows to easily notice coeluting species. Using the Data cursor, individual stem line can be selected allowing to attach to the graph a datatip with key FOMs. A new figure will also pop in with the corresponding PIP.  
+
+
+![Centergram1](https://github.com/glerny/img4wiki/blob/master/0502/PIP1.gif) 
 
 
 
