@@ -20,7 +20,7 @@ The superposition of the stem plot with the BPP allows to easily notice coelutin
 
 ![PIP1](https://github.com/glerny/img4wiki/blob/master/0502/PIP1.gif) 
 
-It should be noted, that while some lines should be aligned with maxima in the BPP, this is not, as here, always the case. As bellow, if two ions do not significantly differs in their m/z and are not baseline separated they may be concatenated in a single PIP.
+It should be noted, that while some lines should be aligned with maxima in the BPP, this is not always the case. As bellow, if two ions do not significantly differs in their m/z and are not baseline separated they may be concatenated in a single PIP.
 
 ![PIP2](https://github.com/glerny/img4wiki/blob/master/0502/PIP2.gif) 
 
