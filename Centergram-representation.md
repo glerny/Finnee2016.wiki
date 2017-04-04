@@ -35,8 +35,6 @@ The centergram representation is particularly attractive to detect base peak ion
 
 ![PIPs](https://github.com/glerny/img4wiki/blob/master/0502/PIPs.gif) 
 
-
-
 ***
 **Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Pure ion profile and peak list](https://github.com/glerny/Finnee2016/wiki/Pure-ion-profile-and-peak-list)  
 **Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Clusters plot](https://github.com/glerny/Finnee2016/wiki/Clusters-plot)  
