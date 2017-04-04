@@ -11,6 +11,11 @@ The centergram representation is simply obtained using
 
 ![Centergram1](https://github.com/glerny/img4wiki/blob/master/0502/centergram1.gif) 
 
+or after zooming in
+
+![Centergram1](https://github.com/glerny/img4wiki/blob/master/0502/centergram2.gif) 
+
+The superposition of the stem plot with the BPP allows to easily notice coeluting species. 
 
 
 
