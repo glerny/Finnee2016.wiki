@@ -6,7 +6,7 @@ In the toolbox, the PeakList object deals with extraction of pure ion profiles, 
 
 > myPeakList = PeakList(dtsIn, thrInt, deltmz, minPts)
 
-where dtsIn is a centroid Dataset (i.e. myFinnee.Datasets{4}) and deltmz is the m/z threshold that will determine if two points in successive scans belong to the same PIP. Typically deltmz should be bellow 0.1 m/z. Only PIPs with more than minPts and with, at least, one point of intensity higher than thrInt will be recorded. The value for minPts depends on the MS scan rate and profile peak width, but should not be bellow 5. The value for  thrInt should be equal or greater than the threshold used for noise removal. The PIP algorithms developed for PeakList should work for any centroid dataset. However, it was designed for datasets that were corrected for baseline drift and background noise. Best results will be obtained if those steps were performed. For example with the CE-TOFMS dataset, we used
+where dtsIn is a centroid Dataset (i.e. myFinnee.Datasets{4}) and deltmz is the m/z threshold that will determine if two points in successive scans belong to the same PIP. Typically deltmz should be bellow 0.1 m/z. Only PIPs with more than minPts and with, at least, one point of intensity higher than thrInt will be recorded. The value for minPts depends on the MS scan rate and profile peak width, but should not be bellow 5. The value for thrInt should be equal or greater than the threshold used for noise removal. The PIP algorithms developed for PeakList should work for any centroid dataset. However, it was designed for datasets that were corrected for baseline drift and background noise. Best results will be obtained if those steps were performed. For example with the CE-TOFMS dataset, we used
 
 > myPeakList = PeakList(myFinnee.Datasets{5}, 100, 0.1, 5);
 
@@ -28,12 +28,15 @@ The base peak profile (BPP) and total ion profile (TIP) in myPeakList are constr
 
 LstPIP contains all individual PIPs. In this example, 912 PIPs were extracted from the dataset. Each PIP can be easily visualised using
 
-> myPeakList.LstPIP{Id}.plot
+> myPeakList.LstPIP{Id}.plot  
+
 where Id is the index to one of the PIP.
 
 
 ![PropertiesPeakList](https://github.com/glerny/img4wiki/blob/master/0501/examplePIP.gif) 
 
+The plot method superposes a profile-like representation with the position in the m/z axis of all points that constitute the PIP. While ideally, the PIP algorithms should only select one data points per scan for a given PIP, this is not often the case. Additional points can be present either due to background noise or because ions with very close m/z are not baseline separated. The incidence of such events can be decreased by using smaller deltmz. However, this can also result in incomplete profiles.  
+The right panel in the figure summarised key figures of merits. Those are the intensity at PIP apex, the time at PIP apex, the peak area, the peak centre, the peak variance, the average m/z values of all points with it standard deviation and the accurate mass. Peak area, centre and variance are calculated using [statistical moments](https://www.researchgate.net/publication/244078612_Measurement_of_statistical_moments_of_resolved_and_overlapping_chromatographic_peaks). 
 
 
 
