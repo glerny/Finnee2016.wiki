@@ -19,6 +19,9 @@ The following releases have been made:
 **Linked to the following manuscript:**  
 &nbsp;&nbsp;&nbsp;- Erny, G.L, Acunha, T., Simó, C., Cifuentes, A., Alves, A. Background correction in separation techniques hyphenated to high-resolution mass spectrometry – Thorough correction with mass spectrometry scans recorded as profile spectra, Journal of Chromatography A, Volume 1492, 7 April 2017, Pages 98–105; [doi: 10.1016/j.chroma.2017.02.052](http://www.sciencedirect.com/science/article/pii/S0021967317303114).
 
+### [v1.0/alpha](https://github.com/glerny/Finnee2016/tree/v1.0/alpha)
+Include pure ion profiles (PIP), centergram and clusters plot
+
 # Using GitHub
 GitHub is a software repository that allows collaborative work as well as source control. Since Matlab 2014a, GitHub repositories are accessible by the Matlab environment. [How to](http://www.mathworks.com/help/matlab/matlab_prog/retrieve-from-git-repository.html) "Clone a remote Git™ repository to retrieve repository files.
 
