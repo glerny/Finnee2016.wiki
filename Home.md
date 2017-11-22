@@ -8,14 +8,14 @@ Commercial instruments come with software that allows analysing ([X-HRMS](https:
 Finnee2016 is not a finished product. It is in constant development.Files are likely to be modified. Finnee2016 aims to be a collaborative work; you can correct, comment or contact me if you would like some unique features. You can also contact me or follow this project via [Research Gate](https://www.researchgate.net/project/Finnee-A-Matlab-toolbox-for-post-processing-of-separation-techniques-hyphenated-high-resolution-mass-spectrometry  "Research Gate").
 
 # Acknowledgement
-##This work is supported by the following projects
+## This work is supported by the following projects
 - **POCI-01-0145-FEDER-006939** (Laboratory for Process Engineering, Environment, Biotechnology and Energy – UID/EQU/00511/2013) funded by the European Regional Development Fund (ERDF), through COMPETE2020 - Programa Operacional Competitividade e Internacionalização (POCI) and by national funds, through FCT - Fundação para a Ciência e a Tecnologia.
 
 - **NORTE‐01‐0145‐FEDER‐000005 – LEPABE-2-ECO-INNOVATION**, supported by North Portugal Regional Operational Programme (NORTE 2020), under the Portugal 2020 Partnership Agreement, through the European Regional Development Fund (ERDF).   
 
 - **IF/00528/2013**, supported by FEDER funds through the Operational Programme for Human Potential and by National Funds through FCT - Foundation for Science and Technology.    
 
-##This work would not have been possible without the support of   
+## This work would not have been possible without the support of   
  
 - **[The Laboratory for process Engineering, Environment, Biotechnology and Energy (LEPABE)](https://paginas.fe.up.pt/~lepabe/)**, my host institution.   
 
