@@ -38,7 +38,8 @@ ___
 &nbsp;&nbsp;[2.6. Trace: Methods](https://github.com/glerny/Finnee2016/wiki/Extracting-profile-or-spectrum)  
 
 [***3. Correcting a Dataset***](https://github.com/glerny/Finnee2016/wiki/Peak-picking-and-figures-of-merit)  
-&nbsp;&nbsp;[3.1. Alignining MS scans to a common axis](https://github.com/glerny/Finnee2016/wiki/Alignining-MS-scans-to-a-common axis)  
+
+&nbsp;&nbsp; [3.1. Alignining MS scans to a common axis](https://github.com/glerny/Finnee2016/wiki/Alignining-MS-scans-to-a-common axis)  
 &nbsp;&nbsp;[3.2. Savitzky-Golay filtering](https://github.com/glerny/Finnee2016/wiki/Savitzky-Golay-filtering)  
 &nbsp;&nbsp;[3.3. Baseline correction](https://github.com/glerny/Finnee2016/wiki/Baseline-correction)   
 &nbsp;&nbsp;[3.4. Background noise removal](https://github.com/glerny/Finnee2016/wiki/Background-noise-removal)   
