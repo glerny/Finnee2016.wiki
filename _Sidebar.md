@@ -1,4 +1,4 @@
-[#Finnee: The User's manual](https://github.com/glerny/Finnee2016/wiki/Finnee:-The-User's-Manual)  
+## [Finnee: The User's manual](https://github.com/glerny/Finnee2016/wiki/Finnee:-The-User's-Manual)  
 
 ---
   
