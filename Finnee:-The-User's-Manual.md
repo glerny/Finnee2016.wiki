@@ -27,11 +27,11 @@ ___
 [***1. Where to start***?](https://github.com/glerny/Finnee2016/wiki/Where-to-start%3F)  
 &nbsp;&nbsp;[1.1 How to install Finnee2016](https://github.com/glerny/Finnee2016/wiki/How-to-install-Finnee2016)  
 &nbsp;&nbsp;[1.2. mzML files](https://github.com/glerny/Finnee2016/wiki/mzML-files)  
-&nbsp;&nbsp;[1.3. Converting an mzML file to a Matlab object](https://github.com/glerny/Finnee2016/wiki/Converting-an-mzML-file-to-a-Finnee-object)  
+&nbsp;&nbsp;[1.3. Converting an mzML file to a Finnee object](https://github.com/glerny/Finnee2016/wiki/Converting-an-mzML-file-to-a-Finnee-object)  
 
 [***2. The Trace, Dataset and Finnee objects***](https://github.com/glerny/Finnee2016/wiki/Profile-and-spectrum)  
-&nbsp;&nbsp;[2.1. Finnee: Data and properties](https://github.com/glerny/Finnee2016/wiki/Finnee:-Data-and-properties) 
-&nbsp;&nbsp;[2.2. Finnee: Methods](https://github.com/glerny/Finnee2016/wiki/Finnee:-Methods) 
+&nbsp;&nbsp;[2.1. Finnee: Data and properties](https://github.com/glerny/Finnee2016/wiki/Finnee:-Data-and-properties)  
+&nbsp;&nbsp;[2.2. Finnee: Methods](https://github.com/glerny/Finnee2016/wiki/Finnee:-Methods)  
 &nbsp;&nbsp;[2.3. Dataset: Data and properties](https://github.com/glerny/Finnee2016/wiki/Dataset:-Data-and-properties)  
 &nbsp;&nbsp;[2.4. Dataset: Methods](https://github.com/glerny/Finnee2016/wiki/Dataset:-Methods)  
 &nbsp;&nbsp;[2.5. Trace: Data and properties](https://github.com/glerny/Finnee2016/wiki/Trace:-Data-and-properties)  
@@ -52,7 +52,7 @@ ___
 
 
 ***
-**Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Home](https://github.com/glerny/Finnee2016/wiki)  
-**Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Where to start?](https://github.com/glerny/Finnee2016/wiki/Where-to-start%3F)  
+**Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Home](https://github.com/glerny/Finnee2016/wiki)  
+**Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Where to start?](https://github.com/glerny/Finnee2016/wiki/Where-to-start%3F)  
 **Previous:**  [Home](https://github.com/glerny/Finnee2016/wiki)  
 ***
