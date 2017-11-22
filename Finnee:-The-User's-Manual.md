@@ -34,8 +34,8 @@ ___
 &nbsp;&nbsp;[2.2. Trace: Methods](https://github.com/glerny/Finnee2016/wiki/Extracting-profile-or-spectrum)  
 &nbsp;&nbsp;[2.3. Dataset: Data and properties](https://github.com/glerny/Finnee2016/wiki/Working-with-the-GUI)  
 &nbsp;&nbsp;[2.4. Dataset: Methods](https://github.com/glerny/Finnee2016/wiki/Working-with-the-GUI)  
-&nbsp;&nbsp;[2.5. Finnee: Data and properties](https://github.com/glerny/Finnee2016/wiki/Working-with-the-GUI)
-&nbsp;&nbsp;[2.5. Finnee: Methods](https://github.com/glerny/Finnee2016/wiki/Working-with-the-GUI)  
+&nbsp;&nbsp;[2.5. Finnee: Data and properties](https://github.com/glerny/Finnee2016/wiki/Working-with-the-GUI)  
+&nbsp;&nbsp;[2.6. Finnee: Methods](https://github.com/glerny/Finnee2016/wiki/Working-with-the-GUI)  
 
 [***3. Correcting a Dataset***](https://github.com/glerny/Finnee2016/wiki/Peak-picking-and-figures-of-merit)  
 &nbsp;&nbsp;[3.1. AnalyzeThis](https://github.com/glerny/Finnee2016/wiki/AnalyzeThis)  
