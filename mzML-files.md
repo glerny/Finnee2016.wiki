@@ -73,5 +73,5 @@ mzML files can be obtained online
 ***
 **Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Where to start?](https://github.com/glerny/Finnee2016/wiki/Where-to-start%3F)  
 **Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Converting an mzML file to a Finnee object](https://github.com/glerny/Finnee2016/wiki/Converting-an-mzML-file-to-a-Finnee-object)  
-**Previous&nbsp;&nbsp;:** [How to install Finnee2016](https://github.com/glerny/Finnee2016/wiki/How-to-install-Finnee2016)  
+**Previous:** [How to install Finnee2016](https://github.com/glerny/Finnee2016/wiki/How-to-install-Finnee2016)  
 ***
