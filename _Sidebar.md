@@ -1,11 +1,11 @@
-
+  
 [Finnee: The User's manual](https://github.com/glerny/Finnee2016/wiki/Finnee:-The-User's-Manual)  
 ---
-
+   
 [1. Where to start?](https://github.com/glerny/Finnee2016/wiki/Where-to-start%3F)  
-[2. Profile and spectrum](https://github.com/glerny/Finnee2016/wiki/Profile-and-spectrum)  
-[3. Peak picking and figures of merit](https://github.com/glerny/Finnee2016/wiki/Peak-picking-and-figures-of-merit)  
-[4. Basic operation with dataset](https://github.com/glerny/Finnee2016/wiki/Basic-operation-with-Dataset)  
-[5. Pure ion profile and peak list](https://github.com/glerny/Finnee2016/wiki/Pure-ion-profile-and-peak-list)  
- 
+[2. Trace, Dataset and Finnee objects](https://github.com/glerny/Finnee2016/wiki/Trace,-Dataset-and-Finnee-objects)  
+[3. Correcting a Dataset](https://github.com/glerny/Finnee2016/wiki/Correcting-a-Dataset)  
+[4. Mining for features, using replicates and peak matching](https://github.com/glerny/Finnee2016/wiki/Mining-for-features,-using-replicates-and-peak-matching)  
+[5. Tutorials](https://github.com/glerny/Finnee2016/wiki/Tutorials)  
+  
 ---
