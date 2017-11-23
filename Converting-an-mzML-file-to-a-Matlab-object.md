@@ -66,7 +66,7 @@ Finnee objects are saved automatically at creation or when a new dataset is adde
 
 or you can load the .fin folder using browse for folder, and double click on myFinnee.mat
 
-![loading Finnee](https://github.com/glerny/img4wiki/blob/master/0104/loadFinnee.gif)  
+![loading Finnee](https://github.com/glerny/img4wiki/blob/master/0103/loadFinnee.gif)  
 
  
 ***
