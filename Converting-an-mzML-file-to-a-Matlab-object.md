@@ -1,79 +1,64 @@
-The built-in Matlab function [xmlread](https://www.mathworks.com/help/matlab/ref/xmlread.html) allows to load XML documents (such as mzML files). However, this function is problematic with large files. Finnee2016 uses various objects to organise the information. Data are stored in additional binary files, allowing working efficiently even with very large files.  
+# Data architecture of Finnee
+With high-resolution mass spectrometry, x-HRMS mzML are easily larger than 1 GB. Such files can be open using specialised editors such as [EmEditor](https://en.wikipedia.org/wiki/EmEditor "EmEditor"). mzML files are structured text files where tags and attributes allow organising the information. To find specific information, ones need to scan the files for a specific tag and attribute as defined by the [HUPO mzML Specification](http://www.psidev.info/mzml_1_0_0%20 "mzML"). While mzML files could be used directly, this is not efficient when working with Matlab. Finnee used various objects to organise the information in an optimised way for Matlab. The finnee toolbox used binary files to store MS scans. In this ways, every transformation can be recorded without needing to load very large files on memory. However, it is necessary to first process the mzML file. This is done via the creation of the Finnee object **myFinnee**.
 
-# The Finnee object
+# Creating the Finnee Object with the GUI
+The Finnee object can be done via running the following command
 
-The Finnee class is the entry object for Finnee2016 and contains all recorded information about a single [X-HRMS](https://github.com/glerny/Finnee2016/wiki/Definition-of-terms) run. A new Finnee object is created for each run by entering the following line in the command window
+    > myFinnee = Finnee;
 
-> myFinnee = Finnee;
+if used without options, the command Finnee will run a graphic user interface (GUI) and ask for  
 
-If entered without any option (as it is on top), you will be asked to:  
-1. Select the mzML file  
-2. Select a folder of destination  
-3. Enter a generic name  
+1.  the location and name of the mzML file  
+![select mzML file](https://github.com/glerny/img4wiki/blob/master/0103/FinneeGUI_selectFile.gif)  
 
-The creation of the Finnee object can take a while (use Ctrl-c if you want to abort). All information are stored in a new folder whose name is the one given in 3, with a ´.fin´extension. This folder contains the Matlab file ‘myFinnee.mat’ and one or more large files with a random name. Those are the binary data files. The variable myFinnee should also be in your workspace with as value *‘1x1Finnee’*. In Matlab, you can easily interact with the variables. For example, right-clicking on *myFinnee* allows you to rename it. If you double left-click on this variable, you should see the properties associated with this variable.
+1. A generic name for the destination folder  
+![choose folder name](https://github.com/glerny/img4wiki/blob/master/0103/FinneeGUI_selectName.gif)  
 
-![Properties of Finnee](https://github.com/glerny/img4wiki/blob/master/0103/propertiesFinnee.gif)  
+1. A location for the destination folder  
+![choose folder location](https://github.com/glerny/img4wiki/blob/master/0103/FinneeGUI_selectFile.gif)  
 
-+ FileID is the generic name selected in 3
-+ DateOfCreation is the date when the Finnee object has been created
-+ FileIn id the original mzML file
-+ Datasets is an array of objects Dataset. For more information about the different properties and methods associated with this object, you can check the detailed description of Finnee in the Matlab environment by typing > help finnee.
+The process can take up to 30 mins, depending on the size of the mzML file and specificities of the computer. After completion a new folder with the extension .fin will have been created, this folder the Matlab object myFinnee.mat and binary file with a random name.  
+![resulting file](https://github.com/glerny/img4wiki/blob/master/0103/FinneeGUI_resultingFolder.gif)
 
-# The Dataset object
+The binary file contains all MS scans, myFinnee record the index to those data. The resulting binary file is half the size of the original mzML file. File within the .fin folder should not be moved, renamed or deleted. 
 
-Dataset objects contain the collection of traces (trace can be MS spectrum, chromatogram, electropherogram or any 2D data representation) that were recorded during a single experiment. At the creation of the Finnee object only the original dataset exists, however, additional datasets can be created, for example after filtering, baseline correction or centroidisation. As with Finnee, double left-click on the dataset allows listing all associated properties with a given dataset.
+# Creating the Finnee Object with options
 
-![Properties of Dataset](https://github.com/glerny/img4wiki/blob/master/0103/propertiesDataset.gif)   
+The Finnee command may be run with various options. The general command is as follow:
 
-+ Title
-+ Log allows to keep a record of all transformation that were done. Here, PRF indicates that this a profile type dataset.
-+ DateOfCreation
-+ Format defined how the dataset is made; it can either be ‘MS profile’ or ‘MS centroid’
-+ BPP, TIP, TIS, FIS, BIS are trace objects that contain the [base peak profile](https://github.com/glerny/Finnee2016/wiki/Definition-of-terms), the [total ion profile](https://github.com/glerny/Finnee2016/wiki/Definition-of-terms), the [total ion spectrum](https://github.com/glerny/Finnee2016/wiki/Definition-of-terms), the [frequence ion spectrum](https://github.com/glerny/Finnee2016/wiki/Definition-of-terms) and the [base ion spectrum](https://github.com/glerny/Finnee2016/wiki/Definition-of-terms) respectively. 
-+ ListOfScans is an array of trace that contains the experimental data. If the format is ‘profile’; ListOfScans will contain all the [profile spectra](https://github.com/glerny/Finnee2016/wiki/definition_of_terms) recorded by the instrument. If the format is ‘centroid’; ListOfScans will contain all the [centroid spectra](https://github.com/glerny/Finnee2016/wiki/definition_of_terms) calculated from the previous profile spectra. 
-For more information about the different properties and methods associated with this object you can check the detailed description of Dataset in Matlab
+    myFinnee = Finnee(options1, param1, options1, param2,...)
 
-# The Trace object
+where options can be as follow:  
 
-The Trace object will contain all information about a two-dimensional data series. This can either be a profile (chromatogram, electropherogram…) or an MS spectra. The properties associated with the Trace object are
-
-![Properties of Trace](https://github.com/glerny/img4wiki/blob/master/0103/propertiesTrace.gif)   
-
-+ Title
-+ FigureTitle, usually related to the dataset
-+ TraceType: 'PRF' profile MS scan; 'CTR' centroid MS scab; 'SEP' separation profile; 'OTH' other.
-+ AxisX information about the X axis (axis object) (time axis for SEP, m/z axis for CTR or PRF)
-+ AxisY information about the Y axis (usually intensity)
-+ Data a 2xn array with, in first column the X data and in second column the Y data
-
-# Option to Finnee
-
-A Finnee object can be initialised using different options; those are:  
-+ 'rounding', **To be explained**
-+ 'spikes', followed by an integer *n* (*n* = 0, 1, 2 or 3). Remove spikes from each MS scans where a spike is an "MS peak" that contain *n* or less non-zeros points. By default peaks with 2 or fewer points will be removed from each scan. ('spikes', 0) is used to don't remove spikes.  
-+ 'fileIn', followed by the full path to the mzML file
-+ 'folderOut', path to the output folder
-+ 'fileID', name of the folder (without the .fin extension)
-+ 'overwrite', delete 'folderout'/'fileID'.fin if it exists
-
-example
----
-
-> myFinnee = finnee('fileID', 'myExperiment', 'overwrite')
-> myFinnee = finnee('spikes', 1, 'overwrite')
+- *'overwrite'*. No parameters; delete first the folder .fin if any exist  
+- *'fileIn'*. param is the full path to the mzML file  
+- *'folderOut'*. param is the path to the destination folder  
+- *'tLim'*. param is a 2x1 array of reals. param(1) is the starting time at which the scans should be recorded and param(2) then ending time.
+- *'spikes'*. param is an integer equal to 0 to 3 (default value: 1). With this option, spikes will be removed for each MS scans before recording, where spikes are series of non-zeroes intensities, delimited by zeros intensities values, whose number of points is less or equal that param. By default, singleton points (param = 1) are removed.
 
 
+# Batch creation
 
+Using options with the Finnee command allows batch creation. For example, using the followingg script:
+
+    [file, path] = uigetfile('*.mzML', 'MultiSelect', 'on'); % load multiple mzML files (they should all 
+                                                             % be in the same folder)
+    folderOut = uigetdir();                                     % get the destination folde
+    for ii = 1:length(file)                                  % loop on each mzML file
+        ii, datetime                                         % follow the routine
+        [~, fileID, ~] = fileparts(file{ii});                % generic name for the finne folder, here name
+                                                             % of the mzML file with the .fin extension
+        myFinnee   = Finnee('overwrite', ...
+                     'tLim', [0 30],     ...
+                     'fileIn', fullfile(path, file{ii}),...
+                     'folderOut', folderOut, ...
+                     'fileID', fileID);
+    end
 
 # Loading and saving
-Finnee objects are saved automatically at creation or when a new dataset is added. However, it is possible to add or delete traces, delete datasets or edit some properties. To save your modification, use 
+Finnee objects are saved automatically at creation or when a new dataset is added.To load a Finnee object, you can either use
 
-> myFinnee.save
-
-To load a Finnee object, you can either use
-
-> load('(the full path)\myFinnee.mat')
+    load('(the full path)\myFinnee.mat')
 
 or you can load the .fin folder using browse for folder, and double click on myFinnee.mat
 
@@ -81,8 +66,7 @@ or you can load the .fin folder using browse for folder, and double click on myF
 
  
 ***
-**Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Where to start?](https://github.com/glerny/Finnee2016/wiki/Where-to-start%3F)  
-**Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Trace, Dataset and Finnee objects](https://github.com/glerny/Finnee2016/wiki/Trace,-Dataset-and-Finnee-objects)  
-**Previous:** [mzML files](https://github.com/glerny/Finnee2016/wiki/mzML-files)  
+**Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Where to start?](https://github.com/glerny/Finnee2016/wiki/Where-to-start%3F)  
+**Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Profile and spectrum](https://github.com/glerny/Finnee2016/wiki/Profile-and-spectrum)  
+**Previous&nbsp;&nbsp;&nbsp;:** [mzML files](https://github.com/glerny/Finnee2016/wiki/mzML-files)  
 ***
-
