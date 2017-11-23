@@ -2,13 +2,22 @@
 Datasets are a collection of MSscans that described the separation and aquisition. The Finnee object can hold many datasets, while the first dataset will be made by the recording of the MS scans as a function time, Finnee allows manipulating the data in order to improve the quality of information. Each transformation will be recorded in a new dataset.
 
 # General Properties
-* **.Title** Title of the Trace
-* **.FigureTitle** Title to be displayed in the figure Title 
-* **.TraceType** Type of trace. The possibilities are _SEP_ - Chromatogram, electropherogram or any separation profile; _CTR_ - MS centroid scan; _PRF_ - MS profile scans; _OTR_ - Other
-* **.AxisX** Information about the x-axis (label, unit precision)
-* **.AxisY** Information about the y-axis (label, unit precision)
-* **.Path2Fin** Path to the Finnee folder if related to one, otherwise empty
-* **.AdiParam** Structure that can be used to store any supplementary information.   
+* **.Log** A recording of all transformations that were done to obtain this dataset
+* **.DateOfCreation** Self explanatory  
+* **.Format** Format of the MS scans (centroid' or 'profile'
+* **.BPP**. A Trace object, the base peak profile; the maximum intensity of each MS scan
+* **.TIP**. A Trace object, the total ion profile; the sum intensity of each MS scans
+* **.TIS**. A Trace object, the total ion spectrum; only available if a common m/z axis exists. The sum of all MS scan
+* **.FIS**. A Trace object, the frequency ion spectrum; only available if a common m/z axis exists. The number of non-zero values at every m/z increment.
+* **.BIS**. A Trace object, the base iso spectrum; only available if a common m/z axis exist., the maximum intensity at every m/z increment.
+* **.LAST**. A blank Trace object  
+* **.ListOfScans** An array of Trace Object. The MS scans. 
+* **.Options4crt** Information on the function used to create the dataset
+* **.Path2Dat** The list of all dat files linked to the Trace objects.
+* **.AxisX** Information about the x-axis (label, unit precision, and data for the axis)
+* **.AxisY** Information about the y-axis (label, unit precision and data for teh axis)
+* **.AxisZ** Information about the z-axis (label, unit precision)
+* **.tol4MZ** m/z tolerance
 
 
 
