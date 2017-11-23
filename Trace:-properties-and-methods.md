@@ -32,7 +32,7 @@ The following properties should be used:
 * **.InfoTrc** A structure with the Ganeral properties
 * **.bz** Bit size: 4 if **.Precision** is 'single', 8 if **.Precision.** is 'double'
 
-# methods
+# Methods
 
 ### Trace
 Creator method
