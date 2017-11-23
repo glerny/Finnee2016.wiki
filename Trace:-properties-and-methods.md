@@ -1,16 +1,12 @@
 # Introduction
 Trace is aimed at any two-dimensional data. It is used to stored MS spectrum, either profile or centroid format, but also profiles. A trace can either contain the data or link to the binary file and only records the index to the data
 
-# Properties
+# General Properties
 * **Title.** Title of the Trace
 * **FigureTitle.** Title to be displayed in the figure Title 
-        TraceType   % information about the typr of trace: 
-        % SEP - Chromatogram, electropherogram or any separation profile 
-        % CTR - MS centroided scan; 
-        % PRF - MS profile scans
-        % OTR - Other
-        AxisX        % Information about AxisX (label, unit precision)
-        AxisY        % Information about AxisY (label, unit precision)
+* **TraceType.** Type of trace. The possibilities are _SEP_ - Chromatogram, electropherogram or any separation profile; _CTR_ - MS centroid scan; _PRF_ - MS profile scans; _OTR_ - Other
+* **AxisX.** Information about the X axis (label, unit precision)
+* **AxisY.** Information about the X axis (label, unit precision)
         Path2Fin     % Link to the Finnee folder
         Precision    % 'inFile' only; Precision in the binary files
         Path2Dat     % 'InFile' only; Address to the file where
