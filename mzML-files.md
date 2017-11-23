@@ -6,7 +6,7 @@ Various software, many freely available, allow converting proprietary data to mz
 ## Converting to mzML using msConvert  
 1. download and install ProteoWizard from [here](http://proteowizard.sourceforge.net/downloads.shtml) carefully following every step.  
 2. start msConvert.  
-3. After loading your file and having selected the output directory, run msConvert using all basic options and either without any filters selected (profile format) or only Peak Picking (centroid format). Finnee2016 is not aimed at MS<sup>n</sup> applications.  
+3. After loading your file and having selected the output directory, run msConvert using all basic options and either without any filters selected (profile format) or only Peak Picking (centroid format). Finnee2016 is not aimed at MS<sup>n</sup> applications, and we recomand not using any filters to record the MS spectra as profile.
 
 
 [[https://github.com/glerny/img4wiki/blob/master/0102/msConvert.gif|alt=msConvert]]  
@@ -70,6 +70,11 @@ Some modern software allows exporting data in mzML format. Check your manual for
 mzML files can be obtained online
 + [CE-TOFMS data from a urine sample - mzML files with scans in profile or centroid spectrum format](https://data.mendeley.com/datasets/cb4hv9cp2c/2)  
 + [UHPLC-QTOFMS data from a urine sample - mzML files with scans in profile or centroid spectrum format](https://data.mendeley.com/datasets/6rn82jdv8d/1)
+
+# Remarks on MS instrument setup
+
+At the moment, when starting Finnee only MS<sup>1</sup> scans are recorded, in future releases MS<sup>n</sup> data will also be used. However, from our experience, better results are obtained if the MS instrument is set up for MS<sup>1</sup> experiment, this because the scan rate is constant allowing a better estimation of the background noise. Similarly, low-intensity points should not be filtered out; those are needed for the determination of the background noise.
+
 ***
 **Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Where to start?](https://github.com/glerny/Finnee2016/wiki/Where-to-start%3F)  
 **Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Converting an mzML file to a Finnee object](https://github.com/glerny/Finnee2016/wiki/Converting-an-mzML-file-to-a-Finnee-object)  
