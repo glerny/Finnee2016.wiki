@@ -7,7 +7,13 @@ Trace is aimed at any two-dimensional data. It is used to stored MS spectrum, ei
 * **TraceType.** Type of trace. The possibilities are _SEP_ - Chromatogram, electropherogram or any separation profile; _CTR_ - MS centroid scan; _PRF_ - MS profile scans; _OTR_ - Other
 * **AxisX.** Information about the X axis (label, unit precision)
 * **AxisY.** Information about the X axis (label, unit precision)
-        Path2Fin     % Link to the Finnee folder
+* **Path2Fin.** Path to the Finnee folder if related to one, otherwise empty
+* **AdiParam.** Structure that can be used to store any supplementary information.   
+
+# Data
+ 
+
+
         Precision    % 'inFile' only; Precision in the binary files
         Path2Dat     % 'InFile' only; Address to the file where
         % the data are stored
