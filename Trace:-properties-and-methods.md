@@ -59,6 +59,8 @@ where n is the order of the polynomial used to extrapolate the values (default n
 
 ![extrapoleMZ](https://github.com/glerny/img4wiki/blob/master/0201/extrapoleMZ.gif)  
 
+# TO BE DONE
+Trace should also include methods allowing to analyse the peaks (base line correction, deconvolution, peak picking...)
 
 ***
 **Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Trace, Dataset and Finnee objects](https://github.com/glerny/Finnee2016/wiki/Trace,-Dataset-and-Finnee-objects)  
