@@ -4,7 +4,7 @@ With high-resolution mass spectrometry, mzML files are often larger than 1 GB. S
 # Creating the Finnee Object with the GUI
 The Finnee object can be done via running the following command
 
-    > myFinnee = Finnee;
+    myFinnee = Finnee;
 
 if used without options, the command Finnee will run a graphic user interface (GUI) and ask for  
 
