@@ -9,18 +9,22 @@ The Finnee object can be done via running the following command
 if used without options, the command Finnee will run a graphic user interface (GUI) and ask for  
 
 1.  the location and name of the mzML file  
+
 ![select mzML file](https://github.com/glerny/img4wiki/blob/master/0103/FinneeGUI_selectFile.gif)  
-
+  
 1. A generic name for the destination folder  
+
 ![choose folder name](https://github.com/glerny/img4wiki/blob/master/0103/FinneeGUI_selectName.gif)  
-
+  
 1. A location for the destination folder  
+
 ![choose folder location](https://github.com/glerny/img4wiki/blob/master/0103/FinneeGUI_selectFile.gif)  
-
+  
 The process can take up to 30 mins, depending on the size of the mzML file and specificities of the computer. After completion a new folder with the extension .fin will have been created, this folder the Matlab object myFinnee.mat and binary file with a random name.  
-![resulting file](https://github.com/glerny/img4wiki/blob/master/0103/FinneeGUI_resultingFolder.gif)
 
-The binary file contains all MS scans, myFinnee record the index to those data. The resulting binary file is half the size of the original mzML file. File within the .fin folder should not be moved, renamed or deleted. 
+![resulting file](https://github.com/glerny/img4wiki/blob/master/0103/FinneeGUI_resultingFolder.gif)  
+  
+The binary file contains all MS scans, myFinnee records the index to those data. The resulting binary file is half the size of the original mzML file. File within the .fin folder should not be moved, renamed or deleted. 
 
 # Creating the Finnee Object with options
 
