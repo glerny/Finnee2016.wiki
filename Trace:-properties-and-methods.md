@@ -47,7 +47,7 @@ plot the trace:
 (Some tutorials on Matlab visual exploration of figures [here](https://www.mathworks.com/help/matlab/visual-exploration.html))
 
 ### extrapolMZ
-Should only be used if **.TraceType** is 'PRF', extrapole the mz axis for missing values.
+Should only be used if **.TraceType** is 'PRF', extrapolate the mz axis for missing values.
 
     [mzAxis, r2, data4axis] = thisScan.extrapolMZ(n, Lim)
 
@@ -58,4 +58,11 @@ where n is the order of the polynomial used to extrapolate the values (default n
     ylabel('Dm/z');
 
 ![extrapoleMZ](https://github.com/glerny/img4wiki/blob/master/0201/extrapoleMZ.gif)  
-  
+
+
+***
+**Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Where to start?](https://github.com/glerny/Finnee2016/wiki/Where-to-start%3F)  
+**Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Profile and spectrum](https://github.com/glerny/Finnee2016/wiki/Profile-and-spectrum)  
+**Previous&nbsp;&nbsp;&nbsp;:** [mzML files](https://github.com/glerny/Finnee2016/wiki/mzML-files)  
+***
+
