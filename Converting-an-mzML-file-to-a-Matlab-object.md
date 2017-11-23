@@ -60,7 +60,7 @@ Using options with the Finnee command allows batch creation. For example, using 
     end
 
 # Loading and saving
-Finnee objects are saved automatically at creation or when a new dataset is added.To load a Finnee object, you can either use
+Finnee objects are saved automatically at creation or when a new dataset is added. To load a Finnee object, you can either use
 
     load('(the full path)\myFinnee.mat')
 
