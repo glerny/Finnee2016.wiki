@@ -1,4 +1,4 @@
-# Downloading the function
+# Downloading the functions
 Finnee can either be download from a particular release or by interfacing Matlab with the Finnee2016 GitHub repository. 
 
 ## From releases
