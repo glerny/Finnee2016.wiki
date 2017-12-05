@@ -29,10 +29,22 @@ Datasets are a collection of MSscans that described the separation and aquisitio
 Creator method
 
 ### getProfile
+getProfile allows to create a new trace that will contain the information related to the extracted ion profiles (EIP) within a set m/z interval. For example, with myDataset being a valid Dataset (see [Finnee: properties and methods](https://github.com/glerny/Finnee2016/wiki/Finnee:-properties-and-methods) for more information on how to create a dataset). The EIP between mz1 and mz2 will be obtained using the following command:
+
+`EIP = myDataset.getProfile([mz1 mz2])`
+
+
+
 
 ### getSpectra
+
+# Tutorials
+
+## Targeted analysis
+
+## 
 ***
 **Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Trace, Dataset and Finnee objects](https://github.com/glerny/Finnee2016/wiki/Trace,-Dataset-and-Finnee-objects)  
-**Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [ Finnee: properties and methods](https://github.com/glerny/Finnee2016/wiki/Finnee:-properties-and-methods)  
+**Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Finnee: properties and methods](https://github.com/glerny/Finnee2016/wiki/Finnee:-properties-and-methods)  
 **Previous:** [Trace: properties and methods](https://github.com/glerny/Finnee2016/wiki/Trace:-properties-and-methods)  
 ***
