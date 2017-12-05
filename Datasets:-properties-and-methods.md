@@ -31,10 +31,21 @@ Creator method
 ### getProfile
 getProfile allows to create a new trace that will contain the information related to the extracted ion profiles (EIP) within a set m/z interval. For example, with myDataset being a valid Dataset (see [Finnee: properties and methods](https://github.com/glerny/Finnee2016/wiki/Finnee:-properties-and-methods) for more information on how to create a dataset). The EIP between mz1 and mz2 will be obtained using the following command:
 
-`EIP = myDataset.getProfile([mz1 mz2])`
+    EIP = myDataset.getProfile([mz1 mz2]);
 
+EIP is a [trace object](https://github.com/glerny/Finnee2016/wiki/Trace:-properties-and-methods) with all associated properties and functions. For example, 
 
+    EIP.plot
 
+or 
+
+    EIP.Data
+
+The getProfile command may be run with various options. The general command is as follow:
+
+    myFinnee = Finnee(options1, param1, options1, param2,...)
+
+- *'XLim'*. param is a 2x1 array of reals. param(1) is the starting time at which the EIP should be recorded and param(2) the ending time.
 
 ### getSpectra
 
