@@ -30,12 +30,9 @@ ___
 &nbsp;&nbsp;[1.3. Converting an mzML file to a Finnee object](https://github.com/glerny/Finnee2016/wiki/Converting-an-mzML-file-to-a-Finnee-object)  
 
 [***2. Trace, Dataset and Finnee objects***](https://github.com/glerny/Finnee2016/wiki/Trace,-Dataset-and-Finnee-objects)  
-&nbsp;&nbsp;[2.1. Finnee: Data and properties](https://github.com/glerny/Finnee2016/wiki/Finnee:-Data-and-properties)  
-&nbsp;&nbsp;[2.2. Finnee: Methods](https://github.com/glerny/Finnee2016/wiki/Finnee:-Methods)  
-&nbsp;&nbsp;[2.3. Dataset: Data and properties](https://github.com/glerny/Finnee2016/wiki/Dataset:-Data-and-properties)  
-&nbsp;&nbsp;[2.4. Dataset: Methods](https://github.com/glerny/Finnee2016/wiki/Dataset:-Methods)  
-&nbsp;&nbsp;[2.5. Trace: Data and properties](https://github.com/glerny/Finnee2016/wiki/Trace:-Data-and-properties)  
-&nbsp;&nbsp;[2.6. Trace: Methods](https://github.com/glerny/Finnee2016/wiki/Extracting-profile-or-spectrum)  
+&nbsp;&nbsp;[2.1. Trace: properties and methods](https://github.com/glerny/Finnee2016/wiki/Trace:-properties-and-methods)  
+&nbsp;&nbsp;[2.2. Datasets: properties and methods](https://github.com/glerny/Finnee2016/wiki/Datasets:-properties-and-methods)  
+&nbsp;&nbsp;[2.3. Finnee: properties and methods](https://github.com/glerny/Finnee2016/wiki/Finnee:-properties-and-methods)  
 
 [***3. Correcting a Dataset***](https://github.com/glerny/Finnee2016/wiki/Peak-picking-and-figures-of-merit)  
 &nbsp;&nbsp;[3.1. Alignining MS scans to a common axis](https://github.com/glerny/Finnee2016/wiki/Alignining-MS-scans-to-a-common-axis)  
