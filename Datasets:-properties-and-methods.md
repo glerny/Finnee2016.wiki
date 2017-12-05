@@ -75,6 +75,7 @@ MZ is a 2xn array, with in the first column the accurate masses and in the secon
     Dmz         = 0.1;      % mz interval
     Dt          = 2;        % time interval
     listProfile = {};       % empty array of profiles
+    
     for ii = size(MZ, 1)
        listProfile{ii} =  myDataset.getProfile([MZ(ii,1)-Dmz MZ(ii,1)+Dmz], 'XLim',  [MZ(ii,2)-Dt MZ(ii,2)+Dt]);
     end
