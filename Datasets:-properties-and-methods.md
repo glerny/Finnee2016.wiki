@@ -43,15 +43,41 @@ or
 
 The getProfile command may be run with various options. The general command is as follow:
 
-    myFinnee = Finnee(options1, param1, options1, param2,...)
+    myFinnee = myDataset.getProfile([mz1 mz2], options1, param1, options1, param2,...)
 
 - *'XLim'*. param is a 2x1 array of reals. param(1) is the starting time at which the EIP should be recorded and param(2) the ending time.
 
-### getSpectra
+### getSpectra   
+getSpectra allows to create a new trace that will contain a spectra or a sum of spectra obtained bwteen a set time interval. For example, with myDataset being a valid Dataset (see [Finnee: properties and methods](https://github.com/glerny/Finnee2016/wiki/Finnee:-properties-and-methods) for more information on how to create a dataset). The following command:
+
+    Spc = myDataset.getSpectra([t1 t2]);
+
+Spc is a [trace object](https://github.com/glerny/Finnee2016/wiki/Trace:-properties-and-methods) with all associated properties and functions. For example, 
+
+    Spc.plot
+
+or 
+
+    Spc.Data
+
+The getProfile command may be run with various options. The general command is as follow:
+
+    myFinnee = mmyDataset.getSpectra(options1, param1, options1, param2,...)
+
+- *''*. 
 
 # Tutorials
+Object oriented programming allows to easily develop small scripts to tailor the analysis to specific need. Below an example is given allowing to obtained a series of EIP. 
 
 ## Targeted analysis
+MZ is a 2xn array, with in the first column the accurate masses and in the second column the migration time of a series of markers. To obtain the EIP, the following script can be used
+
+    Dmz         = 0.1;      % mz interval
+    Dt          = 2;        % time interval
+    listProfile = {};       % empty array of profiles
+    for ii = size(MZ, 1)
+       listProfile{ii} =  myDataset.getProfile([MZ(ii,1)-Dmz MZ(ii,1)+Dmz], 'XLim',  [MZ(ii,2)-Dt MZ(ii,2)+Dt]);
+    end
 
 ## 
 ***
