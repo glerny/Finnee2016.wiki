@@ -13,28 +13,35 @@ The Finnee object is the main object of the toolbox. It contains all necessary i
 
 # Methods   
 ### Finnee   
-The creator method. For more information see []().   
+The creator method. For more information see [Converting an mzML file to a Matlab object](https://github.com/glerny/Finnee2016/wiki/Converting-an-mzML-file-to-a-Matlab-object).   
 
-###save   
-Will save the Finnee object in the path defined by obj.Path2Fin with the name myFinnee.mat. It is important not to change this name because it allow to automatise the processing of multiple Finnee objects. For example, see []().   
+### save   
+Using this command Will save the Finnee object in the path defined by obj.Path2Fin with the name myFinnee.mat. It is important not to change this name because it allow to automatise the processing of multiple Finnee objects. For example, see []().   
 
-###remDataset   
+### remDataset   
 To be done.   
 
-###duplicateFinnee
-To be done.
-###queryMZMLDump
-allow to recover information from obj.MZMLDump. should be used as `myFinnee.queryMZMLDump(string)`. sting can be 'all' or any keywords.
-###exportAs
-To be modified. Allow exporting any dataset as a mzML file. should be used as `myFinnee.exportAs(n)`, where n is the indice to the dataset to export.
-###align2newMZ
-###filterDataset
-###BaselineCorrection
-###doCentroid
+### duplicateFinnee   
+To be done.   
+
+### queryMZMLDump   
+allow to recover information from obj.MZMLDump. should be used as `myFinnee.queryMZMLDump(string)`. sting can be 'all' or any keywords.   
+
+### exportAs   
+To be modified. Allow exporting any dataset as a mzML file. should be used as `myFinnee.exportAs(n)`, where n is the indice to the dataset to export.   
+
+### align2newMZ   
+
+### filterDataset   
+
+### BaselineCorrection   
+
+### doCentroid   
+
 
 ## 
 ***
 **Up&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Trace, Dataset and Finnee objects](https://github.com/glerny/Finnee2016/wiki/Trace,-Dataset-and-Finnee-objects)  
-**Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Finnee: properties and methods](https://github.com/glerny/Finnee2016/wiki/Finnee:-properties-and-methods)  
-**Previous:** [Trace: properties and methods](https://github.com/glerny/Finnee2016/wiki/Trace:-properties-and-methods)  
+**Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:** [Correcting a Dataset]https://github.com/glerny/Finnee2016/wiki/Correcting-a-Dataset)  
+**Previous:** [Datasets: properties and methods](https://github.com/glerny/Finnee2016/wiki/Datasets:-properties-and-methods)  
 ***
