@@ -12,7 +12,7 @@ The Finnee object is the main object of the toolbox. It contains all necessary i
 - **.MZMLDump**: All the information (excluding scans) that were on the mzML file.
 
 # Methods   
-###Finnee   
+### Finnee   
 The creator method. For more information see []().   
 
 ###save   
