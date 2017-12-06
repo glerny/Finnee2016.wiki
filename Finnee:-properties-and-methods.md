@@ -28,9 +28,12 @@ To be done.
 allow to recover information from obj.MZMLDump. should be used as `myFinnee.queryMZMLDump(string)`. 
 string can be 'all' or any keywords. For example, with the [CE-TOFMS data from a urine sample ](https://data.mendeley.com/datasets/cb4hv9cp2c/2), 
 
-`>> myFinnee.queryMZMLDump('MS:1000128')`
-`<cvParam cvRef="MS" accession="MS:1000128" name="profile spectrum"/>`
-~
+    myFinnee.queryMZMLDump('MS:1000128')
+
+gives  
+
+    <cvParam cvRef="MS" accession="MS:1000128" name="profile spectrum"/>
+
 
 
 ### exportAs   
