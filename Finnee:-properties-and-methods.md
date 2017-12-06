@@ -25,8 +25,8 @@ To be done.
 To be done.   
 
 ### queryMZMLDump   
-allow to recover information from obj.MZMLDump. should be used as `myFinnee.queryMZMLDump(string)`. 
-string can be 'all' or any keywords. For example, with the [CE-TOFMS data from a urine sample ](https://data.mendeley.com/datasets/cb4hv9cp2c/2), 
+allow to recover information from obj.MZMLDump. Should be used as `myFinnee.queryMZMLDump(string)`.  
+string can be 'all' or any id from the MS [control vocabulary](http://psidev.cvs.sourceforge.net/viewvc/psidev/psi/psi-ms/mzML/controlledVocabulary/psi-ms.obo). For example, with the [CE-TOFMS data from a urine sample ](https://data.mendeley.com/datasets/cb4hv9cp2c/2), 
 
     myFinnee.queryMZMLDump('MS:1000128')
 
