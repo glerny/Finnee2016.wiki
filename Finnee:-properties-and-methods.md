@@ -11,13 +11,16 @@ The Finnee object is the main object of the toolbox. It contains all necessary i
 - **.Path2Fin**: The path 2 the finnee folder.
 - **.MZMLDump**: All the information (excluding scans) that were on the mzML file.
 
-# Methods
-###Finnee
-The creator method. For more information see []().
-###save
-Will save the Finnee object in the path defined by obj.Path2Fin with the name myFinnee.mat. It is important not to change this name because it allow to automatise the processing of multiple Finnee objects. For example, see []().
-###remDataset
-To be done.
+# Methods   
+###Finnee   
+The creator method. For more information see []().   
+
+###save   
+Will save the Finnee object in the path defined by obj.Path2Fin with the name myFinnee.mat. It is important not to change this name because it allow to automatise the processing of multiple Finnee objects. For example, see []().   
+
+###remDataset   
+To be done.   
+
 ###duplicateFinnee
 To be done.
 ###queryMZMLDump
