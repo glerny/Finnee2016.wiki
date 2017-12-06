@@ -52,13 +52,9 @@ myFinnee = Finnee.align2newMZ(n, axis, options1, param1, options1, param2,...)
 
 where options can be:
 
-    'tLim'. param is a 2x1 array of reals. param(1) is the starting time at which the scans should be recorded and param(2) then ending time.
-    'spikes'. param is an integer equal to 0 to 3 (default value: 1). With this option, spikes will be removed for each MS scans before recording, where spikes are series of non-zeroes intensities, delimited by zeros intensities values, whose number of points is less or equal that param. By default, singleton points (param = 1) are removed.
-
-
-
-
-
+* _'tLim'_. param is a 2x1 array of reals. param(1) is the starting time at which the scans should be recorded and param(2) then ending time.
+* _'spikes'_. param is an integer equal to 0 to 3 (default value: 1). With this option, spikes will be removed for each MS scans before recording, where spikes are series of non-zeroes intensities, delimited by zeros intensities values, whose number of points is less or equal that param. By default, singleton points (param = 1) are removed.
+* _'masterAxis'_. param is a  a string in the form 'mzStart:mzEnd:Id'. mzStart and mzEnd will be used to defined the limit of the axis, Id is the indice to the scen that will be used to generate the mzAxis.  
 
 ### filterDataset   
 
