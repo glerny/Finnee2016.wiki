@@ -25,7 +25,10 @@ To be done.
 To be done.   
 
 ### queryMZMLDump   
-allow to recover information from obj.MZMLDump. should be used as `myFinnee.queryMZMLDump(string)`. sting can be 'all' or any keywords.   
+allow to recover information from obj.MZMLDump. should be used as `myFinnee.queryMZMLDump(string)`. sting can be 'all' or any keywords. For example, with the [CE-TOFMS data from a urine sample ](https://data.mendeley.com/datasets/cb4hv9cp2c/2), 
+ `myFinnee.queryMZMLDump(string)`
+
+
 
 ### exportAs   
 To be modified. Allow exporting any dataset as a mzML file. should be used as `myFinnee.exportAs(n)`, where n is the indice to the dataset to export.   
