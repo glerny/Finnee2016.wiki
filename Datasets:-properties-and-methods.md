@@ -1,7 +1,7 @@
 # Introduction 
 Datasets are a collection of MSscans that described the separation and aquisition. The Finnee object can hold many datasets, while the first dataset will be made by the recording of the MS scans as a function time, Finnee allows manipulating the data in order to improve the quality of information. Each transformation will be recorded in a new dataset.
 
-# General Properties
+# Properties
 * **.Title**  Self-explanatory  
 * **.Log** A recording of all transformations that were done to obtain this dataset
 * **.DateOfCreation** Self explanatory  
