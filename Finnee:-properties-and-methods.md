@@ -40,6 +40,25 @@ gives
 To be modified. Allow exporting any dataset as a mzML file. should be used as `myFinnee.exportAs(n)`, where n is the indice to the dataset to export.   
 
 ### align2newMZ   
+This function is used to create a new datasets where all profiles MS scans will ba aligned to a common mz axis. This functions could be used as follow:
+
+`myFinnee = myFinnee.align2newMZ(n, axis)`
+
+where n is the original dataset (normally 1), and axis is the new axis to be used. If axis is empty, the axis will be extrapolated from the most intensed scans. For more information, see [Scans alignment](https://github.com/glerny/Finnee2016/wiki/Scans-alignment).
+
+align2newMZ can be used with the various options using this command as follow:
+
+myFinnee = Finnee.align2newMZ(n, axis, options1, param1, options1, param2,...)
+
+where options can be:
+
+    'tLim'. param is a 2x1 array of reals. param(1) is the starting time at which the scans should be recorded and param(2) then ending time.
+    'spikes'. param is an integer equal to 0 to 3 (default value: 1). With this option, spikes will be removed for each MS scans before recording, where spikes are series of non-zeroes intensities, delimited by zeros intensities values, whose number of points is less or equal that param. By default, singleton points (param = 1) are removed.
+
+
+
+
+
 
 ### filterDataset   
 
