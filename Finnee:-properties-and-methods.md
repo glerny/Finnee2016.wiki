@@ -64,24 +64,30 @@ filterDataset is used to correct specific datasets. A new dataset will be create
 
 where n is the index to the datasets. The following methods are for the moment recognised: 
 
-* _'removeSpikes:SpkSz'_.  Allow to remove spikes in each MS spectra where spikes are defined as any series of points delimited by null values whose number of points is lower or equal to SpkSz.(1 to 3).
-* _'remNoise:dx:dy:thr'_. Use to remove background noise. For each points, will reconstitued a cross, centered around the point of interest and of size 2*dx+1 in the time dimension and 2*dy+1 in the m/z dimension. If the noise has been calculated, The center point intensity will be set to zero if no S/N within the cross is higher than thr. See [Noise removal](https://github.com/glerny/Finnee2016/wiki/Noise-removal) for more information)
-* _'sgolay:wdsz:dt2rem'_. Will performed a Savitzky-Golay FIR smoothing filter to the data, in the time direction, with a filter of order 1 amd frame length wdsz. If dt2rem is diffrent from 1, 1 pts every dt2rem+1 pts will be recorded. See [Savitzky Golay filtering](https://github.com/glerny/Finnee2016/wiki/Savitzky-Golay-filtering) for more information)
+* _'removeSpikes:SpkSz'_.  Allow removing spikes in each MS spectra where spikes are defined as any series of points delimited by null values whose number of points is lower or equal to SpkSz.(1 to 3).
+* _'remNoise:dx:dy:thr'_. Use to remove background noise. For each point, will oss, centred around the point of interest and of size 2*dx+1 in the time dimension and 2*dy+1 in the m/z dimension. If the noise has been calculated, The centre point intensity will be set to zero if no S/N within the cross is higher than thr. See [Noise removal](https://github.com/glerny/Finnee2016/wiki/Noise-removal) for more information)
+* _'sgolay:wdsz:dt2rem'_. Will performed a Savitzky-Golay FIR smoothing filter to the data, in the time direction, with a filter of order one and frame length wdsz. If dt2rem is different from 1, 1 pts every dt2rem+1 pts will be recorded. See [Savitzky Golay filtering](https://github.com/glerny/Finnee2016/wiki/Savitzky-Golay-filtering) for more information)
 
 ### BaselineCorrection   
 
-BaselineCorrection is used to correct a full profile dataset from baseline drift. BaselineCorrection can be used with a graphic user interface (GUI), see [Baseline correction](https://github.com/glerny/Finnee2016/wiki/Baseline-correction) for more information. BaselineCorrection can also be used with a series of options instead of the GUI. In this case the format should be:
+BaselineCorrection is used to correct a full profile dataset from baseline drift. BaselineCorrection can be used with a graphic user interface (GUI), see [Baseline correction](https://github.com/glerny/Finnee2016/wiki/Baseline-correction) for more information. BaselineCorrection can also be used with a series of options instead of the GUI. In this case, the format should be:
 
    myFinnee = myFinnee.BaselineCorrection(n, 'Frequency', n, 'Baseline', 'BaselineMethod');
 
-where n is the target dataset, 'Frequency' followed by a real defined the m/z to be corrected from baseline drift, 'Baseline' followed by the string 'BaselineMethod' is used to defined the baseline correction algorithm. The following baseline algorithms are recognised:
+where n is the target dataset, 'Frequency' followed by a real defined the m/z to be corrected from baseline drift, 'Baseline' followed by the string 'BaselineMethod' is used to define the baseline correction algorithm. The following baseline algorithms are recognised:
 
 
-* _'PolyFit:n'_.  weighted polynomila fitt, where n is the order of the polynomial 
+* _'PolyFit:n'_.  weighted polynomial fitt, where n is the order of the polynomial 
 * _'ArPLS:lambda:ratio'_. Original [arPLS](http://pubs.rsc.org/en/content/articlelanding/2015/an/c4an01061b#!divAbstract) baseline correction algorithm.
 * _'ArPLS2:lambda'_. Modified arPLS baseline correction algorithm.
 
 ### doCentroid   
+allows converting profile scan to centroid scan. doCentroid   can only be used with profile dataset and will create a new dataset. The centroid algorithms and its associated parameters should be defined in the method input parameter using:
+
+   myFinnee = myFinnee.doCentroid(n, method); 
+
+where n is the target dataset and method can be 
+* _'LocalMax:m:thr'_. Detection of local maxima. Local maxima should be separated by at least m points. Accurate masses are calculated by fitting a polynomial of degree m to the peak maxima and its two neighbours. Points of intensity lower than thr are discarded.
 
 
 ## 
