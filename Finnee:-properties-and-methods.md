@@ -1,6 +1,6 @@
 # Introduction
 
-The Finnee object is the main object of the toolbox. It contains all necessary informations about the file as well as one or more dataset objects.
+The Finnee object is the main object of the toolbox. It contains all necessary information about the file as well as one or more dataset objects.
 
 # Properties
 - **.FileID**: The generic name for the Finnee folder.
@@ -8,15 +8,15 @@ The Finnee object is the main object of the toolbox. It contains all necessary i
 - **.FileIn**: The full path to the original mzML file.
 - **.Datasets**: An array of Dataset objects.
 - **.Options**: Options used by the creator method.
-- **.Path2Fin**: The path 2 the finnee folder.
-- **.MZMLDump**: All the information (excluding scans) that were on the mzML file.
+- **.Path2Fin**: The path to the finnee folder.
+- **.MZMLDump**: All the information (excluding scans) that were in the mzML file.
 
 # Methods   
 ### Finnee   
 The creator method. For more information see [Converting an mzML file to a Matlab object](https://github.com/glerny/Finnee2016/wiki/Converting-an-mzML-file-to-a-Matlab-object).   
 
 ### save   
-Using this command Will save the Finnee object in the path defined by obj.Path2Fin with the name myFinnee.mat. It is important not to change this name because it allow to automatise the processing of multiple Finnee objects. For example, see []().   
+Using this command Will save the Finnee object in the path defined by obj.Path2Fin with the name myFinnee.mat. It is important not to change this name because it allows to automatise the processing of multiple Finnee objects. For example, see []().   
 
 ### remDataset   
 To be done.   
@@ -37,28 +37,38 @@ gives
 
 
 ### exportAs   
-To be modified. Allow exporting any dataset as a mzML file. should be used as `myFinnee.exportAs(n)`, where n is the indice to the dataset to export.   
+To be modified. Allow exporting any dataset as a mzML file. Should be used as `myFinnee.exportAs(n)`, where n is the index to the dataset to export.   
 
 ### align2newMZ   
-This function is used to create a new datasets where all profiles MS scans will ba aligned to a common mz axis. This functions could be used as follow:
+This function is used to create a new dataset where all profiles MS scans will be aligned to a common mz axis. This functions could be used as follow:
 
 `myFinnee = myFinnee.align2newMZ(n, axis)`
 
-where n is the original dataset (normally 1), and axis is the new axis to be used. If axis is empty, the axis will be extrapolated from the most intensed scans. For more information, see [Scans alignment](https://github.com/glerny/Finnee2016/wiki/Scans-alignment).
+where n is the original dataset (normally 1), and axis is the new axis to be used. If axis is empty, the axis will be extrapolated from the most intense scans. For more information, see [Scans alignment](https://github.com/glerny/Finnee2016/wiki/Scans-alignment).
 
 align2newMZ can be used with the various options using this command as follow:
 
-myFinnee = Finnee.align2newMZ(n, axis, options1, param1, options1, param2,...)
+    myFinnee = Finnee.align2newMZ(n, axis, options1, param1, options1, param2,...)
 
 where options can be:
 
 * _'tLim'_. param is a 2x1 array of reals. param(1) is the starting time at which the scans should be recorded and param(2) then ending time.
 * _'spikes'_. param is an integer equal to 0 to 3 (default value: 1). With this option, spikes will be removed for each MS scans before recording, where spikes are series of non-zeroes intensities, delimited by zeros intensities values, whose number of points is less or equal that param. By default, singleton points (param = 1) are removed.
-* _'masterAxis'_. param is a  a string in the form 'mzStart:mzEnd:Id'. mzStart and mzEnd will be used to defined the limit of the axis, Id is the indice to the scen that will be used to generate the mzAxis.  
+* _'masterAxis'_. param is a  string in the form 'mzStart:mzEnd:Id'. mzStart and mzEnd will be used to define the limit of the axis, Id is the index to the scan that will be used to generate the mzAxis.  
 
 ### filterDataset   
 
-### BaselineCorrection   
+filterDataset is used to correct specific datasets. A new dataset will be created with corrected scans. The function should be used as followed;
+
+    myFinnee = Finnee.filterDataset(n, method, options1, param1, options1, param2,...)
+
+where n is the index to the datasets. The following methods are for the moment recognised: 
+
+* _'removeSpikes:SpkSz'_.  Allow to remove spikes in each MS spectra where spikes are defined as any series of points delimited by null values whose number of points is lower or equal to SpkSz.(1 to 3).
+* _'remNoise:dx:dy:thr'_. Use to remove background noise. For each points, will reconstitued a cross, centered around the point of interest and of size 2*dx+1 in the time dimension and 2*dy+1 in the m/z dimension. If the noise has been calculated, The center point intensity will be set to zero if no S/N within the cross is higher than thr. See [Noise removal](https://github.com/glerny/Finnee2016/wiki/Noise-removal) for more information)
+* _'sgolay:wdsz:dt2rem'_. Will performed a Savitzky-Golay FIR smoothing filter to the data, in the time direction, with a filter of order 1 amd frame length wdsz. If dt2rem is diffrent from 1, 1 pts every dt2rem+1 pts will be recorded. See [Savitzky Golay filtering](https://github.com/glerny/Finnee2016/wiki/Savitzky-Golay-filtering) for more information)
+
+### baseline correction   
 
 ### doCentroid   
 
