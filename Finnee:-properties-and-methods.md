@@ -87,7 +87,7 @@ allows converting profile scan to centroid scan. doCentroid   can only be used w
    myFinnee = myFinnee.doCentroid(n, method); 
 
 where n is the target dataset and method can be 
-* _'LocalMax:m:thr'_. Detection of local maxima. Local maxima should be separated by at least m points. Accurate masses are calculated by fitting a polynomial of degree m to the peak maxima and its two neighbours. Points of intensity lower than thr are discarded.
+* _'LocalMax:n:thr'_. Detection of local maxima. Local maxima should be separated by at least n points. Accurate masses are calculated by fitting a polynomial of degree m to the peak maxima and its two neighbours. Points of intensity lower than thr are discarded.
 
 
 ## 
