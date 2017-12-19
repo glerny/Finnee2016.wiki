@@ -19,7 +19,7 @@ which after creation gives the following information
 
 The total ion profiles (TIP) can be visualised using
 
-    MyFinnee.Datasets{1}.TIP.plot
+    myFinnee.Datasets{1}.TIP.plot
 
 ![TIP](https://github.com/glerny/img4wiki/blob/master/0301/TIP1.gif)
 
