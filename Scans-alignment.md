@@ -120,8 +120,8 @@ A new representation could easily be build to check for peak purity:
 
     PP = myFinnee.Datasets{1, 2}.AxisX.Data; % Time axis
     for ii = 2:size(PP, 1)
-		    spc1 = myFinnee.Datasets{2}.xpend(myFinnee.Datasets{2}.getSpectra(PeakPurity(ii-1, 1)));
-    		spc2 = myFinnee.Datasets{2}.xpend(myFinnee.Datasets{2}.getSpectra(PeakPurity(ii, 1)));
+		    spc1 = myFinnee.Datasets{2}.xpend(myFinnee.Datasets{2}.getSpectra(PP(ii-1, 1)));
+    		spc2 = myFinnee.Datasets{2}.xpend(myFinnee.Datasets{2}.getSpectra(PP(ii, 1)));
             cc = corrcoef(spc1.Data(:,2), spc2.Data(:,2));
             PP(ii,2) = cc(1,2);
     end
